@@ -1,3 +1,5 @@
 Welcome to the PyTOUGH wiki!
 
-[Here](https://github.com/acroucher/PyTOUGH/wiki/Articles) are some published articles about PyTOUGH.
+The PyTOUGH User Guide is available from the [Downloads](https://github.com/acroucher/PyTOUGH/downloads) page.
+
+Links to published articles about PyTOUGH are available from the [Articles](https://github.com/acroucher/PyTOUGH/wiki/Articles) page.
