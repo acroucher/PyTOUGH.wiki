@@ -1,0 +1,2 @@
+* Wellmann, J.F., Croucher, A.E. and Regenauer-Lieb, K. (2011).  _Python scripting libraries for subsurface fluid and heat flow simulations with TOUGH2 and SHEMAT_.  Computers & Geosciences, [http://dx.doi.org/10.1016/j.cageo.2011.10.011](http://dx.doi.org/10.1016/j.cageo.2011.10.011)
+* Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
