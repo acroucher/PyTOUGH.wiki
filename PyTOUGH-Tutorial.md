@@ -7,3 +7,5 @@ This tutorial is designed to help you get started using PyTOUGH.  It provides a 
 * TOUGH2 listing files
 * TOUGH2 initial condition and save files
 * Thermodynamic functions
+
+You can find more detail on PyTOUGH, including a full description of all commands, in the PyTOUGH **user guide**.  This can be downloaded from the [Downloads](https://github.com/acroucher/PyTOUGH/downloads) page.
