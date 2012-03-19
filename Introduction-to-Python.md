@@ -2,6 +2,7 @@
 
 Python is a general-purpose programming language. It is free and open-source, and runs
 on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).
+
 Python can be downloaded from the Python [website](http://www.python.org), which also
 contains detailed reference material about the Python language. If you are using Linux you
 probably already have Python, as it is included in most Linux distributions.
