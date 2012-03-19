@@ -3,13 +3,7 @@
 Python is a general-purpose programming language. It is free and open-source, and runs
 on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).
 
-Python can be downloaded from the Python [website](http://www.python.org), which also
-contains detailed reference material about the Python language. If you are using Linux you
-probably already have Python, as it is included in most Linux distributions.
-PyTOUGH should run on Python version 2.4 or newer (though version 2.5 or newer is
-recommended).
-
-If you haven't used Python before (even if you have used another programming language), this section will give you a basic introduction to it.  However, it is highly recommended that you do one of the many Python tutorials available online, e.g.
+If you haven't used Python before (even if you have used another programming language), this section will give you a very basic introduction to it.  However, it is highly recommended that you do one of the many Python tutorials available online, e.g.
 
 * http://docs.python.org/tutorial/
 * http://wiki.python.org/moin/BeginnersGuide
@@ -29,3 +23,18 @@ Doing things using scripts has various advantages, including:
 * once you have written the script, you can run it as many times as you like, with no extra effort
 * you can save time by making copies of old scripts and editing them to solve new problems
 * a script provides an exact record of what you did to solve the problem- useful if you have to re-visit it later
+
+### Python data types
+
+If you have used other programming languages you will know that they all generally provide ways of representing basic things like numbers of integer or floating point kinds, strings of characters, arrays of numbers, etc.  Python also has these basic data types.  For example you can create two integer variables `a` and `b`, give them values, add them together and display the result like this:
+
+    a = 5  
+    b = 13  
+    print a + b
+
+In many other languages, you would first have to declare these variables as being integers before it would let you use them.  Python doesn't require this.  It just figures out what type a variable is according to the value it is assigned.  So in the example above, it knows `a` and `b` are integers because we have assigned integer values to them.  If we had typed `a = 6.5` it would have decided that `a` was a floating point number instead.
+
+In addition Python provides a number of other data types that are very useful and that you may not be familiar with.  Two of these data types are **lists** and **dictionaries**.
+
+
+
