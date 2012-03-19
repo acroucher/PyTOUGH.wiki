@@ -21,4 +21,4 @@ If you haven't used Python before (even if you have used another programming lan
 The simplest way to run Python interactively is by typing `python` at the command line (e.g. the DOS prompt on Windows or bash shell on Linux).  The command line then becomes an interactive Python environment in which you can type Python commands.
 
 ### Python scripts
-The real power of Python, however, lies in using it to write **scripts** to automate complex or repetitive tasks.  To do this, you can just type Python commands into a text file (using a plain text editor) and save the file with a `.py` file extension.  To run the script, you can just type `python` followed by the name of the file.
+The real power of Python, however, lies in using it to write **scripts** to automate complex or repetitive tasks.  To do this, you can just type Python commands into a text file (using a plain text editor) and save the file with a `.py` file extension.  To run the script, you can just type `python` followed by the name of the file.  For example if your script file is called `create_grid.py`, you can run it by typing `python create_grid.py`.
