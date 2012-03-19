@@ -26,7 +26,7 @@ Doing things using scripts has various advantages, including:
 
 ### Python data types
 
-If you have used other programming languages you will know that they all generally provide ways of representing basic things like numbers of integer or floating point kinds, strings of characters, arrays of numbers, etc.  Python also has these basic data types.  For example you can create two integer variables `a` and `b`, give them values, add them together and display the result like this:
+If you have used other programming languages you will know that they all generally provide ways of representing basic things like numbers of integer or floating point kinds, strings of characters, etc.  Python also has these basic data types.  For example you can create two integer variables `a` and `b`, give them values, add them together and display the result like this:
 
     a = 5  
     b = 13  
@@ -36,5 +36,14 @@ In many other languages, you would first have to declare these variables as bein
 
 In addition Python provides a number of other data types that are very useful and that you may not be familiar with.  Two of these data types are **lists** and **dictionaries**.
 
+### Lists and dictionaries
+
+A list is a useful data type for storing **ordered collections** of items.  This is a bit like the 'array' data types in other languages, but more flexible.  For example, the items in a list don't all have to be of the same type.  It is also easy to add or remove items from lists, and Python will not worry that the dimension (i.e. length) of the list has changed.  Lists of items can be created by putting square brackets around them, e.g.:
+
+`things = [1, 2.0, 'three']`
+
+This creates a list variable called `things` with three items, in this case an integer, a float and a string.
+
+The individual items of a list can be accessed by their index.  As with most languages (other than Fortran), list indices start at zero, so the first item of the list above is `things[0]`, the second is `things[1]`, etc.
 
 
