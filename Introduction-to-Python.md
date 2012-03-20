@@ -101,7 +101,7 @@ A list of consecutive integers can be created in Python using the `range` comman
     for i in range(10):
         print i
 
-However, we are usually not that interested in lists of integers.  Loops of this sort are often used (in other languages) to iterate over collections of other types of objects.  But Python allows us to loop over them directly, without using an integer index.  For example if we have an arbitrary list `things` with ten items in it, we can print them using:
+However, we are usually not that interested in lists of integers.  Loops of this sort are often used (in other languages) to iterate over collections of other types of objects.  But Python allows us to loop over them directly, without using an integer index.  For example if we have an arbitrary list `things` with any number of items in it, we can print them using:
 
     for thing in things:
         print thing
