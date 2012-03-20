@@ -19,12 +19,14 @@ The real power of Python, however, lies in using it to write **scripts** to auto
 
 Doing things using scripts has various advantages, including:
 
-* you can get a script to do complex things that would take a very long time to do manually
+* you can get a script to do complex things that would take a long time to do any other way
 * once you have written the script, you can run it as many times as you like, with no extra effort
 * you can save time by making copies of old scripts and editing them to solve new problems
 * a script provides an exact record of what you did to solve the problem- useful if you have to re-visit it later
 
-### Basic data types in Python
+## Data types in Python
+
+### Basic data types
 
 If you have used other programming languages you will know that they all generally provide ways of representing basic things like numbers of integer or floating point kinds, strings of characters, etc.  Python also has these basic data types.  For example you can create two integer variables `a` and `b`, give them values, add them together and display the result like this:
 
