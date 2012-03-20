@@ -94,4 +94,25 @@ Note that (as well as the dot after object's name) the method has brackets after
 
 ## Loops
 
+Most languages provide means for looping over collections of items (e.g. elements of an array) using an integer index.  Python generalizes this by allowing loops over the items of any list, whether it contains integers or other objects.
+
+A list of consecutive integers can be created in Python using the `range` command.  For example, `indices = range(10)` will create a list of the ten integers from 0 to 9.  So we could print these numbers using:
+
+    for i in range(10):
+        print i
+
+However, we are usually not that interested in lists of integers.  Loops of this sort are often used (in other languages) to iterate over collections of other types of objects.  But Python allows us to loop over them directly, without using an integer index.  For example if we have an arbitrary list `things` with ten items in it, we can print them using:
+
+    for thing in things:
+        print thing
+
+If we are in fact interested in the index of the list item as well as the item itself, we can use the `enumerate` command, which creates a new list of pairs (tuples) of indices and items from the original list.  Hence, for example, we can use:
+
+    for i, thing in enumerate(things):
+        print i, thing
+
+to print a list of indices with their corresponding list items next to them.
+
+## Whitespace
+
 ## Python libraries
