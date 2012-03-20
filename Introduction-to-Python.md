@@ -8,10 +8,6 @@ If you haven't used Python before (even if you have used another programming lan
 * http://docs.python.org/tutorial/
 * http://wiki.python.org/moin/BeginnersGuide
 
-More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
-
-There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
-
 ## How to run Python
 
 ### The interactive Python environment
@@ -128,3 +124,9 @@ Python does this differently.  Loops are just indicated by the indenting of the 
 ## Functions
 
 ## Python libraries
+
+## Further information
+
+More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
+
+There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
