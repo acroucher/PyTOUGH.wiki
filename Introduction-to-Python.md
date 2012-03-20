@@ -86,7 +86,7 @@ Our object's properties can themselves be instances of other classes.  For examp
 
 ### The methods of an object
 
-The object-oriented approach not only allows us to package together all the different properties of an object, but takes things one stage further, and allows us to encapsulate the behaviour of the object in our class as well.  So, our class can also define the things our objects can do, which are known as its **methods**.  
+The object-oriented approach not only allows us to package together all the different properties of an object, but takes things one stage further, and allows our classes to encapsulate the object's behaviour as well.  So, our class can also define the things our objects can do, which are known as its **methods**.  
 
 Continuing with the example above, we can also define a class to represent a whole TOUGH2 grid, containing dictionaries of blocks, connections and so on.  Besides these properties, our class might also define some methods; for example a method called `check` telling the grid how to check itself for errors.  If we then had a grid called `grd` we could get it to check itself via `grd.check()`.
 
