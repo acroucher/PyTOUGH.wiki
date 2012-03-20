@@ -65,3 +65,15 @@ There are two other data types for storing collections of items that you may com
 The **tuple** is very similar to a list.  The main difference is that once items have been added to a tuple, they cannot be changed.  Tuples are created using round brackets instead of square ones.  Their items can be accessed by index using square brackets, exactly as for a list.  So for example, `stuff = ('watch', 2, 3.5)` creates a tuple with three items in it.  We can access for example its second item via `stuff[1]`, but we cannot change its items or add or delete them.  One useful thing that tuples can be used for is to name items in a dictionary using two names instead of one.  For example, in PyTOUGH this is used to access a dictionary of connections between pairs of TOUGH2 grid blocks, using two-element tuples of block names.
 
 Python also has a **set** data type for representing mathematical sets- simple unordered collections of items.  One of their useful properties is that sets cannot contain duplicate items.  So, for example, we can remove duplicate items from a list `x` simply by converting it to a set and then back to a list: `x = list(set(x))`.
+
+## Customized data types: objects and classes
+
+You can do a lot using just the data types described above.  In the old days, people had to write all their programs using only simple data types, because that's all there was.  TOUGH2 itself was originally written mostly using only integers, floating point numbers, strings and arrays of these.
+
+However, more recently people realized that writing complex programs would be simplified if we could effectively **define our own data types**, customized for the task at hand.  For example, for manipulating TOUGH2 grids it would be useful to have a special data type for storing all the information about a TOUGH2 grid block, including its name, volume, rock type etc., in a single variable.
+
+Most modern programming languages like Python allow you to do define your own **classes**, which can be thought of effectively as customized data types.  Python takes what is called an 'object-oriented' approach, which means that all variables in Python are thought of as **objects** which can be of simple standard data types like integers or strings, or instances of your own special classes.  (In fact, behind the scenes, Python even treats simple things like integers as 'objects'.)
+
+## Loops
+
+## Python libraries
