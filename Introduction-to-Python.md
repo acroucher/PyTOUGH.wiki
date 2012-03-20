@@ -38,12 +38,20 @@ In addition Python provides a number of other data types that are very useful an
 
 ### Lists and dictionaries
 
-A list is a useful data type for storing **ordered collections** of items.  This is a bit like the 'array' data types in other languages, but more flexible.  For example, the items in a list don't all have to be of the same type.  It is also easy to add or remove items from lists, and Python will not worry that the dimension (i.e. length) of the list has changed.  Lists of items can be created by putting square brackets around them, e.g.:
+A **list** is a useful data type for storing **ordered collections** of items.  This is a bit like the 'array' data types in other languages, but more flexible.  For example, the items in a list don't all have to be of the same type.  It is also easy to add or remove items from lists, and Python will not worry that the dimension (i.e. length) of the list has changed.  Lists of items can be created by putting square brackets around them, e.g.:
 
 `things = [1, 2.0, 'three']`
 
 This creates a list variable called `things` with three items, in this case an integer, a float and a string.
 
-The individual items of a list can be accessed by their index.  As with most languages (other than Fortran), list indices start at zero, so the first item of the list above is `things[0]`, the second is `things[1]`, etc.
+The individual items of a list can be accessed by their index.  As with most languages (other than Fortran), list indices start at zero, so the first item of the list above is `things[0]`, the second is `things[1]`, etc.  In Python you can also use negative indices to access items from the end of the list.  So the last element of the list above could be accessed by `things[-1]`, the second to last by `things[-2]`, and so on.
 
+A **dictionary** is a data type used for storing collections of items that we wish to refer to by **name** rather than index.  Since the items are not referred to by index, they are not ordered.  Like lists, dictionaries can contain items of different types.  A dictionary can be created using curly brackets `{}` instead of square ones.  For example, we can create a simple phone-book dictionary as follows:
 
+`phone={‘Eric’:8155, ‘Fred’:2350, ‘Wilma’:4667}`
+
+which stores phone numbers for three people.  We can then access individual items in the dictionary using square brackets.  For example, `phone['Fred']` would return the value 2350.  We could also subsequently add a new item for someone else like this:
+
+`phone['Gabriel'] = 4100`
+
+Dictionaries are used frequently in PyTOUGH to store collections of items like TOUGH2 grid blocks, connections or generators, which we would like to be able to access by name.
