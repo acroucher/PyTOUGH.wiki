@@ -92,7 +92,7 @@ The object-oriented approach not only allows us to package together all the diff
 
 Continuing with the example above, we can also define a class to represent a whole TOUGH2 grid, containing dictionaries of blocks, connections and so on.  Besides these properties, our class might also define some methods; for example a method called `check` telling the grid how to check itself for errors.  If we then had a grid called `grd` we could get it to check itself via `grd.check()`.
 
-Note that (as well as the dot after object's name) the method has brackets after it.  Methods can have **parameters** passed to them inside the brackets.  In the example above, there aren't any parameters inside the brackets, so the `check` method might either not expect any parameters, or it might have optional parameters that have been omitted.  Python method parameters can be either **required**, in which case they must be included when you call the method, or **optional**, in which case they can be left out.  Any that are left out are given default values, specified in the class definition.
+As you can see, an object's methods are accessed using a dot after the object's name, just like its properties.  In addition, the method has brackets after it.  Methods can have **parameters** passed to them inside the brackets.  In the example above, there aren't any parameters inside the brackets, so the `check` method might either not expect any parameters, or it might have optional parameters that have been omitted.  Python method parameters can be either **required**, in which case they must be included when you call the method, or **optional**, in which case they can be left out.  Any that are left out are given default values, specified in the class definition.
 
 ## Loops
 
