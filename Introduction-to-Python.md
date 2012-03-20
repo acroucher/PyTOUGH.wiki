@@ -8,7 +8,7 @@ If you haven't used Python before (even if you have used another programming lan
 * http://docs.python.org/tutorial/
 * http://wiki.python.org/moin/BeginnersGuide
 
-More information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
+More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
 ## How to run Python
 
