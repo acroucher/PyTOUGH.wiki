@@ -123,4 +123,6 @@ Python does this differently.  Loops are just indicated by the indenting of the 
 
 ## Conditionals
 
+## Functions
+
 ## Python libraries
