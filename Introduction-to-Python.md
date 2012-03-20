@@ -76,17 +76,19 @@ However, more recently people realized that writing complex programs would be si
 
 Most modern programming languages like Python allow you to do define your own **classes**, which can be thought of effectively as customized data types.  Python takes what is called an 'object-oriented' approach, which means that all variables in Python are thought of as **objects** which can be of simple standard data types like integers or strings, or instances of your own special classes.
 
-### Properties and methods
+### The properties of an object
 
-Defining a class allows us to encapsulate all kinds of different pieces of information about something in one object.  These pieces of information are known as the **properties** of an object.  However, the object-oriented approach takes things one stage further, and allows us to encapsulate the behaviour of the object in our class as well.  So, our class can also define the things our objects can do, which are known as its **methods**.
-
-In Python, the properties and methods of any object are accessed using a **dot after the object's name**, followed by the name of the property or method we want to use.
+Defining a class allows us to encapsulate all kinds of different pieces of information about something in one object.  These pieces of information are known as the **properties** of an object.  In Python, the properties of any object are accessed using a **dot after the object's name**, followed by the name of the property or method we want to use.
 
 For example, a TOUGH2 grid contains collections of rock types, grid blocks, connections and generators (and some other information like run-time parameters).  We can define a class to represent individual grid blocks, another for rock types, and so on.  If we have a variable called `blk` which is an instance of our TOUGH2 grid block class, we can access its volume using `blk.volume`, its name using `blk.name`, etc.  This is because our class definition specified that grid blocks have the properties `name` and `volume`.
 
-Our object's properties can themselves be instances of other classes.  For example, our block class could have a `rocktype` property, which was an instance of our rock type class.  If the rock type class had a `permeability` property, we could then access the permeability in the block simply via `blk.rocktype.permeability`.  
+Our object's properties can themselves be instances of other classes.  For example, our block class could have a `rocktype` property, which was an instance of our rock type class.  If the rock type class had a `permeability` property, we could then access the permeability in the block simply via `blk.rocktype.permeability`.
 
-We can also define a class to represent a whole TOUGH2 grid, containing dictionaries of blocks, connections and so on.  Besides these properties, our class might also define some methods; for example a method called `check` telling the grid how to check itself for errors.  If we then had a grid called `grd` we could get it to check itself via `grd.check()`.
+### The methods of an object
+
+The object-oriented approach not only allows us to package together all the different properties of an object, but takes things one stage further, and allows us to encapsulate the behaviour of the object in our class as well.  So, our class can also define the things our objects can do, which are known as its **methods**.  
+
+Continuing with the example above, we can also define a class to represent a whole TOUGH2 grid, containing dictionaries of blocks, connections and so on.  Besides these properties, our class might also define some methods; for example a method called `check` telling the grid how to check itself for errors.  If we then had a grid called `grd` we could get it to check itself via `grd.check()`.
 
 Note that (as well as the dot after object's name) the method has brackets after it.  Methods can have **parameters** passed to them inside the brackets.  In the example above, the `check` method might either not expect any parameters, or it might have optional parameters that have been omitted.  Python method parameters can be either **required**, in which case they must be included when you call the method, or **optional**, in which case they can be left out.  Any that are left out are given default values, specified in the class definition.
 
