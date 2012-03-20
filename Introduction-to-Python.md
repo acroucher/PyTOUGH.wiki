@@ -34,9 +34,9 @@ If you have used other programming languages you will know that they all general
 
 In many other languages, you would first have to declare these variables as being integers before it would let you use them.  Python doesn't require this.  It just figures out what type a variable is according to the value it is assigned.  So in the example above, it knows `a` and `b` are integers because we have assigned integer values to them.  If we had typed `a = 6.5` it would have decided that `a` was a floating point number instead.
 
-In addition Python provides a number of other data types that are very useful and that you may not be familiar with.  Two of these data types are **lists** and **dictionaries**.
+In addition Python provides a number of other data types that are very useful and that you may not be familiar with.  Some of these are described below.
 
-### Lists and dictionaries
+### Other data types: lists, dictionaries etc.
 
 A **list** is a useful data type for storing **ordered collections** of items.  This is a bit like the 'array' data types in other languages, but more flexible.  For example, the items in a list don't all have to be of the same type.  It is also easy to add or remove items from lists, and Python will not worry that the dimension (i.e. length) of the list has changed.  Lists of items can be created by putting square brackets around them, e.g.:
 
@@ -55,3 +55,7 @@ which stores phone numbers for three people.  We can then access individual item
 `phone['Gabriel'] = 4100`
 
 Dictionaries are used frequently in PyTOUGH to store collections of items like TOUGH2 grid blocks, connections or generators, which we would like to be able to access by name.
+
+There are two other data types for storing collections of items that you may come across in PyTOUGH.  The **tuple** is very similar to a list.  The main difference is that once items have been added to a tuple, they cannot be changed.  Tuples are created using round brackets instead of square ones.  Their items can be accessed by index using square brackets, exactly as for a list.  So for example, `stuff = ('watch', 2, 3.5)` creates a tuple with three items in it.  We can access for example its second item via `stuff[1]`, but we cannot change its items or add or delete them.  One useful thing that tuples can be used for is to name items in a dictionary using two names instead of one.  For example, in PyTOUGH this is used to access a dictionary of connections between pairs of TOUGH2 grid blocks, using two-element tuples of block names.
+
+Finally, Python has a **set** data type for representing mathematical sets- simple unordered collections of items.  One of their useful properties is that sets cannot contain duplicate items.  So, for example, we can remove duplicate items from a list `x` simply by converting it to a set and then back to a list: `x = list(set(x))`.
