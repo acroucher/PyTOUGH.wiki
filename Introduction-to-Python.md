@@ -117,6 +117,10 @@ to print a list of indices with their corresponding list items next to them.
 
 ## Whitespace
 
+In the examples of loops in the previous section, you may have noticed that the loops don't have any statement at the end to indicate where the loop ends.  Other languages usually have a special statement (e.g. 'end do' in Fortran) to do this, or they use braces to indicate the start and end of loops.
+
+Python does this differently.  Loops are just indicated by the indenting of the code.  So the end of the loop is indicated by the point at which the code isn't indented anymore.  (Even in other languages that use special statements to indicate the end of a loop, it's a good idea to indent the code in the loop, to make it easier to read.)
+
 ## Conditionals
 
 ## Python libraries
