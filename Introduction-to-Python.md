@@ -82,7 +82,7 @@ Defining a class allows us to encapsulate all kinds of different pieces of infor
 
 For example, a TOUGH2 grid contains collections of rock types, grid blocks, connections and generators (and some other information like run-time parameters).  We can define a class to represent individual grid blocks, another for rock types, and so on.  If we have a variable called `blk` which is an instance of our TOUGH2 grid block class, we can access its volume using `blk.volume`, its name using `blk.name`, etc.  This is because our class definition specified that grid blocks have the properties `name` and `volume`.
 
-Our object's properties can themselves be instances of other classes.  For example, our block class could have a `rocktype` property, which was an instance of our rock type class.  If the rock type class had a `permeability` property, we could then access the permeability in the block simply via `blk.rocktype.permeability`.
+Our object's properties can themselves be instances of other classes.  For example, our block class could have a `rocktype` property, which was an instance of our rock type class.  If the rock type class had a `permeability` property, we could then access the permeability in the block simply via `blk.rocktype.permeability`.  If you see strings of names with dots in between them in your scripts, that is because there are classes nested inside each other in this way. 
 
 ### The methods of an object
 
