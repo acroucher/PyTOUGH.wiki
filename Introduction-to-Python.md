@@ -10,6 +10,8 @@ If you haven't used Python before (even if you have used another programming lan
 
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
+There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
+
 ## How to run Python
 
 ### The interactive Python environment
