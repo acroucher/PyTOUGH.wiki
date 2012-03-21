@@ -1,3 +1,5 @@
+This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself. 
+
 ## What is Python?
 
 Python is a general-purpose programming language. It is free and open-source, and runs
