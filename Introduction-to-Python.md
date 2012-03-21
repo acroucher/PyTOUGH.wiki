@@ -2,8 +2,7 @@ This page contains a brief introduction to the Python language.  If you already 
 
 ## What is Python?
 
-Python is a general-purpose programming language. It is free and open-source, and runs
-on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).  Python is easy to learn and very versatile, so it is used for all kinds of different things.  This means that if you make a bit of effort to learn it, you can use it not only to make use of PyTOUGH, but to do lots of other useful things as well.
+[Python](http://www.python.org) is a general-purpose programming language. It is free and open-source, and runs on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).  Python is easy to learn and very versatile, so it is used for all kinds of different things.  This means that if you make a bit of effort to learn it, you can use it not only to make use of PyTOUGH, but to do lots of other useful things as well.
 
 ## How to run Python
 
