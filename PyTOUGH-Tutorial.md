@@ -1,6 +1,7 @@
 This tutorial is designed to help you get started using PyTOUGH.  It provides a basic introduction to Python concepts that you will need to make use of PyTOUGH, and describes basic usage of PyTOUGH itself.
 
 ## Contents:
+* [What is PyTOUGH?](https://github.com/acroucher/PyTOUGH/wiki/What-is-PyTOUGH%3F)
 * [Introduction to Python](https://github.com/acroucher/PyTOUGH/wiki/Introduction-to-Python)
 * MULgraph geometry files
 * TOUGH2 data files
