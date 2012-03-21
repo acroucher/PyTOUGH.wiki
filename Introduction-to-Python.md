@@ -156,13 +156,29 @@ Code inside functions is again indented from the left margin, just as in loops a
 
 As well as basic commands like the the ones we have introduced above, Python contains a range of **libraries** of more specialized commands (and class definitions).  For example, to get access to mathematical functions (e.g. trigonometric functions) you can import the `math` library.
 
-The simplest way to import a library in Python is by typing `import` followed by the name of the library.  You can do this anywhere in your code, as long as it comes before any statements that use commands in that library.  So for example you can import the `math` library simply using `import math`.  After that, for example, you can access the sine function using `math.sin`.  If you import a library in this way, you need to put the name of the library before any of the commands in it.  That may look a bit cumbersome, but it has the advantage that if you have a particular command present in two different libraries, they can't get mixed up because they will have different prefixes.
+The simplest way to import a library in Python is by typing `import` followed by the name of the library.  You can do this anywhere in your code, as long as it comes before any statements that use commands in that library.  So for example you can import the `math` library simply using
 
-If you don't like the name of the library, you can rename it as something else as you import it (for example, if it's a long name and you can't be bothered typing it in all the time).  For example, if you imported the `math` library using `import math as m`, you could then type `m.sin` to access the sine function.
+`import math`
 
-You can also import only the commands in the library that you need, rather than all of them.  So for example if we only wanted the `sin` and `cos` functions from the `math` library, we can import just them by typing `from math import sin, cos`.  We could then use these functions directly without having to prefix them with the name of the `math` library.
+After that, for example, you can access the sine function using `math.sin`.  If you import a library in this way, you need to put the name of the library before any of the commands in it.  That may look a bit cumbersome, but it has the advantage that if you have a particular command present in two different libraries, they can't get mixed up because they will have different prefixes.
 
-Finally, if we do want to import everything from a library, but don't want to have to put the name of the library in front of every command in it, we can again use the `from` command with the wildcard `*`.  For example `from math import *` would import everything from the `math` library (like `import math`) but not require us to prefix `math` in front of any mathematical functions we wanted to use.
+If you don't like the name of the library, you can rename it as something else as you import it (for example, if it's a long name and you can't be bothered typing it in all the time).  For example, if you imported the `math` library using
+
+`import math as m`
+
+you could then type `m.sin` to access the sine function.
+
+You can also import only the commands in the library that you need, rather than all of them.  So for example if we only wanted the `sin` and `cos` functions from the `math` library, we can import just them by typing
+
+`from math import sin, cos`
+
+We could then use these functions directly without having to prefix them with the name of the `math` library.
+
+Finally, if we do want to import everything from a library, but don't want to have to put the name of the library in front of every command in it, we can again use the `from` command with the wildcard `*`.  For example:
+
+`from math import *`
+
+would import everything from the `math` library (like `import math`) but not require us to prefix `math` in front of any mathematical functions we wanted to use.
 
 ### Additional libraries
 
