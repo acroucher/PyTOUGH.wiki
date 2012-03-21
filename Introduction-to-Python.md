@@ -162,6 +162,24 @@ You can also import only the commands in the library that you need, rather than 
 
 Finally, if we do want to import everything from a library, but don't want to have to put the name of the library in front of every command in it, we can again use the `from` command with the wildcard `*`.  For example `from math import *` would import everything from the `math` library (like `import math`) but not require us to prefix `math` in front of any mathematical functions we wanted to use.
 
+### Additional libraries
+
+Python is used for a huge range of different programming tasks, and people have written a lot of their own additional Python libraries for special purposes.  Many of these are freely available (like Python itself).  If you have these additional libraries installed on your computer, you can import them and then use them just like any other library.
+
+PyTOUGH is one of these additional Python libraries.  It contains a number of different sub-libraries for handling different aspects of TOUGH2 simulations, and these can be imported into your scripts as you need them.
+
+PyTOUGH makes use of several other additional libraries.  The most important of these is the Numerical Python library (see below).
+
+### The Numerical Python library
+
+PyTOUGH makes a lot of use of the [Numerical Python](http://numpy.scipy.org/) library ('numpy' for short).  This is a library for carrying out efficient numerical computation in Python.
+
+If you import any of the PyTOUGH libraries, PyTOUGH will have imported Numerical Python already, so you don't need to import it yourself in order to use it.  PyTOUGH always imports it using the command `import numpy as np`, so you have access to anything in Numerical Python by prefixing it with `np.`
+
+Numerical Python introduces a special new data type for arrays, the `np.array`.  Like arrays in other languages like Fortran, the length of an array must be defined before you can use it, and the elements of the array must all be of the same type.  This means that arrays are less flexible than lists, but more efficient for numerical computations.
+
+You can create an array `a` from a list of numbers `l` using `l = np.array(l)`.  It's also possible to read arrays directly from text files.  Once you have your data in arrays, you have access to a large range of numerical machinery in Numerical Python, e.g. linear algebra routines, Fourier transforms and statistical calculations.  These can be useful particularly for analysis of results from your simulations.
+
 ## Further information
 
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
