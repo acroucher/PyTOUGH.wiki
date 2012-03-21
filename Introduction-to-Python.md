@@ -132,7 +132,9 @@ Conditionals (or 'if statements') are handled in Python in much the same way as 
         block.rocktype = rock3
     print 'n =', n
 
-Note that the statements in the `if` block are indented, as they are in a loop.  Also note that to compare two objects to see if they are equal, you need to use a double equals sign (`==`).  A single equals sign means you are making one object equal to another one (as in the second line of the code above).  On the third line, you can see another operator, `+=`.  Writing `n += 1` is just a shorthand way of saying `n = n + 1`.  You can do similar things with the `-=`, `*=` and `/=` operators.
+Note that the statements in the `if` block are indented, as they are in a loop.  The `print` statement at the end is not part of the conditional, as it isn't indented.
+
+Also note that to compare two objects to see if they are equal, you need to use a double equals sign (`==`).  A single equals sign means you are making one object equal to another one (as in the second line of the code above).  On the third line, you can see another operator, `+=`.  Writing `n += 1` is just a shorthand way of saying `n = n + 1`.  You can do similar things with the `-=`, `*=` and `/=` operators.
 
 The code above also illustrates how to use `elif` (short for 'else if') and `else` tests in your conditionals.
 
