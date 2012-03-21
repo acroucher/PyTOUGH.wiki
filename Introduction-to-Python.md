@@ -200,6 +200,10 @@ You can create an array `a` from a list of numbers `l` using `a = np.array(l)`. 
 
 ## Further information
 
+Here we have only covered the basics of what you need to know about Python to get started with PyTOUGH.  
+
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
 There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
+
+Once again, it is highly recommended to go through a more detailed Python tutorial (like the ones listed at the top of this page) before you start diving into PyTOUGH.
