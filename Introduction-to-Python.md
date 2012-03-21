@@ -117,9 +117,24 @@ to print a list of indices with their corresponding list items next to them.
 
 In the examples of loops in the previous section, you may have noticed that the loops don't have any statement at the end to indicate where the loop ends.  Other languages usually have a special statement (e.g. 'end do' in Fortran) to do this, or they use braces to indicate the start and end of loops.
 
-Python does this differently.  Loops are just indicated by the indenting of the code.  So the end of the loop is indicated by the point at which the code isn't indented anymore.  (Even in other languages that use special statements to indicate the end of a loop, it's a good idea to indent the code in the loop, to make it easier to read.)
+Python does this differently.  Loops are just indicated by the indenting of the code from the left margin.  So the end of the loop is indicated by the point at which the code isn't indented anymore.  (Even in other languages that use special statements to indicate the end of a loop, it's a good idea to indent the code in the loop, to make it easier to read.)
 
 ## Conditionals
+
+Conditionals (or 'if statements') are handled in Python in much the same way as in other languages.  The `if` keyword is just followed by the condition, which is followed by a colon at the end of the line, for example:
+
+    if block.name == 'AR214':
+        block.rocktype = rock1
+        n += 1
+    elif block.name == 'AR314':
+        block.rocktype = rock2
+    else:
+        block.rocktype = rock3
+    print 'n =', n
+
+Note that the statements in the `if` block are indented, as they are in a loop.  Also note that to compare two objects to see if they are equal, you need to use a double equals sign (`==`).  A single equals sign means you are making one object equal to another one (as in the second line of the code above).  On the third line, you can see another operator, `+=`.  Writing `n += 1` is just a shorthand way of saying `n = n + 1`.  You can do similar things with the `-=`, `*=` and `/=` operators.
+
+The code above also illustrates how to use `elif` (short for 'else if') and `else` tests in your conditionals.
 
 ## Functions
 
