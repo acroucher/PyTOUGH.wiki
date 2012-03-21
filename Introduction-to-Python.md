@@ -152,6 +152,16 @@ Code inside functions is again indented from the left margin, just as in loops a
 
 ## Python libraries
 
+### Importing libraries
+
+Python contains a range of **libraries** of more specialized commands, as well as basic ones like the commands we have introduced above.  For example, to get access to mathematical functions (e.g. trigonometric functions) you can import the `math` library.
+
+The simplest way to import a library in Python is by typing `import` followed by the name of the library.  You can do this anywhere in your code, as long as it comes before any statements that use commands in that library.  So for example you can import the `math` library simply using `import math`.  After that, for example, you can access the `sin` function using `math.sin`.  If you import a library in this way, you need to put the name of the library before any of the commands in it.
+
+You can also import only the commands in the library that you need, rather than all of them.  So for example if we only wanted the `sin` and `cos` functions from the `math` library, we can import just them by typing `from math import sin, cos`.  We could then use these functions directly without having to prefix them with the name of the `math` library.
+
+Finally, if we do want to import everything from a library, but don't want to have to put the name of the library in front of every command in it, we can again use the `from` command with the wildcard '*'.  For example `from math import *` would import everything from the `math` library (like `import math`) but not require us to prefix `math` in front of any mathematical functions we wanted to use.
+
 ## Further information
 
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
