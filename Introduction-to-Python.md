@@ -1,14 +1,9 @@
-This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself. 
+This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself.  If you aren't familiar with Python (even if you have used another programming language before), you should read it.
 
 ## What is Python?
 
 Python is a general-purpose programming language. It is free and open-source, and runs
-on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).
-
-If you haven't used Python before (even if you have used another programming language), this section will give you a very basic introduction to it.  However, it is highly recommended that you do one of the many Python tutorials available online, e.g.
-
-* http://docs.python.org/tutorial/
-* http://wiki.python.org/moin/BeginnersGuide
+on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).  Python is easy to learn and very versatile, so it is used for all kinds of different things.  This means that if you make a bit of effort to learn it, you can use it not only to make use of PyTOUGH, but to do lots of other useful things as well.
 
 ## How to run Python
 
@@ -195,12 +190,15 @@ You can create an array `a` from a list of numbers `l` using `a = np.array(l)`. 
 
 ## Further information
 
-Here we have only covered the basics of what you need to know about Python to get started with PyTOUGH.  
+Here we have only covered the basics of Python- enough to get you started with PyTOUGH.  
 
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
 There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
 
-Once again, it is highly recommended to go through a more detailed Python tutorial (like the ones listed at the top of this page) before you start diving into PyTOUGH.
+Before you try to do anything complicated with PyTOUGH, it is highly recommended that you do one of the many Python tutorials available online, e.g.
+
+* http://docs.python.org/tutorial/
+* http://wiki.python.org/moin/BeginnersGuide
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
