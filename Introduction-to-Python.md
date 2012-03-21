@@ -202,3 +202,5 @@ More in-depth information about Python can be found on the [Python website](http
 There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
 
 Once again, it is highly recommended to go through a more detailed Python tutorial (like the ones listed at the top of this page) before you start diving into PyTOUGH.
+
+[Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
