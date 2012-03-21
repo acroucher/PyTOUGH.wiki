@@ -19,13 +19,6 @@ The simplest way to run Python interactively is by typing `python` at the comman
 ### Python scripts
 The real power of Python, however, lies in using it to write **scripts** to automate complex or repetitive tasks.  To do this, you can just type Python commands into a text file (using a plain text editor) and save the file with a `.py` file extension.  To run the script, you can just type `python` followed by the name of the file.  For example if your script file is called `create_grid.py`, you can run it by typing `python create_grid.py`.
 
-Doing things using scripts has various advantages, including:
-
-* you can get a script to do complex things that would take a long time to do any other way
-* once you have written the script, you can run it as many times as you like, with no extra effort
-* you can save time by making copies of old scripts and editing them to solve new problems
-* a script provides an exact record of what you did to solve the problem- useful if you have to re-visit it later
-
 ## Data types in Python
 
 ### Basic data types
