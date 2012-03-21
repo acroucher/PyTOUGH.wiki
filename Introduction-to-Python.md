@@ -132,13 +132,23 @@ Conditionals (or 'if statements') are handled in Python in much the same way as 
         block.rocktype = rock3
     print 'n =', n
 
-Note that the statements in the `if` block are indented, as they are in a loop.  The `print` statement at the end is not part of the conditional, as it isn't indented.
+Note that the statements in the `if` block are indented, just as they are in a loop.  The `print` statement at the end is not part of the conditional, as it isn't indented.
 
 Also note that to compare two objects to see if they are equal, you need to use a double equals sign (`==`).  A single equals sign means you are making one object equal to another one (as in the second line of the code above).  On the third line, you can see another operator, `+=`.  Writing `n += 1` is just a shorthand way of saying `n = n + 1`.  You can do similar things with the `-=`, `*=` and `/=` operators.
 
 The code above also illustrates how to use `elif` (short for 'else if') and `else` tests in your conditionals.
 
 ## Functions
+
+We can define functions or subroutines (for pieces of code that we want to call repeatedly) using the `def` statment, followed by the name of the function, and in brackets after it, any arguments that we want to pass into the function.  For example:
+
+    def f(x, a = 0.0):
+        dx = x - a
+        return dx*dx + 2 * dx - 1
+
+defines a function `f` of the argument `x` and returns a value.  Besides the required argument `x`, there is an optional one `a` which is given the default value of zero if not specified.  In other words, `b = f(x)` and `b = f(x, 0.0)` would both return the same value.
+
+Code inside functions is again indented from the left margin, just as in loops and conditionals.
 
 ## Python libraries
 
