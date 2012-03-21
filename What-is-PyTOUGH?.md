@@ -4,7 +4,7 @@ PyTOUGH is a tool for making it easier to use the TOUGH2 simulator.  As well as 
 
 TOUGH2 takes its input for a simulation from a model input data file, which is a fixed-format text file that is not very easy for humans to read.  The positions of the data on each line of the file are important, so that small errors like the accidental omission or insertion of an extra character or even a space can mean the difference between a model that runs correctly, and one that doesn't run at all (or perhaps worse, does run but contains subtle errors that are hard to detect).
 
-Using PyTOUGH, it is possible to create TOUGH2 data input files without having to know anything about TOUGH2's peculiar data file format.
+Using PyTOUGH, it is possible to create TOUGH2 data input files without having to know anything about TOUGH2's data file format.
 
 Graphical interfaces have been written for TOUGH2, which can also help prepare data input files.  However, because TOUGH2 is a complex simulator, such interfaces usually end up limiting its full potential- otherwise, the interface itself would have to be impossibly complicated.  PyTOUGH, on the other hand, does not limit the capabilities of TOUGH2 at all, but rather extends them.
 
