@@ -20,7 +20,7 @@ PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Pyt
 
 This module defines a `mulgrid` class, which represents the entire contents of a MULgraph geometry file.  The definition of this class specifies what properties and methods a `mulgrid` object will have.
 
-Its **properties** include things like the geometry's vertices, columns and layers, connections between the columns, surface elevations, and wells- in fact, everything present in the geometry file.
+Its **properties** include things like the geometry's nodes (vertices), columns and layers, connections between the columns, surface elevations, and wells- in fact, everything present in the geometry file.
 
 It has **methods** for carrying out tasks like reading from and writing to disk, generating simple irregular rectangular 3-D grid geometries, checking for errors, as well as manipulations such as translation, rotation, local grid refinement and fitting surface elevations from topographic data.
 
@@ -28,11 +28,23 @@ The contents of a MULgraph geometry file can be read from disk into a `mulgrid` 
 
 `geo = mulgrid('geom.dat')`
 
-This creates a `mulgrid` object called `geo` and reads its contents from the file `geom.dat`.
+This creates a `mulgrid` object called `geo` and reads its contents from a file with the name `'geom.dat'`.
+
+Printing a `mulgrid` object (by typing, for example, `print geo`, or just `geo`) will print a quick summary of the vital statistics of the grid geometry- including how many nodes, columns, layers etc. it contains.
 
 ## The properties of a `mulgrid` object
 
 ### Header information
+
+At the top of a MULgraph geometry file there is a collection of 'header' information with general properties of the grid geometry.  This information is represented in the `mulgrid` object by the following properties:
+
+* `type`
+* `convention`
+* `atmosphere type`
+* atmosphere volume
+* atmosphere connection and
+* unit type
+
 
 ### Vertices, columns, connections and layers
 
