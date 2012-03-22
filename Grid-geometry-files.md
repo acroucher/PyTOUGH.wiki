@@ -12,3 +12,8 @@ The MULgraph geometry file format assumes a **layered** grid structure in the ve
 
 ## The PyTOUGH `mulgrids` module
 
+PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Python scripts.  You can import it (like any other Python library) using a command like:
+
+`from mulgrids import *`
+
+This module defines a `mulgrid` class, which represents the entire contents of a MULgraph geometry file.
