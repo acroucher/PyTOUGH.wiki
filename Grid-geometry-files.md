@@ -41,10 +41,9 @@ At the top of a MULgraph geometry file there is a collection of 'header' informa
 * `type`
 * `convention`
 * `atmosphere type`
-* atmosphere volume
-* atmosphere connection and
-* unit type
-
+* `atmosphere volume`
+* `atmosphere connection`
+* `unit type`
 
 ### Vertices, columns, connections and layers
 
