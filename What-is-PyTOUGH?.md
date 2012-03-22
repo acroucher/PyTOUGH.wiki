@@ -12,6 +12,12 @@ Graphical interfaces have been written for TOUGH2, which can also help prepare d
 
 Increasingly, it is necessary to carry out complex TOUGH2 simulations, involving for example numerous linked model runs carried out in batches, with the input for one run possibly depending on the output of a previous one.  This can't be done efficiently either by preparing data input files manually or via a graphical interface.  However, it can be done relatively easily using PyTOUGH.
 
+## Post-processing and analysis of TOUGH2 results
+
+Like its input, TOUGH2's output is in the form of text files with their own unique format.  The tables of results are human-readable, but are not easily read in any automatic way except via software written specially for the job.
+
+PyTOUGH contains such software, so that results files from TOUGH2 can be read directly into arrays in computer memory, where they can be manipulated, post-processed, analysed, compared with field data, used to modify input for further runs, plotted and so on.
+
 ## Scripting
 
 PyTOUGH enables TOUGH2 simulations to be done using a **scripting** approach.  A script is a simple program written in a high-level scripting language, in which things like model grids, data input files, or model output are all treated as variables which can be manipulated by the script.  A script can automate some or all of the preparation, running, post-processing and analysis of model results.
