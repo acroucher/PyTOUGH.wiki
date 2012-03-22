@@ -3,7 +3,7 @@ This tutorial is designed to help you get started using PyTOUGH.  It explains wh
 ## Contents:
 * [What is PyTOUGH?](https://github.com/acroucher/PyTOUGH/wiki/What-is-PyTOUGH%3F)
 * [Introduction to Python](https://github.com/acroucher/PyTOUGH/wiki/Introduction-to-Python)
-* MULgraph geometry files
+* [Grid geometry files](https://github.com/acroucher/PyTOUGH/wiki/Grid-geometry-files)
 * TOUGH2 data files
 * TOUGH2 listing files
 * TOUGH2 initial condition and save files
