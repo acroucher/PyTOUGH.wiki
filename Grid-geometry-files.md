@@ -1,1 +1,14 @@
-MULgraph geometry files
+## Model geometry
+
+TOUGH2 uses a flexible 'finite volume' formulation, in which the model grid is described only as a set of blocks and the connections between them.  The blocks are given volumes, and the connections are assigned areas and distances, but nothing is referenced to any particular coordinate system.
+
+For grid generation, and also for post-processing of model results, a coordinate system is usually needed, so that we know where the model grid blocks would be in the real world.  For this it is often convenient to have a separate **geometry file** which defines the grid geometrically in space.  This can then be used to generate the grid block volumes and connection data that TOUGH2 needs, and also to plot the model results spatially.
+
+## MULgraph geometry files
+
+AUTOUGH2 (the University of Auckland version of TOUGH2) is usually used in conjunction with a **MULgraph geometry file** containing the geometric description of the model grid.  This is named after MULgraph, the graphical interface for TOUGH2 developed at the University of Auckland in the 1990s.  However, the MULgraph geometry file format can be used independently of MULgraph itself.
+
+The MULgraph geometry file format assumes a **layered** grid structure in the vertical direction, but allows arbitrary unstructured polygonal **columns** in the horizontal.  It can represent surface topography by allowing blocks in the top layer to have different heights, or blocks in the uppermost layers to be completely absent.  A simple representation of well tracks can also be included in the MULgraph geometry file.
+
+## The PyTOUGH `mulgrids` module
+
