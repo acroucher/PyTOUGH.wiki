@@ -20,9 +20,9 @@ PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Pyt
 
 This module defines a `mulgrid` class, which represents the entire contents of a MULgraph geometry file.  The definition of this class specifies what properties and methods a `mulgrid` object will have.
 
-Its properties include things like the geometry's vertices, columns and layers, connections between the columns, surface elevations, and wells- in fact, everything present in the geometry file.
+Its **properties** include things like the geometry's vertices, columns and layers, connections between the columns, surface elevations, and wells- in fact, everything present in the geometry file.
 
-It has methods for carrying out tasks like reading from and writing to disk, generating simple irregular rectangular 3-D grid geometries, checking for errors, as well as manipulations such as translation, rotation, local grid refinement and fitting surface elevations from topographic data.
+It has **methods** for carrying out tasks like reading from and writing to disk, generating simple irregular rectangular 3-D grid geometries, checking for errors, as well as manipulations such as translation, rotation, local grid refinement and fitting surface elevations from topographic data.
 
 The contents of a MULgraph geometry file can be read from disk into a `mulgrid` object simply using a command like:
 
