@@ -8,15 +8,15 @@ Using PyTOUGH, it is possible to create TOUGH2 data input files without having t
 
 Graphical interfaces have been written for TOUGH2, which can also help prepare data input files.  However, because TOUGH2 is a complex simulator, such interfaces usually end up limiting its full potential- otherwise, the interface itself would have to be impossibly complicated.  PyTOUGH, on the other hand, does not limit the capabilities of TOUGH2 at all, but rather extends them.
 
-## Automating TOUGH2 simulations
-
-Increasingly, it is necessary to carry out complex TOUGH2 simulations, involving for example numerous linked model runs carried out in batches, with the input for one run possibly depending on the output of a previous one.  This can't be done efficiently either by preparing data input files manually or via a graphical interface.  However, it can be done relatively easily using PyTOUGH.
-
 ## Post-processing and analysis of TOUGH2 results
 
 Like its input, TOUGH2's output is in the form of text files with their own unique format.  The tables of results are human-readable, but are not easily read in any automatic way except via software written specially for the job.
 
 PyTOUGH contains such software, so that results files from TOUGH2 can be read directly into arrays in computer memory, where they can be manipulated, post-processed, analysed, compared with field data, used to modify input for further runs, plotted and so on.
+
+## Automating TOUGH2 simulations
+
+Increasingly, it is necessary to carry out complex TOUGH2 simulations, involving for example numerous linked model runs carried out in batches, with the input for one run possibly depending on the output of a previous one.  This can't be done efficiently either by preparing data input files manually or via a graphical interface.  However, it can be done relatively easily using PyTOUGH.
 
 ## Scripting
 
