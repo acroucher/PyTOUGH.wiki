@@ -24,7 +24,7 @@ Its properties include things like the geometry's vertices, columns and layers, 
 
 It has methods for carrying out tasks like reading from and writing to disk, generating simple irregular rectangular 3-D grid geometries, checking for errors, as well as manipulations such as translation, rotation, local grid refinement and fitting surface elevations from topographic data.
 
-The contents of a MULgraph geometry file can be read from disk into a `mulgrid` object using a command like:
+The contents of a MULgraph geometry file can be read from disk into a `mulgrid` object simply using a command like:
 
 `geo = mulgrid('geom.dat')`
 
