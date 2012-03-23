@@ -73,7 +73,7 @@ The `column` class also contains other properties which don't correspond to anyt
 
 returns a list of the names of all the columns in our grid with areas less than 1000 square metres, and surface elevations above 500 m.
 
-The `column` class also has its own methods.  For example, you can find out if a point with horizontal grid coordinates `p` (a 2-D array) is inside a particular column using a statement like:
+The `column` class also has its own methods.  For example, you can find out if a point with horizontal grid coordinates `p` (a 2-D array) is inside a particular column using the `contains_point()` method:
 
     if geo.column['abc'].contains_point(p):
         # do something
