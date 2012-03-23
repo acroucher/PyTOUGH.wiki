@@ -40,7 +40,7 @@ At the top of a MULgraph geometry file there is a collection of 'header' informa
 
 As an example, if we have a geometry object called `geo`, as above, then we can find its atmosphere type by typing `geo.atmosphere_type`.  This will return an integer, corresponding to the type of atmosphere blocks present in the model: zero for a single atmosphere block, 1 for an atmosphere block over each column, or 2 for no atmosphere blocks.
 
-### Nodes, columns, connections, layers and wells
+### Nodes, columns, layers, wells and connections
 
 The properties of a `mulgrid` object that are usually of most interest are those corresponding to its collections of nodes (vertices), columns, connections, layers and wells.  Although these are all quite different types of objects, they are stored in a `mulgrid` object, and hence accessed, in a similar way.
 
@@ -67,14 +67,24 @@ What sort of thing are we getting when we type `geo.column['abc']`?  It is in fa
 
 which will return a floating point number representing the surface elevation at that column.
 
-The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the horizontal area of the column.
+The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the horizontal area of the column.  So the following line:
+
+[col.name for col in geo.columnlist if col.area < 1000]
+
+returns a list of the names of all the columns in our grid with areas less than 1000 square metres.
 
 The `column` class also has its own methods.  For example, you can find out if a point with horizontal grid coordinates `p` (a 2-D array) is inside a particular column using a statement like:
 
     if geo.column['abc'].contains_point(p):
         # do something
 
-node etc classes
+#### Nodes, layers and wells
+
+There are also `node`, `layer` and `well` properties in a `mulgrid` object which are dictionaries of these objects, accessed by name.  Just as for columns, there are corresponding lists (`nodelist`, `layerlist` and `welllist`) for accessing them by index.
+
+In each case, these properties return objects of type `node`, `layer` or `well`, which are all classes defined in the `mulgrids` module.
+
+#### Connections
 
 ## The methods of a `mulgrid` object
 
