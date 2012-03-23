@@ -151,6 +151,10 @@ defines a function `f` of the argument `x` and returns a value.  Besides the req
 
 Code inside functions is again indented from the left margin, just as in loops and conditionals.
 
+## Comments
+
+In Python you can add comments to your code by using the hash `#` symbol.  Anything on that line after the hash will be treated as a comment.
+
 ## Python libraries
 
 ### Importing libraries
