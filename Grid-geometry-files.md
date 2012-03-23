@@ -40,7 +40,25 @@ At the top of a MULgraph geometry file there is a collection of 'header' informa
 
 As an example, if we have a geometry object called `geo`, as above, then we can find its atmosphere type by typing `geo.atmosphere_type`.  This will return an integer, corresponding to the type of atmosphere blocks present in the model: zero for a single atmosphere block, 1 for an atmosphere block over each column, or 2 for no atmosphere blocks.
 
-### Nodes, columns, connections and layers
+### Nodes, columns, connections, layers and wells
+
+The properties of a `mulgrid` object that are usually of most interest are those corresponding to its collections of nodes (vertices), columns, connections, layers and wells.  Although these are all quite different types of objects, they are stored in a `mulgrid` object, and hence accessed, in a similar way.
+
+Take columns, for example.  The `column` property of a `mulgrid` object is a dictionary containing all the grid columns, accessed by column name.  So if we have a geometry object `geo`, the column with the name `'abc'` is accessed by
+
+`geo.column['abc']`
+
+This is useful if we want to access columns by name.  Sometimes, we want to access them by index instead.  For this, there is the `columnlist` property, which again provides access to the columns, but in the form of a list instead of a dictionary, enabling access by index.  So for example the 100th column, which in Python will have the index 99 (as indices start from zero), can be accessed by
+
+`geo.columnlist[99]`
+
+The most common use of this is when we wish to loop over all the columns in the grid, in order:
+
+    for col in geo.columnlist:
+        # do something with col
+
+
+node etc classes
 
 ## The methods of a `mulgrid` object
 
