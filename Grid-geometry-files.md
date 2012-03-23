@@ -61,10 +61,18 @@ The most common use of this is when we wish to loop over all the columns in the 
 
 #### What is a column?
 
-What sort of thing are we getting when we type `geo.column['abc']`?  It is in fact another kind of Python object, an instance of the `column` class defined in the `mulgrids` module.  This class represents columns in a MULgraph geometry file, so it has properties like `name`, `centre`, `surface`, and `node`, which is a list of the nodes at the corners of the column.  So, we can find the surface elevation of our column named 'abc' simply using
+What sort of thing are we getting when we type `geo.column['abc']`?  It is in fact another kind of Python object, an instance of the `column` class defined in the `mulgrids` module.  This class represents columns in a MULgraph geometry file, so it has properties like `name`, `centre`, `surface`, and `node`, which is a list of the nodes at the corners of the column.  So, for example, we can find the surface elevation of our column named 'abc' simply using
 
 `geo.column['abc'].surface`
 
+which will return a floating point number representing the surface elevation at that column.
+
+The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the horizontal area of the column.
+
+The `column` class also has its own methods.  For example, you can find out if a point with horizontal grid coordinates `p` (a 2-D array) is inside a particular column using a statement like:
+
+    if geo.column['abc'].contains_point(p):
+        # do something
 
 node etc classes
 
