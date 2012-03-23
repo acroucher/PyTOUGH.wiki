@@ -62,3 +62,4 @@ node etc classes
 
 ## The methods of a `mulgrid` object
 
+[Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
