@@ -69,7 +69,7 @@ which will return a floating point number representing the surface elevation at 
 
 The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the horizontal area of the column.  So the following line:
 
-[col.name for col in geo.columnlist if col.area < 1000]
+`[col.name for col in geo.columnlist if col.area < 1000]`
 
 returns a list of the names of all the columns in our grid with areas less than 1000 square metres.
 
