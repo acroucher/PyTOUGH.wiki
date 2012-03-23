@@ -40,7 +40,7 @@ At the top of a MULgraph geometry file there is a collection of 'header' informa
 
 As an example, if we have a geometry object called `geo`, as above, then we can find its atmosphere type by typing `geo.atmosphere_type`.  This will return an integer, corresponding to the type of atmosphere blocks present in the model: zero for a single atmosphere block, 1 for an atmosphere block over each column, or 2 for no atmosphere blocks.
 
-### Vertices, columns, connections and layers
+### Nodes, columns, connections and layers
 
 ## The methods of a `mulgrid` object
 
