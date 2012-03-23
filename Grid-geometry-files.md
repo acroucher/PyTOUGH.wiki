@@ -36,14 +36,7 @@ Printing a `mulgrid` object (by typing, for example, `print geo`, or just `geo`)
 
 ### Header information
 
-At the top of a MULgraph geometry file there is a collection of 'header' information with general properties of the grid geometry.  This information is represented in the `mulgrid` object by the following properties:
-
-* `type`
-* `convention`
-* `atmosphere type`
-* `atmosphere volume`
-* `atmosphere connection`
-* `unit type`
+At the top of a MULgraph geometry file there is a collection of 'header' information with general properties of the grid geometry.  This information is represented in the `mulgrid` object by the following properties: `type`, `convention`, `atmosphere type`, `atmosphere volume`, `atmosphere connection` and `unit type`.
 
 ### Vertices, columns, connections and layers
 
