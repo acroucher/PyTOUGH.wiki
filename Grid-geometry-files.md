@@ -44,6 +44,8 @@ As an example, if we have a geometry object called `geo`, as above, then we can 
 
 The properties of a `mulgrid` object that are usually of most interest are those corresponding to its collections of nodes (vertices), columns, connections, layers and wells.  Although these are all quite different types of objects, they are stored in a `mulgrid` object, and hence accessed, in a similar way.
 
+#### The `column` and `columnlist` properties
+
 Take columns, for example.  The `column` property of a `mulgrid` object is a dictionary containing all the grid columns, accessed by column name.  So if we have a geometry object `geo`, the column with the name `'abc'` is accessed by
 
 `geo.column['abc']`
@@ -56,6 +58,12 @@ The most common use of this is when we wish to loop over all the columns in the 
 
     for col in geo.columnlist:
         # do something with col
+
+#### What is a column?
+
+What sort of thing are we getting when we type `geo.column['abc']`?  It is in fact another kind of Python object, an instance of the `column` class defined in the `mulgrids` module.  This class represents columns in a MULgraph geometry file, so it has properties like `name`, `centre`, `surface`, and `node`, which is a list of the nodes at the corners of the column.  So, we can find the surface elevation of our column named 'abc' simply using
+
+`geo.column['abc'].surface`
 
 
 node etc classes
