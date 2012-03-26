@@ -86,7 +86,9 @@ In each case, these properties return objects of type `node`, `layer` or `well`,
 
 A `node` object is relatively simple, as it just represents a named vertex in the grid.  It has `name` and `pos` properties which are its label (a string) and horizontal position (a 2-D array).  It also has a `column` property which is a set containing all the columns the node belongs to.
 
-`layer` objects also have a `name` property, and also `bottom`, `top` and `centre` properties (all floats) representing their vertical location.  (The `name` properties of nodes and layers are either 2 or 3 characters long, depending on the naming convention of the MULgraph grid- i.e. the value of its `convention` property.)
+`layer` objects also have a `name` property, and also `bottom`, `top` and `centre` properties (all floats) representing their vertical location.  (The `name` properties of nodes and layers are either 2 or 3 characters long, depending on the naming convention of the MULgraph grid- i.e. the value of its `convention` property.)  For convenience, `layer` objects also have a `thickness` property which is just the difference between the `top` and `bottom` of the layer.
+
+A `well` object can represent a deviated well track in the model.  Besides its `name`, its main property is `pos` which is a list of 3-D points containing the nodes of the track.  Even a vertical well needs two points to define its top and bottom.  For any well, a `well` object has some convenience properties such as `head` which is the first element of `pos`, `bottom` which is the last element and `num_deviations` which is just one less than the number of elements of `pos` (i.e. the number of line segments in the well track).  A `well` object also has a method `elevation_pos()` which takes an elevation and returns the horizontal position of the point in the well at that elevation.  For a vertical well this is just the same as the horizontal position of the wellhead, but for a deviated well it is interpolated down the well deviations. 
 
 #### Connections
 
