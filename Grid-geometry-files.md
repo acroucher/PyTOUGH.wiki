@@ -106,7 +106,9 @@ This will return the connection between the specified columns, provided that suc
 
 A `mulgrid` object also has some properties related to the blocks it will contain when used to create a TOUGH2 grid.
 
-The `block_name_list` property is a list of all the block names in the geometry's corresponding TOUGH2 grid.  There is also a `num_blocks` property which is just the length of this list.  In addition, there are `num_underground_blocks` and `num_atmosphere_blocks` which return the numbers of non-atmosphere and atmosphere blocks respectively (the sum of which will add up to `num_blocks`).  The number of atmosphere blocks will depend on the `atmosphere_type` property- it could be equal to zero, one or the number of columns.
+The `block_name_list` property is a list of all the block names in the geometry's corresponding TOUGH2 grid.  This is not necessarily a simple product of the column and layer names, because varying surface topography can cause some of the upper blocks to be omitted.  The block names in this list are in the same order as they will appear in a TOUGH2 data file.
+
+There is also a `num_blocks` property which is just the length of this list.  In addition, there are `num_underground_blocks` and `num_atmosphere_blocks` which return the numbers of non-atmosphere and atmosphere blocks respectively (the sum of which will add up to `num_blocks`).  The number of atmosphere blocks will depend on the `atmosphere_type` property- it could be equal to zero, one or the number of columns.
 
 The `block_name_index` property is a dictionary, indexed by block name.  It returns the index of the block name in the `block_name_list` list.
 
