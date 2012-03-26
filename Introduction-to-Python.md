@@ -131,11 +131,11 @@ The code above also illustrates how to use `elif` (short for 'else if') and `els
 
 Some of the things that we would need a loop to do in other languages can be done very neatly in Python without a loop, but using a one-liner called a **list comprehension** instead.  This is just a special way of constructing a list.
 
-For example, suppose that (for some reason) we wanted to know the squares of the even numbers from 0 to 9.  We could write a loop that iterated from 0 to 9, tested if the number was even, and if so, printed its square or added it to a list.  In Python, however, we can create a list with the required result simply using:
+For example, suppose that (for some reason) we wanted to know the squares of the even numbers from 0 to 9.  We could write a loop that iterated from 0 to 9, tested if the number was even, and if so, printed its square or added it to a list.  In Python, however, we can create a list with the required result with a single statement:
 
     [i*i for i in range(10) if i%2 == 0]
 
-You can see it has a `for` part which iterates from 0 to 9 (10 numbers in all), just as in a loop.  After that, it also contains a conditional which tests if the number is even (the `%` is the 'modulo' operator, or remainder after integer division, so `if i%2 == 0` tests if `i` is divisible by 2, i.e. even).  Finally, the first part of the comprehension says what to return from each number in the loop, in this case its square.  So the result is:
+You can see this 'list comprehension' has a `for` part which iterates from 0 to 9 (10 numbers in all), just as in a loop.  After that, it also contains a conditional which tests if the number is even (the `%` is the 'modulo' operator, or remainder after integer division, so `if i%2 == 0` tests if `i` is divisible by 2, i.e. even).  Finally, the first part of the comprehension says what to return from each number in the loop, in this case its square.  So the result is:
 
     [0, 4, 16, 36, 64]
 
