@@ -100,7 +100,7 @@ The main difference between connections and columns etc. is that the `connection
 
 `geo.connection['991','983']`
 
-This will return the connection between the specified columns, provided that such a connection actually exists in the grid.  Note also that the column names must be in the right order (the same order they are defined in the MULgraph geometry file).
+This will return the connection between the specified columns, provided that such a connection actually exists in the grid.  Note also that the column names in the pair must be in the right order (the same way they are defined in the 'CONNECTIONS' section MULgraph geometry file).  If the pair is given in reverse order (e.g. `geo.connection['983','991']` above) then an error will result, because no such connection exists.
 
 ## The methods of a `mulgrid` object
 
