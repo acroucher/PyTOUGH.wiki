@@ -131,7 +131,7 @@ The code above also illustrates how to use `elif` (short for 'else if') and `els
 
 Some of the things that we would need a loop to do in other languages can be done very neatly in Python without a loop, but using a one-liner called a **list comprehension** instead.  This is just a special way of constructing a list.
 
-For example, suppose that (for some reason) we wanted to know the squares of the even numbers from 0 to 9.  We could write a loop that iterated from 0 to 9, tested if the number was even, and if so, printed its square or added it to a list.  In Python, however, we can create a list with the required result with a single statement:
+For example, suppose that (for some reason) we wanted to know the squares of the even numbers from 0 to 9.  We could write a loop that iterated from 0 to 9, tested if the number was even, and if so, printed its square or added it to a list.  In Python, however, we can create a list with the required result using a single statement:
 
     [i*i for i in range(10) if i%2 == 0]
 
