@@ -84,6 +84,10 @@ There are also `node`, `layer` and `well` properties in a `mulgrid` object which
 
 In each case, these properties return objects of type `node`, `layer` or `well`, which are all classes defined in the `mulgrids` module.
 
+A `node` object is relatively simple, as it just represents a named vertex in the grid.  It has `name` and `pos` properties which are its label (a string) and horizontal position (a 2-D array).  It also has a `column` property which is a set containing all the columns the node belongs to.
+
+`layer` objects also have a `name` property, and also `bottom`, `top` and `centre` properties (all floats) representing their vertical location.  (The `name` properties of nodes and layers are either 2 or 3 characters long, depending on the naming convention of the MULgraph grid- i.e. the value of its `convention` property.)
+
 #### Connections
 
 ## The methods of a `mulgrid` object
