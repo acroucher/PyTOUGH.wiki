@@ -14,7 +14,7 @@ MULgraph geometry files can also be used in conjunction with TOUGH2, rather than
 
 ## The PyTOUGH `mulgrids` module
 
-PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Python scripts.  You can import it (like any other Python library) using a command like:
+PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Python scripts.  You can import it (like any other Python library) using the `import` command, e.g.:
 
 `from mulgrids import *`
 
