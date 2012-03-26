@@ -94,7 +94,7 @@ A `well` object can represent a deviated well track in the model.  Besides its `
 
 As for columns, nodes etc., a `mulgrid` object also has `connection` and `connectionlist` properties which identify which columns are connected horizontally.  Each connection is an instance of the `connection` class defined in the `mulgrids` module.  Its main property is `column` which is a two-element list of `column` objects.  It also has a `node` property which is a list of the nodes in the face connecting the two columns.
 
-The main difference between connections and columns etc. is that the `connection` dictionary property of a `mulgrid` is indexed not by single names (like column names) but by *pairs* of names.  So if we have a `mulgrid` object `geo` which contains two connected columns named '991' and '983', we can access the connection between them using:
+The main difference between connections and columns etc. is that the `connection` dictionary property of a `mulgrid` is indexed not by single names (like column names) but by **pairs** of names.  So if we have a `mulgrid` object `geo` which contains two connected columns named '991' and '983', we can access the connection between them using:
 
 `geo.connection['991','983']`
 
