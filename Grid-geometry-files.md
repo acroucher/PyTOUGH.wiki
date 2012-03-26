@@ -102,6 +102,14 @@ The main difference between connections and columns etc. is that the `connection
 
 This will return the connection between the specified columns, provided that such a connection actually exists in the grid.  Note also that the column names in the pair must be in the right order (the same way they are defined in the 'CONNECTIONS' section MULgraph geometry file).  If the pair is given in reverse order (e.g. `geo.connection['983','991']` above) then an error will result, because no such connection exists.
 
+### Block name properties
+
+A `mulgrid` object also has some properties related to the blocks it will contain when used to create a TOUGH2 grid.
+
+The `block_name_list` property is a list of all the block names in the geometry's corresponding TOUGH2 grid.  There is also a `num_blocks` property which is just the length of this list.  In addition, there are `num_underground_blocks` and `num_atmosphere_blocks` which return the numbers of non-atmosphere and atmosphere blocks respectively (the sum of which will add up to `num_blocks`).
+
+The `block_name_index` property is a dictionary, indexed by block name.  It returns the index of the block name in the `block_name_list` list.
+
 ## The methods of a `mulgrid` object
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
