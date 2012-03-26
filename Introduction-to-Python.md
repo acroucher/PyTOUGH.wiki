@@ -1,4 +1,4 @@
-This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself.  If you aren't familiar with Python (even if you have used another programming language before), you should read it.
+This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself.  If you aren't familiar with Python (even if you have used another programming language before), you should read it before learning how to use PyTOUGH itself.
 
 ## What is Python?
 
@@ -205,7 +205,7 @@ You can create an array `a` from a list of numbers `l` using `a = np.array(l)`. 
 
 ## Further information
 
-Here we have only covered the basics of Python- enough to get you started with PyTOUGH.  
+Here we have covered only the basics of Python- enough to get you started with PyTOUGH.  
 
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
