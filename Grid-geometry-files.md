@@ -69,7 +69,7 @@ What sort of thing are we getting when we type `geo.column['abc']`?  It is in fa
 
 which will return a floating point number representing the surface elevation at that column.
 
-The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the horizontal area of the column.  So the following line:
+The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the cross-sectional area of the column.  So the following line:
 
 `[col.name for col in geo.columnlist if col.area < 1000 and col.surface > 500]`
 
