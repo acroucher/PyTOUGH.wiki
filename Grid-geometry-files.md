@@ -124,9 +124,17 @@ The `block_name_index` property is a dictionary, indexed by block name.  It retu
 
 `geo.write()`
 
+### Adding and deleting nodes, columns, layers, wells and connections
+
+`add_node()`, `delete_node()` etc.  Not usually used directly.
+
 ### Creating rectangular grids
 
 `rectangular()`
+
+### Checking
+
+`check()`
 
 ### Fitting surface topography
 
@@ -140,26 +148,18 @@ The `block_name_index` property is a dictionary, indexed by block name.  It retu
 
 `refine()`, `split_column()`
 
-### Optimizing grid quality
-
-`optimize()`
-
-### Checking
-
-`check()`
-
 ### Searching
 
 `nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
+
+### Optimizing grid quality
+
+`optimize()`
 
 ### Visualization
 
 `layer_plot()`, `slice_plot()`, `line_plot()`, `well_values()`
 
 `write_vtk()`
-
-### Adding and deleting nodes, columns, layers, wells and connections
-
-`add_node()`, `delete_node()` etc.  Not usually used directly.
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
