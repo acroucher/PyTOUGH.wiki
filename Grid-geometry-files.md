@@ -112,6 +112,54 @@ There is also a `num_blocks` property which is just the length of this list.  In
 
 The `block_name_index` property is a dictionary, indexed by block name.  It returns the index of the block name in the `block_name_list` list.
 
+### Boundary properties
+
+`bounds`, `boundary_nodes`, `boundary_columns`, `boundary_polygon`
+
 ## The methods of a `mulgrid` object
+
+### Reading and writing
+
+`geo = mulgrid('geom.dat')`
+
+`geo.write()`
+
+### Creating rectangular grids
+
+`rectangular()`
+
+### Fitting surface topography
+
+`fit_surface()`
+
+### Translation and rotation
+
+`translate()`, `rotate()`
+
+### Local grid refinement
+
+`refine()`, `split_column()`
+
+### Optimizing grid quality
+
+`optimize()`
+
+### Checking
+
+`check()`
+
+### Searching
+
+`nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
+
+### Visualization
+
+`layer_plot()`, `slice_plot()`, `line_plot()`, `well_values()`
+
+`write_vtk()`
+
+### Adding and deleting nodes, columns, layers, wells and connections
+
+`add_node()`, `delete_node()` etc.  Not usually used directly.
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
