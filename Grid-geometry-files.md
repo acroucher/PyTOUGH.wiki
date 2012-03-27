@@ -114,7 +114,11 @@ The `block_name_index` property is a dictionary, indexed by block name.  It retu
 
 ### Boundary properties
 
-`bounds`, `boundary_nodes`, `boundary_columns`, `boundary_polygon`
+Sometimes it is useful to be able to identify the horizontal boundary of the grid geometry- for assigning boundary conditions, for example.  A `mulgrid` object has some properties for this.
+
+If we just need to know the horizontal extent of the grid geometry, the `bounds` property returns a two-element list containing the coordinates of the bottom-left and top-right corners of the 'bounding box' of the grid (each represented as a 2-D array).  The `boundary_polygon` property returns the simplest possible polygon (a list of 2-D arrays) representing the outer boundary of the grid geometry.  This is formed from the coordinates of the grid nodes on the boundary, but intermediate points along straight sides of the boundary are removed.
+
+There are also two properties for identifying grid nodes and columns along the outer boundary.  The `boundary_nodes` property returns an ordered list of nodes along the boundary, while the `boundary_columns` property returns a set containing the columns along it.
 
 ## The methods of a `mulgrid` object
 
