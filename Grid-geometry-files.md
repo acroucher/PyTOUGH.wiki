@@ -10,7 +10,7 @@ AUTOUGH2 (the University of Auckland version of TOUGH2) is usually used in conju
 
 The MULgraph geometry file format assumes a **layered** grid structure in the vertical direction, but allows arbitrary unstructured polygonal **columns** in the horizontal.  It can represent surface topography by allowing blocks in the top layer to have different heights, or blocks in the uppermost layers to be completely absent.  A simple representation of well tracks can also be included in the MULgraph geometry file.
 
-MULgraph geometry files can also be used in conjunction with TOUGH2, rather than AUTOUGH2.  Conversely, most of PyTOUGH can still be used without using MULgraph geometry files, if preferred.
+MULgraph geometry files can also be used in conjunction with TOUGH2, as well as AUTOUGH2.  Conversely, most of PyTOUGH can still be used without using MULgraph geometry files, if preferred.
 
 ## The PyTOUGH `mulgrids` module
 
