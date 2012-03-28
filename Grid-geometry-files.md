@@ -128,7 +128,7 @@ There are also two properties for identifying grid nodes and columns along the o
 
 ### Reading and writing
 
-The contents a MULgraph geometry file can be read into a `mulgrid` object using its `read()` method.  If we have created a `mulgrid` called `geo` and we have geometry file named `geom.dat`, we can read it in using:
+The contents a MULgraph geometry file can be read into a `mulgrid` object using its `read()` method.  If we have created a `mulgrid` called `geo` and we have geometry file named 'geom.dat', we can read it in using:
 
 `geo.read('geom.dat')`
 
