@@ -26,11 +26,15 @@ Its **properties** include things like the geometry's nodes (vertices), columns 
 
 It has **methods** for carrying out tasks like reading from and writing to disk, generating simple irregular rectangular 3-D grid geometries, checking for errors, as well as manipulations such as translation, rotation, local grid refinement and fitting surface elevations from topographic data.
 
-The contents of a MULgraph geometry file can be read from disk into a `mulgrid` object simply using a command like:
+As for any Python class, an empty `mulgrid` object can be created by calling the name of the class itself as a method.  For example:
+
+`geo = mulgrid()`
+
+creates an empty `mulgrid` object called `geo`.  Often, however, we want to create a `mulgrid` object that is not empty, but has its contents read from a MULgraph geometry file on disk.  This can be done using a command like:
 
 `geo = mulgrid('geom.dat')`
 
-This creates a `mulgrid` object called `geo` and reads its contents from a file with the name `'geom.dat'`.
+In this case, the contents of the geometry file 'geom.dat' will be read into the object `geo`.
 
 Printing a `mulgrid` object (by typing, for example, `print geo`, or just `geo`) will print a quick summary of the vital statistics of the grid geometry- including how many nodes, columns, layers etc. it contains.
 
