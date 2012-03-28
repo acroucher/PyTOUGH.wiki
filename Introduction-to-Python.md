@@ -1,10 +1,14 @@
 This page contains a brief introduction to the Python language.  If you already know Python, you can skip it and go straight to the tutorial pages on PyTOUGH itself.  If you aren't familiar with Python (even if you have used another programming language before), you should read it before learning how to use PyTOUGH itself.
 
-## What is Python?
+## Contents
+* [What is Python?](#whatis)
+* [How to run Python](#howtorun)
+
+## <a name="whatis"></a>What is Python?
 
 [Python](http://www.python.org) is a general-purpose programming language. It is free and open-source, and runs on many diﬀerent computer operating systems (Linux, Windows, Mac OS X and others).  Python is easy to learn and very versatile, so it is used for all kinds of different things.  This means that if you make a bit of effort to learn it, you can use it not only to make use of PyTOUGH, but to do lots of other useful tasks as well.
 
-## How to run Python
+## <a name="howtorun"></a>How to run Python
 
 ### The interactive Python environment
 
