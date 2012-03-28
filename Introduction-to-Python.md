@@ -3,6 +3,16 @@ This page contains a brief introduction to the Python language.  If you already 
 ## Contents
 * [What is Python?](#whatis)
 * [How to run Python](#howtorun)
+* [Data types in Python](#datatypes)
+* [Customized data types](#customtypes)
+* [Loops](#loops)
+* [Whitespace](#whitespace)
+* [Conditionals](#conditionals)
+* [List comprehensions](#comprehensions)
+* [Functions](#functions)
+* [Comments](#comments)
+* [Libraries](#libraries)
+* [Further information](#info)
 
 ## <a name="whatis"></a>What is Python?
 
@@ -17,7 +27,7 @@ The simplest way to run Python interactively is by typing `python` at the comman
 ### Python scripts
 The real power of Python, however, lies in using it to write **scripts** to automate complex or repetitive tasks.  To do this, you can just type Python commands into a text file (using a plain text editor) and save the file with a `.py` file extension.  To run the script, you can just type `python` followed by the name of the file.  For example if your script file is called `create_grid.py`, you can run it by typing `python create_grid.py`.
 
-## Data types in Python
+## <a name="datatypes"></a>Data types in Python
 
 ### Basic data types
 
@@ -59,7 +69,7 @@ The **tuple** is very similar to a list.  The main difference is that once items
 
 Python also has a **set** data type for representing mathematical sets- simple unordered collections of items.  One of their useful properties is that sets cannot contain duplicate items.  So, for example, we can remove duplicate items from a list `x` simply by converting it to a set and then back to a list: `x = list(set(x))`.
 
-## Customized data types
+## <a name="customtypes"></a>Customized data types
 
 You can do a lot using just the data types described above.  In the old days, people had to write all their programs using only simple data types, because that's all there was.  TOUGH2 itself was originally written mostly using only integers, floating point numbers, strings and arrays of these.
 
@@ -85,7 +95,7 @@ Continuing with the example above, we can also define a class to represent a who
 
 As you can see, an object's methods are accessed using a dot after the object's name, just like its properties.  In addition, the method has brackets after it.  Methods can have **parameters** passed to them inside the brackets.  In the example above, there aren't any parameters inside the brackets, so the `check` method might either not expect any parameters, or it might have optional parameters that have been omitted.  Python method parameters can be either **required**, in which case they must be included when you call the method, or **optional**, in which case they can be left out.  Any that are left out are given default values, specified in the class definition.
 
-## Loops
+## <a name="loops"></a>Loops
 
 Most languages provide means for looping over collections of items (e.g. elements of an array) using an integer index.  Python generalizes this by allowing loops over the items of any list, whether it contains integers or other objects.
 
@@ -106,13 +116,13 @@ If we are in fact interested in the index of the list item as well as the item i
 
 to print a list of indices with their corresponding list items next to them.
 
-## Whitespace
+## <a name="whitespace"></a>Whitespace
 
 In the examples of loops in the previous section, you may have noticed that the loops don't have any statement at the end to indicate where the loop ends.  Other languages usually have a special statement (e.g. 'end do' in Fortran) to do this, or they use braces to indicate the start and end of loops.
 
 Python does this differently.  Loops are just indicated by the indenting of the code from the left margin.  So the end of the loop is indicated by the point at which the code isn't indented anymore.  (Even in other languages that use special statements to indicate the end of a loop, it's a good idea to indent the code in the loop, to make it easier to read.)
 
-## Conditionals
+## <a name="conditionals"></a>Conditionals
 
 Conditionals (or 'if statements') are handled in Python in much the same way as in other languages.  The `if` keyword is just followed by the condition, which is followed by a colon at the end of the line, for example:
 
@@ -131,7 +141,7 @@ Also note that to compare two objects to see if they are equal, you need to use 
 
 The code above also illustrates how to use `elif` (short for 'else if') and `else` tests in your conditionals.
 
-## List comprehensions
+## <a name="comprehensions"></a>List comprehensions
 
 Some of the things that we would need a loop to do in other languages can be done very neatly in Python without a loop, but using a one-liner called a **list comprehension** instead.  This is just a special way of constructing a list.
 
@@ -143,7 +153,7 @@ You can see this 'list comprehension' has a `for` part which iterates from 0 to 
 
     [0, 4, 16, 36, 64]
 
-## Functions
+## <a name="functions"></a>Functions
 
 We can define functions or subroutines (for pieces of code that we want to call repeatedly) using the `def` statment, followed by the name of the function, and in brackets after it, any arguments that we want to pass into the function.  For example:
 
@@ -155,11 +165,11 @@ defines a function `f` of the argument `x` and returns a value.  Besides the req
 
 Code inside functions is again indented from the left margin, just as in loops and conditionals.
 
-## Comments
+## <a name="comments">Comments
 
 In Python you can add comments to your code by using the hash `#` symbol.  Anything on that line after the hash will be treated as a comment.
 
-## Python libraries
+## <a name="libraries"></a>Python libraries
 
 ### Importing libraries
 
@@ -207,7 +217,7 @@ Numerical Python introduces a special new data type for arrays, the `np.array`. 
 
 You can create an array `a` from a list of numbers `l` using `a = np.array(l)`.  It's also possible to read arrays directly from text files.  Once you have your data in arrays, you have access to a large range of numerical machinery in Numerical Python, e.g. linear algebra routines, Fourier transforms and statistical calculations.  These can be useful particularly for analysis of results from your simulations.
 
-## Further information
+## <a name="info"></a>Further information
 
 Here we have covered only the basics of Python- enough to get you started with PyTOUGH.  
 
