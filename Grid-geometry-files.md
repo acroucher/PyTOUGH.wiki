@@ -136,7 +136,11 @@ However, usually we just want to create the `mulgrid` object and read its conten
 
 `geo = mulgrid('geom.dat')`
 
-If we have edited a `mulgrid` object- for example, rotated it or fitted some surface topography- we will want to be able
+If we have edited a `mulgrid` object- for example, rotated it or fitted some surface topography- we will want to be able to write the altered `mulgrid` object to disk.  For this, we can use the `write()` method.  For example:
+
+`geo.write('altered_geom.dat')`
+
+This will create a new geometry file 'altered_geom.dat' and write `geo` to it.  If we have read a geometry file in, and want to write it back out to the same file (having altered it in the meantime), we can omit the file name:
 
 `geo.write()`
 
