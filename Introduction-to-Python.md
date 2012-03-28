@@ -11,7 +11,7 @@ This page contains a brief introduction to the Python language.  If you already 
 * [List comprehensions](#comprehensions)
 * [Functions](#functions)
 * [Comments](#comments)
-* [Libraries](#libraries)
+* [Python libraries](#libraries)
 * [Further information](#info)
 
 ## <a name="whatis"></a>What is Python?
@@ -165,7 +165,7 @@ defines a function `f` of the argument `x` and returns a value.  Besides the req
 
 Code inside functions is again indented from the left margin, just as in loops and conditionals.
 
-## <a name="comments">Comments
+## <a name="comments"></a>Comments
 
 In Python you can add comments to your code by using the hash `#` symbol.  Anything on that line after the hash will be treated as a comment.
 
