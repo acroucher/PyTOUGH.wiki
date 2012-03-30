@@ -168,9 +168,7 @@ Besides the block sizes in each direction, the `rectangular()` method has other 
 
 ### Checking
 
-A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.
-
-The errors the `check()` method can find are:
+A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.  The errors the `check()` method can find are:
 
 * missing connections between adjacent columns
 * duplicate connections
