@@ -166,7 +166,7 @@ You can even create more sophisticated sequences of block sizes using the mathem
 
 Besides the block sizes in each direction, the `rectangular()` method has other optional parameters for controlling things like the naming convention, the atmosphere type and the grid origin (grids are by default created with bottom left corner at (0, 0) and the top surface at elevation 0).
 
-### Checking
+### Checking for errors
 
 A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.  The errors the `check()` method can find are:
 
