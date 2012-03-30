@@ -51,6 +51,8 @@ This creates a list variable called `things` with three items, in this case an i
 
 The individual items of a list can be accessed by their index.  As with most languages (other than Fortran), list indices start at zero, so the first item of the list above is `things[0]`, the second is `things[1]`, etc.  In Python you can also use negative indices to access items from the end of the list.  So the last element of the list above could be accessed by `things[-1]`, the second to last by `things[-2]`, and so on.
 
+Lists can be 'added' together to form longer lists, using the `+` operator.  For example, `[1, 2.0, 'three'] + ['six', 4, 3.0]` gives the result `[1, 2.0, 'three','six', 4, 3.0]`.  You can also use the `*` operator to add copies of lists together, so `[1, 2] * 3` gives `[1, 2, 1, 2, 1, 2]`.
+
 A **dictionary** is a data type used for storing collections of items that we wish to refer to by **name** rather than index.  Since the items are not referred to by index, they are not ordered.  Like lists, dictionaries can contain items of different types.  A dictionary can be created using curly brackets `{}` instead of square ones.  For example, we can create a simple phone-book dictionary as follows:
 
 `phone={‘Eric’:8155, ‘Fred’:2350, ‘Wilma’:4667}`
