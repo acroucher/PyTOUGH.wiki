@@ -156,7 +156,7 @@ In general, it is usually not necessary to use these methods directly.  There ar
 
 The `rectangular()` method of a `mulgrid` object can be used to create general regular or irregular rectangular grids.  The sizes of the grid blocks in each of the x, y and z directions are specified as lists or arrays.  For example, the command
 
-`geo=mulgrid().rectangular([100] * 20, [150] * 25, [10] * 15)`
+`geo = mulgrid().rectangular([100] * 20, [150] * 25, [10] * 15)`
 
 creates a geometry `geo` with 20 blocks in the x direction, each 100 m in size, 25 blocks in the y direction, each 150 m in size, and 15 layers, each 10 m thick.  The syntax here makes use of the multiplication operator `*` for Python lists, which appends copies of a list onto the end of itself, so you don't have to write out the whole list.
 
