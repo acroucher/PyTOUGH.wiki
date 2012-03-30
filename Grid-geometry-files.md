@@ -162,7 +162,9 @@ creates a geometry `geo` with 20 blocks in the x direction, each 100 m in size, 
 
 Irregular rectangular grids can be constructed just by passing to the `rectangular()` method lists of block sizes that are not uniform.  For example, passing as the first argument `[100] * 5 + [50] * 20 + [100] * 5` gives a grid where the block sizes in the x direction are 100 m in size at the edges of the grid and 50 m in the middle.
 
-You can even create more sophisticated sequences of block sizes using the mathematical functions in the Numerical Python library.  For example, you could use `np.logspace(1, 3, 10)` to create an array of 10 sizes that increase logarithmically from 10 ^ 1 to 10 ^ 3. 
+You can even create more sophisticated sequences of block sizes using the mathematical functions in the Numerical Python library.  For example, you could use `np.logspace(1, 3, 100)` to create an array of 10 sizes that increase logarithmically from 10^1 to 10^3.
+
+Besides the block sizes in each direction, the `rectangular()` method has other optional parameters for controlling things like the naming convention, the atmosphere type and the grid origin (grids are by default created with bottom left corner at (0, 0) and the top surface at elevation 0).
 
 ### Checking
 
