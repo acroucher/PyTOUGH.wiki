@@ -146,7 +146,11 @@ This will create a new geometry file 'altered_geom.dat' and write `geo` to it.  
 
 ### Adding and deleting nodes, columns, layers, wells and connections
 
-`add_node()`, `delete_node()` etc.  Not usually used directly.
+A `mulgrid` object has methods for adding and deleting nodes, columns, layers, wells and connections.  For example, `geo.add_node(n)` will add the node `n` to the geometry `geo`, and `geo.delete_node('abc')` will delete the node with name 'abc'.  For columns, layers etc. the 'add' method similarly takes an object of the appropriate type and adds it to the geometry, whereas the 'delete' method takes the name of the object to be deleted, and deletes it.
+
+The delete methods will delete not only the object specified, but any other types of associated objects that no longer make sense after the deletion.  For example, deleting a column will also cause any connections from that column to other columns to be deleted.
+
+In general, it is usually not necessary to use these methods directly.  There are higher-level methods for common tasks like creating rectangular grids or doing local refinement.
 
 ### Creating rectangular grids
 
