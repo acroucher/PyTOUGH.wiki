@@ -168,7 +168,23 @@ Besides the block sizes in each direction, the `rectangular()` method has other 
 
 ### Checking
 
-`check()`
+A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.
+
+The errors the `check()` method can find are:
+
+* missing connections between adjacent columns
+* duplicate connections
+* 'orphaned' nodes (that don't belong to any column)
+* columns with centres specified outside themselves
+* layers with centres specified outside themselves
+
+This method returns a value, either `True` if no errors were found or `False` if the geometry has problems.  If there are problems it will also print out their details.
+
+The `fix` parameter of this method can be used to fix any problems that are found, so for example:
+
+`geo.check(fix=True)`
+
+checks the object `geo` and fixes any errors.  The `fix` parameter is set to `False` by default.
 
 ### Fitting surface topography
 
