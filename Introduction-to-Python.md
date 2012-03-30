@@ -165,6 +165,8 @@ defines a function `f` of the argument `x` and returns a value.  Besides the req
 
 Code inside functions is again indented from the left margin, just as in loops and conditionals.
 
+The example function above returned a value, but this need not be so.  You can define functions that don't return any value, just by not including a `return` statement in them.  Then they act like a 'subroutine' in Fortran.
+
 ## <a name="comments"></a>Comments
 
 In Python you can add comments to your code by using the hash `#` symbol.  Anything on that line after the hash will be treated as a comment.
