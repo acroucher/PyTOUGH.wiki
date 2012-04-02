@@ -193,14 +193,14 @@ The main input parameter to the `fit_surface()` method is the topographic data, 
     topo = np.loadtxt('topo.txt')
     geo.fit_surface(topo)
 
-If you have areas of the grid where there are no data (or possibly if your data set is very noisy), you will need to specify smoothing.  There are two smoothing parameters, `alpha` and `beta`.  The first controls the gradients in the fitted surface, so specifying a higher value will result in a flatter surface.  The second controls curvature in the fitted surface (the fitted bilinear surface on a quadrilateral column can have curvature), so specifying a higher value will result in surface with less curvature.  The values you need will depend on various factors including the grid column sizes, so in general it's a good idea to try a few values until you get a good compromise between following the data closely and avoiding oscillations.  Normally the gradient parameter `alpha` is more important than the curvature parameter `beta`.
+If you have areas of the grid where there are no data (or possibly if your data set is very noisy), you will need to specify **smoothing**.  There are two smoothing parameters, `alpha` and `beta`.  The first controls the gradients in the fitted surface, so specifying a higher value will result in a flatter surface.  The second controls curvature in the fitted surface (the fitted bilinear surface on a quadrilateral column can have curvature), so specifying a higher value will result in surface with less curvature.  The values you need will depend on various factors including the grid column sizes, so in general it's a good idea to try a few values until you get a good compromise between following the data closely and avoiding oscillations.  Normally the gradient parameter `alpha` is more important than the curvature parameter `beta`.
 
-You can also fit only a selected part of the grid (leaving the rest alone) using the `columns` parameter.  For example we could fit only columns within a certain radius `r` of a selected point `p` like this:
+You can also **fit only a selected part of the grid** (leaving the rest alone) using the `columns` parameter.  For example we could fit only columns within a certain radius `r` of a selected point `p` like this:
 
     fit_cols =  [col for col in geo.columnlist if np.linalg.norm(col.centre - p) <= radius]
     geo.fit_surface(topo, columns = fit_cols)
 
-Depending on the data and the layer structure of the grid, the fitted surface may at times be very close to the boundary between two grid layers.  This can result in very thin surface blocks on top of the model, which TOUGH2 may not like.  To avoid this, use the `layer_snap` parameter, which specifies a minimum surface block thickness.  If the difference between a column surface and a layer boundary is less than this value, the column surface will be 'snapped' to the elevation of the bottom of the layer, eliminating any very thin surface blocks.
+Depending on the data and the layer structure of the grid, the fitted surface may at times be very close to the boundary between two grid layers.  This can result in very **thin surface blocks** on top of the model, which TOUGH2 may not like.  To avoid this, use the `layer_snap` parameter, which specifies a minimum surface block thickness.  If the difference between a column surface and a layer boundary is less than this value, the column surface will be 'snapped' to the elevation of the bottom of the layer, eliminating any very thin surface blocks.
 
 ### Translation and rotation
 
