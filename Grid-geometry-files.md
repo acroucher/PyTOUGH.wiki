@@ -184,13 +184,13 @@ ensures that no surface blocks will have thicknesses less than 1 m.
 
 `mulgrid` objects can be translated and rotated using the `translate()` and `rotate()` methods.
 
-The `translate()` method takes a single parameter, a three-element array with the required shift values in each direction (x,y,z).  So for example we can shift a geometry object `geo` 1 km west using:
+The `translate()` method takes a single parameter, a three-element list or array with the required shift values in each direction (x,y,z).  So for example we can shift a geometry object `geo` 1 km west using:
 
-`geo.translate(np.array([-1.e3, 0., 0.]))`
+`geo.translate([-1.e3, 0., 0.])`
 
 or 2 km north and 500 m up using:
 
-`geo.translate(np.array([0., 2.e3, 500.]))`
+`geo.translate([0., 2.e3, 500.])`
 
 The `rotate()` method rotates grids in the horizontal plane and has two parameters, `angle` and `centre`, so we can rotate the grid any desired angle about any centre point.  If the `centre` (a two-element array) is not specified, it is taken as the horizontal centre of the grid.  The `angle` parameter is in degrees clockwise, so:
 
