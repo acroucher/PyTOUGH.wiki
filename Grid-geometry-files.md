@@ -144,14 +144,6 @@ This will create a new geometry file 'altered_geom.dat' and write `geo` to it.  
 
 `geo.write()`
 
-### Adding and deleting nodes, columns, layers, wells and connections
-
-A `mulgrid` object has methods for adding and deleting nodes, columns, layers, wells and connections.  For example, `geo.add_node(n)` will add the node `n` to the geometry `geo`, and `geo.delete_node('abc')` will delete the node with name 'abc'.  For columns, layers etc. the 'add' method similarly takes an object of the appropriate type and adds it to the geometry, whereas the 'delete' method takes the name of the object to be deleted, and deletes it.
-
-The delete methods will delete not only the object specified, but any other types of associated objects that no longer make sense after the deletion.  For example, deleting a column will also cause any connections from that column to other columns to be deleted.
-
-In general, it is usually not necessary to use these methods directly.  There are higher-level methods for common tasks like creating rectangular grids or doing local refinement.
-
 ### Creating rectangular grids
 
 The `rectangular()` method of a `mulgrid` object can be used to create general regular or irregular rectangular grids.  The sizes of the grid blocks in each of the x, y and z directions are specified as lists or arrays.  For example, the command
@@ -165,24 +157,6 @@ Irregular rectangular grids can be constructed just by passing to the `rectangul
 You can also create more sophisticated sequences of block sizes using the mathematical functions in the Numerical Python library.  For example, you can use `np.logspace(1, 3, 100)` to create an array of 10 sizes that increase logarithmically from 10<sup>1</sup> to 10<sup>3</sup> m.
 
 Besides the block sizes in each direction, the `rectangular()` method has other optional parameters for controlling things like the naming convention, the atmosphere type and the grid origin (grids are by default created with bottom left corner at (0, 0) and the top surface at elevation 0).
-
-### Checking for errors
-
-A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.  The errors the `check()` method can find are:
-
-* missing connections between adjacent columns
-* duplicate connections
-* 'orphaned' nodes (that don't belong to any column)
-* columns with centres specified outside themselves
-* layers with centres specified outside themselves
-
-This method returns a value, either `True` if no errors were found or `False` if the geometry has problems.  If there are problems it will also print out their details.
-
-The `fix` parameter of this method can be used to fix any problems that are found, so for example:
-
-`geo.check(fix=True)`
-
-checks the object `geo` and fixes any errors found.  The `fix` parameter is set to `False` by default.
 
 ### Fitting surface topography
 
@@ -208,7 +182,21 @@ ensures that no surface blocks will have thicknesses less than 1 m.
 
 ### Translation and rotation
 
-`translate()`, `rotate()`
+`mulgrid` objects can be translated and rotated using the `translate()` and `rotate()` methods.
+
+The `translate()` method takes a single parameter, a three-element array with the required shift values in each direction (x,y,z).  So for example we can shift a geometry object `geo` 1 km west using:
+
+`geo.translate(np.array([-1.e3, 0., 0.]))`
+
+or 2 km north and 500 m up using:
+
+`geo.translate(np.array([0., 2.e3, 500.]))`
+
+The `rotate()` method rotates grids in the horizontal plane and has two parameters, `angle` and `centre`, so we can rotate the grid any desired angle about any centre point.  If the `centre` (a two-element array) is not specified, it is taken as the horizontal centre of the grid.  The `angle` parameter is in degrees clockwise, so:
+
+`geo.rotate(45)`
+
+rotates the grid 45 degrees clockwise about its centre.
 
 ### Local grid refinement
 
@@ -218,9 +206,31 @@ ensures that no surface blocks will have thicknesses less than 1 m.
 
 `nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
 
-### Optimizing grid quality
+### Checking for errors
 
-`optimize()`
+A `mulgrid` object can check itself for errors (and optionally fix them) using the `check()` method.  The errors the `check()` method can find are:
+
+* missing connections between adjacent columns
+* duplicate connections
+* 'orphaned' nodes (that don't belong to any column)
+* columns with centres specified outside themselves
+* layers with centres specified outside themselves
+
+This method returns a value, either `True` if no errors were found or `False` if the geometry has problems.  If there are problems it will also print out their details.
+
+The `fix` parameter of this method can be used to fix any problems that are found, so for example:
+
+`geo.check(fix=True)`
+
+checks the object `geo` and fixes any errors found.  The `fix` parameter is set to `False` by default.
+
+### Adding and deleting nodes, columns, layers, wells and connections
+
+A `mulgrid` object has methods for adding and deleting nodes, columns, layers, wells and connections.  For example, `geo.add_node(n)` will add the node `n` to the geometry `geo`, and `geo.delete_node('abc')` will delete the node with name 'abc'.  For columns, layers etc. the 'add' method similarly takes an object of the appropriate type and adds it to the geometry, whereas the 'delete' method takes the name of the object to be deleted, and deletes it.
+
+The delete methods will delete not only the object specified, but any other types of associated objects that no longer make sense after the deletion.  For example, deleting a column will also cause any connections from that column to other columns to be deleted.
+
+In general, it is usually not necessary to use these methods directly.  There are higher-level methods for common tasks like creating rectangular grids or doing local refinement.
 
 ### Visualization
 
