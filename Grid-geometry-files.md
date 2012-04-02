@@ -202,7 +202,14 @@ For both the `translate()` and `rotate()` methods, wells in the geometry are by 
 
 ### Local grid refinement
 
-`refine()`, `split_column()`
+The `refine()` method of a `mulgrid` object can carry out local grid refinement of the columns inside a specified area.  By default, each of the columns is divided into four, and triangular columns are added as needed in the 'transition' region around the edge of the refined region.  (If the `bisect` parameter is set to `True`, columns are not divided into four but bisected instead, between their longest sides.)
+
+The main input for this method is the `columns` parameter, which is a list of the columns (or column names) inside the region to be refined.  (If this is not specified, the entire grid is refined.)  So for example if we have a polygon `p` (a list of 2-D points) representing the boundary of the region to be refined, we can refine the columns inside it using:
+
+    refine_cols = geo.columns_in_polygon(p)
+    geo.refine(refine_cols)
+
+Some care should be taken in refining grids this way.  TOUGH2 generally performs less well if the grid is of lower 'quality', e.g. if the lines connecting block centres are far from perpendicular to the block faces.  If the original unrefined grid is of low quality to begin with, in general the refined one (particularly in the transition zone) will be worse.
 
 ### Searching
 
