@@ -251,8 +251,10 @@ checks the object `geo` and fixes any errors found.  The `fix` parameter is set 
 
 ### Visualization
 
-`layer_plot()`, `slice_plot()`, `line_plot()`, `well_values()`
+There are several `mulgrid` methods for producing graphical output from a grid geometry, both visualizing the grid itself and data sets defined on the grid.  These fall into two kinds: 2-D and 3-D visualization.
 
-`write_vtk()`
+2-D visualization is carried out using another Python library called [Matplotlib](http://matplotlib.sourceforge.net/), a library for general two-dimensional plotting.  You will need to have Matplotlib installed on your computer before you can use the `mulgrid` 2-D visualization methods.  The two main methods, `layer_plot()` and `slice_plot()`, are used to produce plots at a particular grid layer, or along a vertical slice through the geometry respectively.  It is possible to shade each block according to an arbitrary data array (one value for each block).  These could be, for example, rock properties, results from a TOUGH2 simulation, or some other quantity derived from the results.  For either method, a separate Matplotlib window will appear containing the plot.
+
+3-D visualization is carried out by exporting the grid geometry to VTK format, for visualizing using [Paraview](http://www.paraview.org/), [Mayavi](http://code.enthought.com/projects/mayavi/) or similar software.  This can be done using the `write_vtk()` method.
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
