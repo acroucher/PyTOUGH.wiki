@@ -208,7 +208,9 @@ A `mulgrid` object has several methods available for searching for particular no
 
 Some of the other `mulgrid` methods (e.g. `fit_surface()`, `refine()`) take a particular area of interest in the grid geometry, and carry out some operation on the columns in that area.  Often it is convenient to define such an area using a polygon (a list of points), so a `mulgrid` object has a `columns_in_polygon()` method which takes a polygon and returns a list of all the columns with centres inside it.  The `nodes_in_polygon()` method does a similar thing for nodes.
 
-`nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
+In some situations, we want to know which column, layer or block in the model grid contains a particular point.  There are several `mulgrid` methods for doing this.  The `column_containing_point()` method takes a horizontal position (a two-element array) and returns the column that contains it (if the point is inside the grid).  Similarly, the `layer_containing_elevation()` method takes an elevation and find the layer that contains it, and the `block_name_containing_point()` combines these two, taking a 3-D point and returning the name of the grid block containing it.
+
+It is also possible to search for nodes.  The `node_nearest_to()` method takes a horizontal position and returns the grid node nearest to that point.
 
 ### Local grid refinement
 
