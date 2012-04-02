@@ -226,14 +226,6 @@ The `fix` parameter of this method can be used to fix any problems that are foun
 
 checks the object `geo` and fixes any errors found.  The `fix` parameter is set to `False` by default.
 
-### Adding and deleting nodes, columns, layers, wells and connections
-
-A `mulgrid` object has methods for adding and deleting nodes, columns, layers, wells and connections.  For example, `geo.add_node(n)` will add the node `n` to the geometry `geo`, and `geo.delete_node('abc')` will delete the node with name 'abc'.  For columns, layers etc. the 'add' method similarly takes an object of the appropriate type and adds it to the geometry, whereas the 'delete' method takes the name of the object to be deleted, and deletes it.
-
-The delete methods will delete not only the object specified, but any other types of associated objects that no longer make sense after the deletion.  For example, deleting a column will also cause any connections from that column to other columns to be deleted.
-
-In general, it is usually not necessary to use these methods directly.  There are higher-level methods for common tasks like creating rectangular grids or doing local refinement.
-
 ### Visualization
 
 `layer_plot()`, `slice_plot()`, `line_plot()`, `well_values()`
