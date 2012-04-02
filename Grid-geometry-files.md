@@ -198,6 +198,8 @@ The `rotate()` method rotates grids in the horizontal plane and has two paramete
 
 rotates the grid 45 degrees clockwise about its centre.
 
+For both the `translate()` and `rotate()` methods, wells in the geometry are by default not rotated with the grid.  For either method you can set the `wells` parameter to `True` if you want the wells to be rotated also.
+
 ### Local grid refinement
 
 `refine()`, `split_column()`
