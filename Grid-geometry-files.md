@@ -204,9 +204,9 @@ For both the `translate()` and `rotate()` methods, wells in the geometry are by 
 
 ### Searching
 
-A `mulgrid` object has several methods available for searching for particular nodes, columns or blocks.  
+A `mulgrid` object has several methods available for searching for particular nodes, columns or blocks in the grid geometry.  
 
-Several of the other `mulgrid` methods (e.g. `fit_surface()`, `refine()`) take a particular area of interest in the grid geometry, and carry out some operation on the columns in that area.  Often it is convenient to define such an area using a polygon (a list of points), so a `mulgrid` object has a `columns_in_polygon()` method which takes a polygon and returns a list of all the columns with centres inside it.
+Some of the other `mulgrid` methods (e.g. `fit_surface()`, `refine()`) take a particular area of interest in the grid geometry, and carry out some operation on the columns in that area.  Often it is convenient to define such an area using a polygon (a list of points), so a `mulgrid` object has a `columns_in_polygon()` method which takes a polygon and returns a list of all the columns with centres inside it.  The `nodes_in_polygon()` method does a similar thing for nodes.
 
 `nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
 
