@@ -212,6 +212,14 @@ In some situations, we want to know which column, layer or block in the model gr
 
 It is also possible to search for nodes.  The `node_nearest_to()` method takes a horizontal position and returns the grid node nearest to that point.
 
+A note on speed: for an arbitrary, possibly irregular unstructured grid, the `column_containing_point()` method has a reasonable amount of work to do, to identify the correct column.  If you are calling it a large number of times (e.g. looping over a data set with millions of points and identifying which column each one is in), its default behaviour may be too slow (particularly if the grid is large).  There are several extra parameters for speeding it up.  In many cases the most effective one is the `qtree` parameter, which specifies a 'quadtree', a special data structure for searching the grid.  The `mulgrids` module contains a Python class for quadtrees.  You can construct a quadtree for your grid, before doing any searching, using the `quadtree()` command.  This takes two parameters, a rectangle around the area of interest, and a list of columns to be searched in.  If you are just searching the whole grid, you can just use the `bounds` and `columnlist` properties of the `mulgrid` object for these, as in the following example:
+
+    cols = []
+    qt = quadtree(geo.bounds, geo.columnlist)
+    for p in data:
+        col =  geo.column_containing_point(p, qtree = qt)
+        cols.append(col)
+
 ### Local grid refinement
 
 Sometimes it is useful to include more detail in the model grid around an area of interest, for example a borefield.  The `refine()` method of a `mulgrid` object can carry out local grid refinement of the columns inside a specified area.  By default, each of the columns is divided into four, and triangular columns are added as needed in the 'transition' region around the edge of the refined region.  (If the `bisect` parameter is set to `True`, columns are not divided into four but bisected instead, between their longest sides.)
