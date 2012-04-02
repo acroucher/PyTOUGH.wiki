@@ -202,7 +202,7 @@ For both the `translate()` and `rotate()` methods, wells in the geometry are by 
 
 ### Local grid refinement
 
-The `refine()` method of a `mulgrid` object can carry out local grid refinement of the columns inside a specified area.  By default, each of the columns is divided into four, and triangular columns are added as needed in the 'transition' region around the edge of the refined region.  (If the `bisect` parameter is set to `True`, columns are not divided into four but bisected instead, between their longest sides.)
+Sometimes it is useful to include more detail in the model grid around an area of interest, for example a borefield.  The `refine()` method of a `mulgrid` object can carry out local grid refinement of the columns inside a specified area.  By default, each of the columns is divided into four, and triangular columns are added as needed in the 'transition' region around the edge of the refined region.  (If the `bisect` parameter is set to `True`, columns are not divided into four but bisected instead, between their longest sides.)
 
 The main input for this method is the `columns` parameter, which is a list of the columns (or column names) inside the region to be refined.  (If this is not specified, the entire grid is refined.)  So for example if we have a polygon `p` (a list of 2-D points) representing the boundary of the region to be refined, we can refine the columns inside it using:
 
