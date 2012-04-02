@@ -124,7 +124,9 @@ If we just need to know the horizontal extent of the grid geometry, the `bounds`
 
 There are also two properties for identifying grid nodes and columns along the outer boundary.  The `boundary_nodes` property returns an ordered list of nodes along the boundary, while the `boundary_columns` property returns a set containing the columns along it.
 
-## The methods of a `mulgrid` object
+## What can a `mulgrid` object do?
+
+Some of the main methods of a `mulgrid` object are outlined below.
 
 ### Reading and writing
 
