@@ -192,7 +192,7 @@ or 2 km north and 500 m up using:
 
 `geo.translate([0., 2.e3, 500.])`
 
-The `rotate()` method rotates grids in the horizontal plane and has two parameters, `angle` and `centre`, so we can rotate the grid any desired angle about any centre point.  If the `centre` (a two-element array) is not specified, it is taken as the horizontal centre of the grid.  The `angle` parameter is in degrees clockwise, so:
+The `rotate()` method rotates grids in the horizontal plane and has two parameters, `angle` and `centre`, so we can rotate the grid any desired angle about any centre point.  If the `centre` (a two-element list or array) is not specified, it is taken as the horizontal centre of the grid.  The `angle` parameter is in degrees clockwise, so:
 
 `geo.rotate(45)`
 
