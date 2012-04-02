@@ -162,7 +162,7 @@ creates a geometry `geo` with 20 blocks in the x direction, each 100 m in size, 
 
 Irregular rectangular grids can be constructed just by passing to the `rectangular()` method lists of block sizes that are not uniform.  For example, passing as the first argument `[100] * 5 + [50] * 20 + [100] * 5` gives a grid where the block sizes in the x direction are 100 m in size at the edges of the grid and 50 m in the middle.
 
-You can even create more sophisticated sequences of block sizes using the mathematical functions in the Numerical Python library.  For example, you could use `np.logspace(1, 3, 100)` to create an array of 10 sizes that increase logarithmically from 10<sup>1</sup> to 10<sup>3</sup> m.
+You can also create more sophisticated sequences of block sizes using the mathematical functions in the Numerical Python library.  For example, you can use `np.logspace(1, 3, 100)` to create an array of 10 sizes that increase logarithmically from 10<sup>1</sup> to 10<sup>3</sup> m.
 
 Besides the block sizes in each direction, the `rectangular()` method has other optional parameters for controlling things like the naming convention, the atmosphere type and the grid origin (grids are by default created with bottom left corner at (0, 0) and the top surface at elevation 0).
 
@@ -182,11 +182,25 @@ The `fix` parameter of this method can be used to fix any problems that are foun
 
 `geo.check(fix=True)`
 
-checks the object `geo` and fixes any errors.  The `fix` parameter is set to `False` by default.
+checks the object `geo` and fixes any errors found.  The `fix` parameter is set to `False` by default.
 
 ### Fitting surface topography
 
-`fit_surface()`
+The `fit_surface()` method can fit surface topographic data to a geometry object.  Each column has a `surface` property, which represents its surface elevation.  The `fit_surface()` method takes an arbitrary scattered data set of (x,y,z) points and uses it to calculate the best fit `surface` value for each column.  This can be applied to any structured (e.g. rectangular) or unstructured grid, as long as it does not contain columns with more than four sides.  It uses a least-squares bilinear finite element fitting procedure with a smoothing term, which is needed if the data set does not contain any points in some parts of the grid.
+
+The main input parameter to the `fit_surface()` method is the topographic data, which is passed in as an array of 3-D points, one data point (x,y,z) per row.  If you have data in a text file in that format it can be read straight into an array using the Numerical Python `loadtxt()` function, like this:
+
+    topo = np.loadtxt('topo.txt')
+    geo.fit_surface(topo)
+
+If you have areas of the grid where there are no data (or possibly if your data set is very noisy), you will need to specify smoothing.  There are two smoothing parameters, `alpha` and `beta`.  The first controls the gradients in the fitted surface, so specifying a higher value will result in a flatter surface.  The second controls curvature in the fitted surface (the fitted bilinear surface on a quadrilateral column can have curvature), so specifying a higher value will result in surface with less curvature.  The values you need will depend on various factors including the grid column sizes, so in general it's a good idea to try a few values until you get a good compromise between following the data closely and avoiding oscillations.
+
+You can also fit only a selected part of the grid (leaving the rest alone) using the `columns` parameter.  For example we could fit only columns within a certain radius `r` of a selected point `p` like this:
+
+    fit_cols =  [col for col in geo.columnlist if np.linalg.norm(col.centre - p) <= radius]
+    geo.fit_surface(topo, columns = fit_cols)
+
+
 
 ### Translation and rotation
 
