@@ -200,7 +200,7 @@ You can also fit only a selected part of the grid (leaving the rest alone) using
     fit_cols =  [col for col in geo.columnlist if np.linalg.norm(col.centre - p) <= radius]
     geo.fit_surface(topo, columns = fit_cols)
 
-
+Depending on the data and the layer structure of the grid, the fitted surface may at times be very close to the boundary between two grid layers.  This can result in very thin surface blocks on top of the model, which TOUGH2 may not like.  To avoid this, use the `layer_snap` parameter, which specifies a minimum surface block thickness.  If the difference between a column surface and a layer boundary is less than this value, the column surface will be 'snapped' to the elevation of the bottom of the layer, eliminating any very thin surface blocks.
 
 ### Translation and rotation
 
