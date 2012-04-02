@@ -200,6 +200,10 @@ rotates the grid 45 degrees clockwise about its centre.
 
 For both the `translate()` and `rotate()` methods, wells in the geometry are by default not rotated with the grid.  For either method you can set the `wells` parameter to `True` if you want the wells to be rotated also.
 
+### Searching
+
+`nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
+
 ### Local grid refinement
 
 Sometimes it is useful to include more detail in the model grid around an area of interest, for example a borefield.  The `refine()` method of a `mulgrid` object can carry out local grid refinement of the columns inside a specified area.  By default, each of the columns is divided into four, and triangular columns are added as needed in the 'transition' region around the edge of the refined region.  (If the `bisect` parameter is set to `True`, columns are not divided into four but bisected instead, between their longest sides.)
@@ -210,10 +214,6 @@ The main input for this method is the `columns` parameter, which is a list of th
     geo.refine(refine_cols)
 
 Some care should be taken in refining grids this way.  TOUGH2 generally performs less well if the grid is of lower 'quality', e.g. if the columns have large aspect ratios, or are very skewed, or the lines connecting block centres are far from perpendicular to the block faces.  If the original unrefined grid is of low quality to begin with, the refined one (particularly in the transition zone) will often be worse.
-
-### Searching
-
-`nodes_in_polygon()`, `columns_in_polygon()`, `node_nearest_to()`, `column_containing_point()`, `layer_containing_elevation()`, `block_name_containing_point()`, `block_contains_point()`
 
 ### Checking for errors
 
