@@ -5,6 +5,7 @@ This tutorial is designed to help you get started using PyTOUGH.  It explains wh
 * [Introduction to Python](https://github.com/acroucher/PyTOUGH/wiki/Introduction-to-Python)
 * [Grid geometry files](https://github.com/acroucher/PyTOUGH/wiki/Grid-geometry-files)
 * TOUGH2 data files
+* TOUGH2 grids
 * TOUGH2 listing files
 * TOUGH2 initial condition and save files
 * Thermodynamic functions
