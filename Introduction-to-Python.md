@@ -217,7 +217,7 @@ If you import any of the PyTOUGH libraries, PyTOUGH will have imported Numerical
 
 Numerical Python introduces a special new data type for arrays, the `np.array`.  Like arrays in other languages like Fortran, the length of an array must be defined before you can use it, and the elements of the array must all be of the same type.  This means that arrays are less flexible than lists, but more efficient for numerical computations.
 
-You can create an array `a` from a list of numbers `l` using `a = np.array(l)`.  It's also possible to read arrays directly from text files.  Once you have your data in arrays, you have access to a large range of numerical machinery in Numerical Python, e.g. linear algebra routines, Fourier transforms and statistical calculations.  These can be useful particularly for analysis of results from your simulations.
+You can create an array `a` from a list of numbers `b` using `a = np.array(b)`.  It's also possible to read arrays directly from text files.  Once you have your data in arrays, you have access to a large range of numerical machinery in Numerical Python, e.g. linear algebra routines, Fourier transforms and statistical calculations.  These can be useful particularly for analysis of results from your simulations.
 
 ## <a name="info"></a>Further information
 
