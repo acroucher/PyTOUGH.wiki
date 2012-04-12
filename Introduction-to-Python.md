@@ -229,8 +229,8 @@ There is also a wikibook on Python programming [here](http://en.wikibooks.org/wi
 
 Before you try to do anything complicated with PyTOUGH, it is **highly recommended** that you do one of the many Python tutorials available online, e.g.
 
-* http://docs.python.org/tutorial/
-* http://wiki.python.org/moin/BeginnersGuide
+* [http://docs.python.org/tutorial/](http://docs.python.org/tutorial/)
+* [http://wiki.python.org/moin/BeginnersGuide](http://wiki.python.org/moin/BeginnersGuide)
 
 It is tempting to skip this sort of thing, but if you try to jump in and start doing complex things without a good grounding in the Python language, at some point you will probably be get frustrated because your script doesn't do what you thought it would do.  A bit of time invested in learning Python now might save you a lot of time later.
 
