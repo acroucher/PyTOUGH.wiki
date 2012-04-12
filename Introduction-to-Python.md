@@ -13,6 +13,7 @@ This page contains a brief introduction to the Python language.  If you already 
 * [Comments](#comments)
 * [Python libraries](#libraries)
 * [Further information](#info)
+* [Now go and do a Python tutorial](#tutorial)
 
 ## <a name="whatis"></a>What is Python?
 
@@ -226,6 +227,8 @@ Here we have covered only the basics of Python- enough to get you started with P
 More in-depth information about Python can be found on the [Python website](http://www.python.org).  In particular, the Python [language reference](http://docs.python.org/reference/index.html) describes how the language works, and the [standard library](http://docs.python.org/library/index.html) details all the commands that standard Python includes.
 
 There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
+
+## <a name="tutorial"></a>Now go and do a Python tutorial
 
 Before you try to do anything complicated with PyTOUGH, it is **highly recommended** that you do one of the many Python tutorials available online, e.g.
 
