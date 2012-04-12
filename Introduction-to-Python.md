@@ -55,7 +55,7 @@ Lists can be 'added' together to form longer lists, using the `+` operator.  For
 
 A **dictionary** is a data type used for storing collections of items that we wish to refer to by **name** rather than index.  Since the items are not referred to by index, they are not ordered.  Like lists, dictionaries can contain items of different types.  A dictionary can be created using curly brackets `{}` instead of square ones.  For example, we can create a simple phone-book dictionary as follows:
 
-`phone={‘Eric’:8155, ‘Fred’:2350, ‘Wilma’:4667}`
+`phone={'Eric' : 8155, 'Fred' : 2350, 'Wilma' : 4667}`
 
 which stores phone numbers for three people.  We can then access individual items in the dictionary using square brackets.  For example, `phone['Fred']` would return the value 2350.  We could also subsequently add a new item for someone else like this:
 
