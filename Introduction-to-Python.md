@@ -228,6 +228,8 @@ More in-depth information about Python can be found on the [Python website](http
 
 There is also a wikibook on Python programming [here](http://en.wikibooks.org/wiki/Python_Programming).
 
+A web search will turn up loads more information on Python if you need it.  If you have a specific problem to solve in Python, searching for 'python' and some keywords relevant to the problem is often a good way to find out how other people have solved it.
+
 ## <a name="tutorial"></a>Now go and do a Python tutorial
 
 Before you try to do anything complicated with PyTOUGH, it is **highly recommended** that you do one of the many Python tutorials available online, e.g.
