@@ -212,13 +212,15 @@ In some situations, we want to know which column, layer or block in the model gr
 
 It is also possible to search for nodes.  The `node_nearest_to()` method takes a horizontal position and returns the grid node nearest to that point.
 
-A note on speed: for an arbitrary, possibly irregular unstructured grid, the `column_containing_point()` method has a reasonable amount of work to do, to identify the correct column.  If you are calling it a large number of times (e.g. looping over a data set with millions of points and identifying which column each one is in), its default behaviour may be too slow (particularly if the grid is large).  There are several extra parameters for speeding it up.  In many cases the most effective one is the `qtree` parameter, which specifies a 'quadtree', a special data structure for searching the grid.  The `mulgrids` module contains a Python class for quadtrees.  You can construct a quadtree for your grid, before doing any searching, using the `quadtree()` command.  This takes two parameters, a rectangle around the area of interest, and a list of columns to be searched in.  If you are just searching the whole grid, you can just use the `bounds` and `columnlist` properties of the `mulgrid` object for these, as in the following example:
+A note on speed: for an arbitrary, possibly irregular unstructured grid, the `column_containing_point()` method has a reasonable amount of work to do, to identify the correct column.  If you are calling it a large number of times (e.g. looping over a data set with millions of points and identifying which column each one is in), its default behaviour may be too slow (particularly if the grid is large).  There are several extra parameters for speeding it up.  In many cases the most effective one is the `qtree` parameter, which specifies a 'quadtree', a special data structure for searching the grid.  The `mulgrids` module contains a Python class for quadtrees.  You can construct a quadtree for your grid, before doing any searching, using the `column_quadtree()` method of a `mulgrid` object, as in the following example:   
 
     cols = []
-    qt = quadtree(geo.bounds, geo.columnlist)
+    qt = geo.column_quadtree()
     for p in data:
         col =  geo.column_containing_point(p, qtree = qt)
         cols.append(col)
+
+The `column_quadtree()` method can take an optional parameter specifying a list of columns to search in, if you know your points are clustered in one part of the grid.
 
 ### Local grid refinement
 
