@@ -32,7 +32,13 @@ Printing a `t2data` object (by typing `print dat`) will just return the data fil
 
 ### The model grid
 
-The main part of a TOUGH2 data file is usually taken up with the specification of the model grid, including the blocks, connections and rock types.  Because this is such a major part of the TOUGH2 data file, and because it is often useful to be able to manipulate model grids independently of other simulation information (time stepping, generators etc.) the grid part of a TOUGH2 data file is given a whole property to itself, which is an instance of a separate `t2grid` class.
+The main part of a TOUGH2 data file is usually taken up with the specification of the model grid, including the blocks, connections and rock types.  Because this is such a major part of the TOUGH2 data file, and because it is often useful to be able to manipulate model grids independently of other simulation information (time stepping, generators etc.) the grid part of a TOUGH2 data file is given a whole property to itself: the `grid` property.  This is an instance of a separate `t2grid` class.
+
+Hence the model grid contained in a `t2data` object `dat` can be accessed by `dat.grid`.
+
+A `t2grid` object has its own properties and methods, described [here](https://github.com/acroucher/PyTOUGH/wiki/TOUGH2-grids).
+
+For example, a `t2grid` object has a `block` property, which is a dictionary containing all the blocks in the grid, accessible by block name.  Hence, for example, the block with name 'AR210' in the grid of a `t2data` object `dat` can be accessed by `dat.grid.block['AR210']`.
 
 ## What can a `t2data` object do?
 
