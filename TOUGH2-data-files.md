@@ -10,7 +10,23 @@ The PyTOUGH `t2data` module enables the user to handle TOUGH2 data files using P
 
 ## The `t2data` class
 
-The main 
+This module defines a `t2data` class, which represents the entire contents of a TOUGH2 data file.  The definition of this class specifies the properties and methods that a `t2data` object will have.
+
+Its **properties** correspond to all the different sections of a TOUGH2 data file (title, parameters, model grid, generators etc.).  Most of these sections themselves contain many different parameters, and so are represented in a `t2data` object as dictionaries with multiple items, accessed by name.
+
+A `t2data` object has **methods** for carrying out tasks such as reading from and writing to disk, adding and deleting generators, running the simulation, converting between different versions of TOUGH2 and transferring models from one grid to another.
+
+It is possible to create an 'empty' `t2data` object in the usual way, e.g.:
+
+`dat = t2data()`
+
+More often we wish to read an existing data file from disk into an object, which can be done like this:
+
+`dat = t2data('sim.dat')`
+
+which will read the contents of the file 'sim.dat' into a `t2data` object called `dat`.
+
+Printing a `t2data` object (by typing `print dat`) will return the data file's title.
 
 ## The properties of a `t2data` object
 
