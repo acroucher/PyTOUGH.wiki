@@ -36,7 +36,7 @@ Printing a `t2data` object (by typing `print dat`) will just return the data fil
 
 ### Simulator type
 
-### The model grid
+### Model grid
 
 The main part of a TOUGH2 data file is usually taken up with the specification of the model grid, including the blocks, connections and rock types.  Because this is such a major part of the TOUGH2 data file, and because it is often useful to be able to manipulate model grids independently of other simulation information (time stepping, generators etc.) the grid part of a TOUGH2 data file is given a whole property to itself: the `grid` property.  This is an instance of a separate `t2grid` class.
 
