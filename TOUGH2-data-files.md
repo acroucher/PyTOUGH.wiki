@@ -26,9 +26,13 @@ More often we wish to read an existing data file from disk into an object, which
 
 which will read the contents of the file 'sim.dat' into a `t2data` object called `dat`.
 
-Printing a `t2data` object (by typing `print dat`) will return the data file's title.
+Printing a `t2data` object (by typing `print dat`) will just return the data file's title.
 
 ## The properties of a `t2data` object
+
+### The model grid
+
+The main part of a TOUGH2 data file is usually taken up with the specification of the model grid, including the blocks, connections and rock types.  Because this is such a major part of the TOUGH2 data file, and because it is often useful to be able to manipulate model grids independently of other simulation information (time stepping, generators etc.) the grid part of a TOUGH2 data file is given a whole property to itself, which is an instance of a separate `t2grid` class.
 
 ## What can a `t2data` object do?
 
