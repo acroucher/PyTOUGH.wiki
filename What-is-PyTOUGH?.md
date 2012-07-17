@@ -29,6 +29,6 @@ The scripting approach has various advantages, including:
 * you can save time by making copies of old scripts and editing them to solve new problems
 * a script provides an exact record of what you did to solve the problem- useful if you have to re-visit it later
 
-PyTOUGH uses the Python scripting language.  A brief introduction to Python can be found in the [next section]((https://github.com/acroucher/PyTOUGH/wiki/Introduction-to-Python) of this tutorial.
+PyTOUGH uses the Python scripting language.  A brief introduction to Python can be found in the [next section](https://github.com/acroucher/PyTOUGH/wiki/Introduction-to-Python) of this tutorial.
 
 [Back to Contents page](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-Tutorial)
