@@ -8,6 +8,8 @@ The PyTOUGH `t2data` module enables the user to handle TOUGH2 data files using P
 
 (**Tip**: if you import the `t2data` module, and you also want to use the `mulgrids` module, you don't need to import that separately, because `t2data` imports `mulgrids` itself.)
 
+The data file formats for TOUGH2 and AUTOUGH2 are mostly the same, but there are some differences.  The `t2data` module supports both.
+
 ## The `t2data` class
 
 This module defines a `t2data` class, which represents the entire contents of a TOUGH2 data file.  The definition of this class specifies the properties and methods that a `t2data` object will have.
@@ -29,6 +31,10 @@ which will read the contents of the file 'sim.dat' into a `t2data` object called
 Printing a `t2data` object (by typing `print dat`) will just return the data file's title.
 
 ## The properties of a `t2data` object
+
+### Title
+
+### Simulator type
 
 ### The model grid
 
