@@ -6,7 +6,7 @@ The PyTOUGH `t2data` module enables the user to handle TOUGH2 data files using P
 
 `from t2data import *`
 
-(**Tip**: note that if you import the `t2data` module, and you also want to use the `mulgrids` module, you don't need to import that separately, because `t2data` imports it itself.)
+(**Tip**: if you import the `t2data` module, and you also want to use the `mulgrids` module, you don't need to import that separately, because `t2data` imports `mulgrids` itself.)
 
 ## The `t2data` class
 
