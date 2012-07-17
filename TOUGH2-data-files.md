@@ -38,7 +38,7 @@ Hence the model grid contained in a `t2data` object `dat` can be accessed by `da
 
 A `t2grid` object has its own properties and methods, described [here](https://github.com/acroucher/PyTOUGH/wiki/TOUGH2-grids).
 
-For example, a `t2grid` object has a `block` property, which is a dictionary containing all the blocks in the grid, accessible by block name.  Hence, for example, the block with name 'AR210' in the grid of a `t2data` object `dat` can be accessed by `dat.grid.block['AR210']`.
+For example, a `t2grid` object has a `block` property, which is a dictionary containing all the blocks in the grid, accessible by block name.  Hence, the block with name 'AR210' in the grid of a `t2data` object `dat` can be accessed by `dat.grid.block['AR210']`.
 
 ## What can a `t2data` object do?
 
