@@ -22,7 +22,7 @@ It is possible to create an 'empty' `t2data` object in the usual way, e.g.:
 
 `dat = t2data()`
 
-More often we wish to read an existing data file from disk into an object, which can be done like this:
+More often we wish to read an existing data file from disk into an object, which can be done just by including the file name inside the parentheses, e.g.:
 
 `dat = t2data('sim.dat')`
 
