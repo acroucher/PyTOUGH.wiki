@@ -62,6 +62,10 @@ which stores phone numbers for three people.  We can then access individual item
 
 `phone['Gabriel'] = 4100`
 
+You can delete items from a dictionary using the `del` command:
+
+`del phone['Eric']`
+
 Dictionaries are used frequently in PyTOUGH to store collections of items like TOUGH2 grid blocks, connections or generators, which we would like to be able to access by name.
 
 ###Other data types
