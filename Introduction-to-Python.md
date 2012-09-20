@@ -220,7 +220,7 @@ PyTOUGH makes a lot of use of the [Numerical Python](http://numpy.scipy.org/) li
 
 If you import any of the PyTOUGH libraries, PyTOUGH will have imported Numerical Python already, so you don't need to import it yourself in order to use it.  PyTOUGH always imports it using the command `import numpy as np`, so you have access to anything in Numerical Python by prefixing it with `np.`
 
-Numerical Python introduces a special new data type for arrays, the `np.array`.  Like arrays in other languages like Fortran, the length of an array must be defined before you can use it, and the elements of the array must all be of the same type.  This means that arrays are less flexible than lists, but more efficient for numerical computations.
+Numerical Python introduces a special new data type for arrays, the `np.array`.  Like arrays in other languages like Fortran, the length of an array must be defined before you can use it, and the elements of an array are (usually) all of the same type.  This means that arrays are less flexible than lists, but more efficient for numerical computations.
 
 You can create an array `a` from a list of numbers `b` using `a = np.array(b)`.  It's also possible to read arrays directly from text files.  Once you have your data in arrays, you have access to a large range of numerical machinery in Numerical Python, e.g. linear algebra routines, Fourier transforms and statistical calculations.  These can be useful particularly for analysis of results from your simulations.
 
