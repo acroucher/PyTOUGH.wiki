@@ -6,3 +6,4 @@
 ## Applications
 
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2012). _Adding geology to the equation: towards integrating structural geological data into inverse modelling with iTOUGH2_.  [Proceedings](http://esd.lbl.gov/files/research/projects/tough/events/symposia/toughsymposium12/Wellmann_Florian-Geologic_Framework_Model.pdf) of the TOUGH Symposium 2012, Berkeley, California, September 17-19, 2012.
+* O'Sullivan, J., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
