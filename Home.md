@@ -10,4 +10,4 @@ Links to **published PyTOUGH-related articles** can be found on the [Articles](h
 
 ## PyTOUGH user guide
 
-The **PyTOUGH User Guide** is available in PDF format from the [Downloads](https://github.com/acroucher/PyTOUGH/downloads) page.
+The **PyTOUGH User Guide** in PDF format is included in the doc/ directory of your PyTOUGH install.
