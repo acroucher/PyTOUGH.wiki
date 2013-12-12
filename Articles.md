@@ -4,8 +4,8 @@
 * Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
 
 ## Applications
-* Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to Local Grid Refinement in TOUGH2 Models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
-* Yeh, A., Croucher, A.E. and O'Sullivan, M.J. (2013). _TIM – Yet Another Graphical Tool for TOUGH2_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19732) of the New Zealand Geothermal Workshop 2013.
+* Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to local grid refinement in TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
+* Yeh, A., Croucher, A.E. and O'Sullivan, M.J. (2013). _TIM – yet another graphical tool for TOUGH2_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19732) of the New Zealand Geothermal Workshop 2013.
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2013). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, in press ([available online](http://dx.doi.org/10.1016/j.cageo.2013.10.014) 31 October 2013).
 * O'Sullivan, J., Dempsey, D., Croucher, A.E., Yeh, A. and O'Sullivan, M.J. (2013).  _Controlling complex geothermal simulations using PyTOUGH_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19102) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013. 
 * Feather, B.M. and Malate, R.C.M. (2013).  _Numerical modelling of the Mita geothermal field, Cerro Blanco, Guatematala_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19029) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013.
