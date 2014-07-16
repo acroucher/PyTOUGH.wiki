@@ -16,7 +16,9 @@ MULgraph geometry files can also be used in conjunction with TOUGH2, as well as 
 
 PyTOUGH includes a `mulgrids` module for handling MULgraph geometry files in Python scripts.  You can import it (like any other Python library) using the `import` command, e.g.:
 
-`from mulgrids import *`
+```python
+from mulgrids import *
+```
 
 ## The `mulgrid` class
 
@@ -28,11 +30,15 @@ It has **methods** for carrying out tasks like reading from and writing to disk,
 
 As for any Python class, an empty `mulgrid` object can be created by calling the name of the class itself as a method.  For example:
 
-`geo = mulgrid()`
+```python
+geo = mulgrid()
+```
 
 creates an empty `mulgrid` object called `geo`.  Often, however, we want to create a `mulgrid` object that is not empty, but has its contents read from a MULgraph geometry file on disk.  This can be done using a command like:
 
-`geo = mulgrid('geom.dat')`
+```python
+geo = mulgrid('geom.dat')
+```
 
 In this case, the contents of the geometry file 'geom.dat' will be read into the object `geo`.
 
@@ -54,35 +60,47 @@ The properties of a `mulgrid` object that are usually of most interest are those
 
 Take columns, for example.  The `column` property of a `mulgrid` object is a dictionary containing all the grid columns, accessed by column name.  So if we have a geometry object `geo`, the column with the name `'abc'` is accessed by
 
-`geo.column['abc']`
+```python
+geo.column['abc']
+```
 
 This is useful if we want to access columns by name.  Sometimes, we want to access them by index instead.  For this, there is the `columnlist` property, which again provides access to the columns, but in the form of a list instead of a dictionary, enabling access by index.  So for example the 100th column, which in Python will have the index 99 (as indices start from zero), can be accessed by
 
-`geo.columnlist[99]`
+```python
+geo.columnlist[99]
+```
 
 The most common use of this is when we wish to loop over all the columns in the grid, in order:
 
-    for col in geo.columnlist:
-        # do something with col
+```python
+for col in geo.columnlist:
+    # do something with col
+```
 
 #### What is a column?
 
 What sort of thing are we getting when we type `geo.column['abc']`?  It is in fact another kind of Python object, an instance of the `column` class defined in the `mulgrids` module.  This class represents columns in a MULgraph geometry file, so it has properties like `name`, `centre`, `surface`, and `node`, which is a list of the nodes at the corners of the column.  So, for example, we can find the surface elevation of our column named 'abc' simply using
 
-`geo.column['abc'].surface`
+```python
+geo.column['abc'].surface
+```
 
 which will return a floating point number representing the surface elevation at that column.
 
 The `column` class also contains other properties which don't correspond to anything present in the MULgraph geometry file, but are derived from the data there.  For example, the `area` property returns the cross-sectional area of the column.  So the following line:
 
-`[col.name for col in geo.columnlist if col.area < 1000 and col.surface > 500]`
+```python
+[col.name for col in geo.columnlist if col.area < 1000 and col.surface > 500]
+```
 
 returns a list of the names of all the columns in our grid with areas less than 1000 square metres, and surface elevations above 500 m.
 
 The `column` class also has its own methods.  For example, you can find out if a point with horizontal grid coordinates `p` (a 2-D array) is inside a particular column using the `contains_point()` method:
 
-    if geo.column['abc'].contains_point(p):
-        # do something
+```python
+if geo.column['abc'].contains_point(p):
+    # do something
+```
 
 #### Nodes, layers and wells
 
@@ -102,7 +120,9 @@ As for columns, nodes etc., a `mulgrid` object also has `connection` and `connec
 
 The main difference between connections and columns etc. is that the `connection` dictionary property of a `mulgrid` is indexed not by single names (like column names) but by **pairs** of names.  So if we have a `mulgrid` object `geo` which contains two connected columns named '991' and '983', we can access the connection between them using:
 
-`geo.connection['991','983']`
+```python
+geo.connection['991','983']
+```
 
 This will return the connection between the specified columns, provided that such a connection actually exists in the grid.  Note also that the column names in the pair must be in the right order (the same way they are defined in the 'CONNECTIONS' section MULgraph geometry file).  If the pair is given in reverse order (e.g. `geo.connection['983','991']` above) then an error will result, because no such connection exists.
 
@@ -132,25 +152,35 @@ Some of the main methods of a `mulgrid` object are outlined below.
 
 The contents of a MULgraph geometry file can be read into a `mulgrid` object using its `read()` method.  If we have created a `mulgrid` called `geo` and we have geometry file named 'geom.dat', we can read it in using:
 
-`geo.read('geom.dat')`
+```python
+geo.read('geom.dat')
+```
 
 However, usually we just want to create the `mulgrid` object and read its contents from file at the same time.  As we have seen above, this can be done simply by:
 
-`geo = mulgrid('geom.dat')`
+```python
+geo = mulgrid('geom.dat')
+```
 
 If we have edited a `mulgrid` object- for example, rotated it or fitted some surface topography- we will want to be able to write the altered `mulgrid` object to disk.  For this, we can use the `write()` method.  For example:
 
-`geo.write('altered_geom.dat')`
+```python
+geo.write('altered_geom.dat')
+```
 
 This will create a new geometry file 'altered_geom.dat' and write `geo` to it.  If we have read a geometry file in, and want to write it back out to the same file (having altered it in the meantime), we can omit the file name:
 
-`geo.write()`
+```python
+geo.write()
+```
 
 ### Creating rectangular grids
 
 The `rectangular()` method of a `mulgrid` object can be used to create general regular or irregular rectangular grids.  The sizes of the grid blocks in each of the x, y and z directions are specified as lists or arrays.  For example, the command
 
-`geo = mulgrid().rectangular([100] * 20, [150] * 25, [10] * 15)`
+```python
+geo = mulgrid().rectangular([100] * 20, [150] * 25, [10] * 15)
+```
 
 creates a geometry `geo` with 20 blocks in the x direction, each 100 m in size, 25 blocks in the y direction, each 150 m in size, and 15 layers, each 10 m thick.  The syntax here makes use of the multiplication operator `*` for Python lists, which appends copies of a list onto the end of itself, so you don't have to write out the whole list.
 
@@ -166,19 +196,25 @@ The `fit_surface()` method can fit surface topographic data to a geometry object
 
 The main input parameter to the `fit_surface()` method is the topographic data, which is passed in as an array of 3-D points, one data point (x,y,z) per row.  If you have data in a text file in that format it can be read straight into an array using the Numerical Python `loadtxt()` function, like this:
 
-    topo = np.loadtxt('topo.txt')
-    geo.fit_surface(topo)
+```python
+topo = np.loadtxt('topo.txt')
+geo.fit_surface(topo)
+```
 
 If you have areas of the grid where there are no data (or possibly if your data set is very noisy), you will need to specify **smoothing**.  There are two smoothing parameters, `alpha` and `beta`.  The first controls the gradients in the fitted surface, so specifying a higher value will result in a flatter surface.  The second controls curvature in the fitted surface (the fitted bilinear surface on a quadrilateral column can have curvature), so specifying a higher value will result in surface with less curvature.  The values you need will depend on various factors including the grid column sizes, so in general it's a good idea to try a few values until you get a good compromise between following the data closely and avoiding oscillations.  Normally the gradient parameter `alpha` is more important than the curvature parameter `beta`.
 
 You can also **fit only a selected part of the grid** (leaving the rest alone) using the `columns` parameter.  For example we could fit only columns within a certain radius `r` of a selected point `p` like this:
 
-    fit_cols =  [col for col in geo.columnlist if np.linalg.norm(col.centre - p) <= radius]
-    geo.fit_surface(topo, columns = fit_cols)
+```python
+fit_cols =  [col for col in geo.columnlist if np.linalg.norm(col.centre - p) <= radius]
+geo.fit_surface(topo, columns = fit_cols)
+```
 
 Depending on the data and the layer structure of the grid, the fitted surface may at times be very close to the boundary between two grid layers.  This can result in very **thin surface blocks** on top of the model, which TOUGH2 may not like.  To avoid this, use the `layer_snap` parameter, which specifies a minimum surface block thickness.  If the difference between a column surface and a layer boundary is less than this value, the column surface will be 'snapped' to the elevation of the bottom of the layer, eliminating any very thin surface blocks.  For example:
 
-`geo.fit_surface(topo, layer_snap = 1.0)`
+```python
+geo.fit_surface(topo, layer_snap = 1.0)
+```
 
 ensures that no surface blocks will have thicknesses less than 1 m.
 
@@ -188,15 +224,21 @@ ensures that no surface blocks will have thicknesses less than 1 m.
 
 The `translate()` method takes a single parameter, a three-element list or array with the required shift values in each direction (x,y,z).  So for example we can shift a geometry object `geo` 1 km west using:
 
-`geo.translate([-1.e3, 0., 0.])`
+```python
+geo.translate([-1.e3, 0., 0.])
+```
 
 or 2 km north and 500 m up using:
 
-`geo.translate([0., 2.e3, 500.])`
+```python
+geo.translate([0., 2.e3, 500.])
+```
 
 The `rotate()` method rotates grids in the horizontal plane and has two parameters, `angle` and `centre`, so we can rotate the grid any desired angle about any centre point.  If the `centre` (a two-element list or array) is not specified, it is taken as the horizontal centre of the grid.  The `angle` parameter is in degrees clockwise, so:
 
-`geo.rotate(45)`
+```python
+geo.rotate(45)
+```
 
 rotates the grid 45 degrees clockwise about its centre.
 
@@ -214,11 +256,13 @@ It is also possible to search for nodes.  The `node_nearest_to()` method takes a
 
 A note on speed: for an arbitrary, possibly irregular unstructured grid, the `column_containing_point()` method has a reasonable amount of work to do, to identify the correct column.  If you are calling it a large number of times (e.g. looping over a data set with millions of points and identifying which column each one is in), its default behaviour may be too slow (particularly if the grid is large).  There are several extra parameters for speeding it up.  In many cases the most effective one is the `qtree` parameter, which specifies a 'quadtree', a special data structure for searching the grid.  The `mulgrids` module contains a Python class for quadtrees.  You can construct a quadtree for your grid, before doing any searching, using the `column_quadtree()` method of a `mulgrid` object, as in the following example:   
 
-    cols = []
-    qt = geo.column_quadtree()
-    for p in data:
-        col =  geo.column_containing_point(p, qtree = qt)
-        cols.append(col)
+```python
+cols = []
+qt = geo.column_quadtree()
+for p in data:
+    col =  geo.column_containing_point(p, qtree = qt)
+    cols.append(col)
+```
 
 The `column_quadtree()` method can take an optional parameter specifying a list of columns to search in, if you know your points are clustered in one part of the grid.
 
@@ -228,8 +272,10 @@ Sometimes it is useful to include more detail in the model grid around an area o
 
 The main input for this method is the `columns` parameter, which is a list of the columns (or column names) inside the region to be refined.  (If this is not specified, the entire grid is refined.)  So for example if we have a polygon `p` (a list of 2-D points) representing the boundary of the region to be refined, we can refine the columns inside it using:
 
-    refine_cols = geo.columns_in_polygon(p)
-    geo.refine(refine_cols)
+```python
+refine_cols = geo.columns_in_polygon(p)
+geo.refine(refine_cols)
+```
 
 Some care should be taken in refining grids this way.  TOUGH2 generally performs less well if the grid is of lower 'quality', e.g. if the columns have large aspect ratios, or are very skewed, or the lines connecting block centres are far from perpendicular to the block faces.  If the original unrefined grid is of low quality to begin with, the refined one (particularly in the transition zone) will often be worse.  Grid quality in the transition zone can often be improved by using the `bisect_edge_columns` parameter.
 
@@ -247,7 +293,9 @@ This method returns a value, either `True` if no errors were found or `False` if
 
 The `fix` parameter of this method can be used to fix any problems that are found, so for example:
 
-`geo.check(fix=True)`
+```python
+geo.check(fix=True)
+```
 
 checks the object `geo` and fixes any errors found.  The `fix` parameter is set to `False` by default.
 
