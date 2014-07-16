@@ -34,9 +34,11 @@ The real power of Python, however, lies in using it to write **scripts** to auto
 
 If you have used other programming languages you will know that they all generally provide ways of representing basic things like numbers of integer or floating point kinds, strings of characters, etc.  Python also has these basic data types.  For example you can create two integer variables `a` and `b`, give them values, add them together and display the result like this:
 
-    a = 5  
-    b = 13  
-    print a + b
+```python
+a = 5  
+b = 13  
+print a + b
+```
 
 In many other languages, you would first have to declare these variables as being integers before it would let you use them.  Python doesn't require this.  It just figures out what type a variable is according to the value it is assigned.  So in the example above, it knows `a` and `b` are integers because we have assigned integer values to them.  If we had typed `a = 6.5` it would have decided that `a` was a floating point number instead.
 
@@ -56,15 +58,21 @@ Lists can be 'added' together to form longer lists, using the `+` operator.  For
 
 A **dictionary** is a data type used for storing collections of items that we wish to refer to by **name** rather than index.  Since the items are not referred to by index, they are not ordered.  Like lists, dictionaries can contain items of different types.  A dictionary can be created using curly brackets `{}` instead of square ones.  For example, we can create a simple phone-book dictionary as follows:
 
-`phone={'Eric' : 8155, 'Fred' : 2350, 'Wilma' : 4667}`
+```python
+phone={'Eric' : 8155, 'Fred' : 2350, 'Wilma' : 4667}
+```
 
 which stores phone numbers for three people.  We can then access individual items in the dictionary using square brackets.  For example, `phone['Fred']` would return the value 2350.  We could also subsequently add a new item for someone else like this:
 
-`phone['Gabriel'] = 4100`
+```python
+phone['Gabriel'] = 4100
+```
 
 You can delete items from a dictionary using the `del` command:
 
-`del phone['Eric']`
+```python
+del phone['Eric']
+```
 
 Dictionaries are used frequently in PyTOUGH to store collections of items like TOUGH2 grid blocks, connections or generators, which we would like to be able to access by name.
 
@@ -106,18 +114,24 @@ Most languages provide means for looping over collections of items (e.g. element
 
 A list of consecutive integers can be created in Python using the `range` command.  For example, `indices = range(10)` will create a list of the ten integers from 0 to 9.  So we could print these numbers using:
 
-    for i in range(10):
-        print i
+```python
+for i in range(10):
+    print i
+```
 
 However, we are usually not that interested in lists of integers.  Loops of this sort are often used (in other languages) to iterate over collections of other types of objects.  But Python allows us to loop over them directly, without using an integer index.  For example if we have an arbitrary list `things` with any number of items in it, we can print them using:
 
-    for thing in things:
-        print thing
+```python
+for thing in things:
+    print thing
+```
 
 If we are in fact interested in the index of the list item as well as the item itself, we can use the `enumerate` command, which creates a new list of pairs (tuples) of indices and items from the original list.  Hence, for example, we can use:
 
-    for i, thing in enumerate(things):
-        print i, thing
+```python
+for i, thing in enumerate(things):
+    print i, thing
+```
 
 to print a list of indices with their corresponding list items next to them.
 
@@ -131,14 +145,16 @@ Python does this differently.  Loops are just indicated by the indenting of the 
 
 Conditionals (or 'if statements') are handled in Python in much the same way as in other languages.  The `if` keyword is just followed by the condition, which is followed by a colon at the end of the line, for example:
 
-    if block.name == 'AR214':
-        block.rocktype = rock1
-        n += 1
-    elif block.name == 'AR314':
-        block.rocktype = rock2
-    else:
-        block.rocktype = rock3
-    print 'n =', n
+```python
+if block.name == 'AR214':
+    block.rocktype = rock1
+    n += 1
+elif block.name == 'AR314':
+    block.rocktype = rock2
+else:
+    block.rocktype = rock3
+print 'n =', n
+```
 
 Note that the statements in the `if` block are indented, just as they are in a loop.  The `print` statement at the end is not part of the conditional, as it isn't indented.
 
@@ -152,19 +168,25 @@ Some of the things that we would need a loop to do in other languages can be don
 
 For example, suppose that (for some reason) we wanted to know the squares of the even numbers from 0 to 9.  We could write a loop that iterated from 0 to 9, tested if the number was even, and if so, printed its square or added it to a list.  In Python, however, we can create a list with the required result using a single statement:
 
-    [i*i for i in range(10) if i%2 == 0]
+```python
+[i*i for i in range(10) if i%2 == 0]
+```
 
 You can see this 'list comprehension' has a `for` part which iterates from 0 to 9 (10 numbers in all), just as in a loop.  After that, it also contains a conditional which tests if the number is even (the `%` is the 'modulo' operator, or remainder after integer division, so `if i%2 == 0` tests if `i` is divisible by 2, i.e. even).  Finally, the first part of the comprehension says what to return from each number in the loop, in this case its square.  So the result is:
 
-    [0, 4, 16, 36, 64]
+```python
+[0, 4, 16, 36, 64]
+```
 
 ## <a name="functions"></a>Functions
 
 We can define functions or subroutines (for pieces of code that we want to call repeatedly) using the `def` statment, followed by the name of the function, and in brackets after it, any arguments that we want to pass into the function.  For example:
 
-    def f(x, a = 0.0):
-        dx = x - a
-        return dx*dx + 2 * dx - 1
+```python
+def f(x, a = 0.0):
+    dx = x - a
+    return dx*dx + 2 * dx - 1
+```
 
 defines a function `f` of the argument `x` and returns a value.  Besides the required argument `x`, there is an optional one `a` which is given the default value of zero if not specified.  In other words, `b = f(x)` and `b = f(x, 0.0)` would both return the same value.
 
@@ -184,25 +206,33 @@ As well as basic commands like the the ones we have introduced above, Python con
 
 The simplest way to import a library in Python is by typing `import` followed by the name of the library.  You can do this anywhere in your code, as long as it comes before any statements that use commands in that library.  So for example you can import the `math` library simply using
 
-`import math`
+```python
+import math
+```
 
 After that, for example, you can access the sine function using `math.sin`.  If you import a library in this way, you need to put the name of the library before any of the commands in it.  That may look a bit cumbersome, but it has the advantage that if you have a particular command present in two different libraries, they can't get mixed up because they will have different prefixes.
 
 If you don't like the name of the library, you can rename it as something else as you import it (for example, if it's a long name and you can't be bothered typing it in all the time).  For example, if you imported the `math` library using
 
-`import math as m`
+```python
+import math as m
+```
 
 you could then type `m.sin` to access the sine function.
 
 You can also import only the commands in the library that you need, rather than all of them.  So for example if we only wanted the `sin` and `cos` functions from the `math` library, we can import just them by typing
 
-`from math import sin, cos`
+```python
+from math import sin, cos
+```
 
 We could then use these functions directly without having to prefix them with the name of the `math` library.
 
 Finally, if we do want to import everything from a library, but don't want to have to put the name of the library in front of every command in it, we can again use the `from` command with the wildcard `*`.  For example:
 
-`from math import *`
+```python
+from math import *
+```
 
 would import everything from the `math` library (like `import math`) but not require us to prefix `math` in front of any mathematical functions we wanted to use.
 
