@@ -30,7 +30,7 @@ dat.start = True
 dat.parameter['option'][1] = 1
 dat.parameter['option'][16] = 5
 
-# Add a second rocktype:
+# Add a second rocktype, with anisotropic permeability:
 r2 = rocktype('rock2', permeability = [0.6e-15]*2 + [0.3e-15])
 dat.grid.add_rocktype(r2)
 # Assign it to blocks below -100 m elevation:
