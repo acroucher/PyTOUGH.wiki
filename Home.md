@@ -14,4 +14,4 @@ The **PyTOUGH User Guide** in PDF format is included in the **doc/** directory o
 
 ## PyTOUGH example scripts
 
-Example PyTOUGH scripts can be found here.
+Example PyTOUGH scripts can be found [here](https://github.com/acroucher/PyTOUGH/wiki/examples).
