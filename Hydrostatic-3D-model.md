@@ -40,7 +40,7 @@ for blk in dat.grid.blocklist[1:]:
 # (Note: we skipped the first block (dat.grid.blocklist[0]) which is
 # the atmosphere and has no centre defined)
 
-# Write data file and VTK file for grid:
+# Write data file and (optional) VTK file for the grid, for 3D visualization:
 dat.write('INFILE')
 dat.grid.write_vtk(geo, 'INFILE.vtu')
 ```
