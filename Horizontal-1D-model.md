@@ -72,3 +72,4 @@ plt.xlabel('x (m)'); plt.ylabel('Gas saturation')
 plt.title('time: %6.2e s' %lst.time)
 plt.show()
 ```
+You can see the effect of refining the mesh simply by changing the `nblks` variable and re-running the script.
