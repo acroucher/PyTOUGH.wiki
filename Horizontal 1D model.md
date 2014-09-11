@@ -1,7 +1,8 @@
 ```python
-"""Horizontal 1D model with pressures specified at each end.  The
-script sets up the model, runs it, and produces a plot of temperature
-along the model at the final time."""
+"""Horizontal 1D model with temperatures and pressures specified at
+each end. One end has two-phase conditions, the other single
+phase. The script sets up the model, runs it, and produces a plot of
+gas saturation along the model at the final time."""
 
 from t2data import *
 from t2listing import *
@@ -70,5 +71,4 @@ plt.plot(x, sg, 'o-')
 plt.xlabel('x (m)'); plt.ylabel('Gas saturation')
 plt.title('time: %6.2e s' %lst.time)
 plt.show()
-
 ```
