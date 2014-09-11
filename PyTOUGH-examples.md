@@ -1,0 +1,4 @@
+# Example PyTOUGH scripts
+
+* Setting up a simple 3D [hydrostatic model](https://github.com/acroucher/PyTOUGH/wiki/Hydrostatic-3D-model)
+* Constructing, running and post-processing a [horizontal 1-D two-phase model](https://github.com/acroucher/PyTOUGH/wiki/Horizontal-1D-model)
