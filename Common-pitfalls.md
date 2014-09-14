@@ -8,3 +8,4 @@ for gen in dat.generatorlist:
   if gen.name.startswith('r'):
     dat.delete_generator((gen.block, gen.name))
 ```
+it won't work. The reason is that the `delete_generator()` method is altering the list you are iterating over
