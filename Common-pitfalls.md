@@ -1,0 +1,1 @@
+This is a collection of common pitfalls users may face when writing PyTOUGH scripts.
