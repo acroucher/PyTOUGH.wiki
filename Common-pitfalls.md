@@ -13,6 +13,6 @@ it won't work. The reason is that the `delete_generator()` method is altering th
 The solution is to first make a separate list of the generators you want to delete, and iterate over that instead of the `t2data` generator list, e.g.:
 
 ```python
-del_gens = [gen for gen in dat.generatorlist if gen.name.startswith('r')]
-for gen in del_gens: dat.delete_generator((gen.block, gen.name))
+del_gens = [(gen.block,gen.name) for gen in dat.generatorlist if gen.name.startswith('r')]
+for g in del_gens: dat.delete_generator(g)
 ```
