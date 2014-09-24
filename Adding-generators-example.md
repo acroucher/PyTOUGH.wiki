@@ -1,12 +1,8 @@
-This example PyTOUGH script opens a geometry file and TOUGH2 data file, changes some TOUGH2 run-time parameters and assigns uniformly distributed heat generators over a section of the basement of the model (within a specified radius of the centre of the upflow).
+This example PyTOUGH script opens a geometry file and TOUGH2 data file and assigns uniformly distributed heat generators over a section of the basement of the model (within a specified radius of the centre of the upflow).
 
 ```python
 geo = mulgrid('gmodel.dat')
 dat = t2data('model.dat')
-
-dat.parameter['max_timesteps'] = 300
-dat.parameter['print_interval'] = dat.parameter['max_timesteps'] / 10
-dat.parameter['option'][16] = 5 # time step control
 
 upflow_centre = np.array([15000., 21000.])
 upflow_radius = 1200.
