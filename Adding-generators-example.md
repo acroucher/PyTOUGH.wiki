@@ -1,3 +1,5 @@
+This example PyTOUGH script opens a geometry file and TOUGH2 data file, changes some TOUGH2 run-time parameters and assigns uniformly distributed heat generators over a section of the basement of the model (within a specified radius of the centre of the upflow).
+
 ```python
 geo = mulgrid('gmodel.dat')
 dat = t2data('model.dat')
