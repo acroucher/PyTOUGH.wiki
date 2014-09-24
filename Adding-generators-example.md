@@ -1,4 +1,4 @@
-This example PyTOUGH script opens a geometry file and TOUGH2 data file and assigns uniformly distributed heat generators over a section of the basement of the model (within a specified radius of the centre of the upflow).
+This example PyTOUGH script opens a geometry file and TOUGH2 data file and assigns uniformly distributed heat generators over a circular region of the basement of the model (within a specified radius of the centre of the upflow).
 
 ```python
 geo = mulgrid('gmodel.dat')
@@ -22,5 +22,6 @@ for col in cols:
     dat.add_generator(gen)
 
 dat.write()
-
 ```
+
+Here the `numpy` function `linalg.norm` is used to calculate the distance between each column centre and the centre of the upflow, to see if it lies within the upflow region.
