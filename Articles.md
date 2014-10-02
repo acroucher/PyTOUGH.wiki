@@ -17,5 +17,5 @@
 
 ## Software that uses PyTOUGH
 * [Leapfrog Geothermal](http://www.leapfrog3d.com/products/leapfrog-geothermal) uses PyTOUGH behind the scenes for some of its TOUGH2 capability.
-* [TIM](https://bitbucket.org/angusyeh/tim) (**T**IM **I**sn't **M**ulgraph) is a graphical interface for TOUGH2 modelling, built using the PyTOUGH and PyQt libraries.
+* [TIM](https://bitbucket.org/angusyeh/tim) (TIM Isn't Mulgraph) is a graphical interface for TOUGH2 modelling, built using the PyTOUGH and PyQt libraries.
 
