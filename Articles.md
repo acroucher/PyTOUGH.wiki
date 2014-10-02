@@ -14,3 +14,8 @@
 * Clearwater, E.K., O'Sullivan, M.J., Brockbank, K. and Mannington, W.I. (2012).  _Modelling the Ohaaki geothermal system_.  [Proceedings](http://esd.lbl.gov/files/research/projects/tough/events/symposia/toughsymposium12/Clearwater_Emily-Ohaaki.pdf) of the TOUGH Symposium 2012, Berkeley, California, September 17-19, 2012.
 * Wellmann, J.F. and Regenauer-Lieb, K. (2012).  _Effect of geological data quality on uncertainties in geological models and subsurface flow fields_.  [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Wellmann.pdf) of the Thirty-Seventh Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, January 30 - February 1, 2012.
 * O'Sullivan, J., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
+
+## Software that uses PyTOUGH
+* [Leapfrog Geothermal](http://www.leapfrog3d.com/products/leapfrog-geothermal) uses PyTOUGH behind the scenes for some of its TOUGH2 capability.
+* [TIM](https://bitbucket.org/angusyeh/tim) (**T**IM **I**sn't **M**ulgraph) is a graphical interface for TOUGH2 modelling, built using the PyTOUGH and PyQt libraries.
+
