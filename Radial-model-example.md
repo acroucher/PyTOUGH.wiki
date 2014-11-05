@@ -55,3 +55,5 @@ plt.ylabel('Pressure (bar)')
 plt.title('Pressure at time ' + str(lst.time) + ' s')
 plt.show()
 ```
+
+Note that the `numpy` `logspace()` function is used to construct the logarithmically increasing radial block sizes. The variables `dr_min` and `dr_max' represent the innermost and outermost block sizes in the mesh. The list `rblk`, created in the last section of the script, contains the radial distance of the centre of each block.
