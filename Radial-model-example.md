@@ -1,3 +1,7 @@
+In this example, we create and run a 2-D radial TOUGH2 model, representing a simple feedzone from a well. The mesh block sizes increase logarithmically with distance from the well.
+
+The PyTOUGH script also loads the model results and produces a semi-log plot of pressure vs. radial distance.
+
 ```python
 from t2data import *
 from math import log10
@@ -11,11 +15,6 @@ layer_thickness = 10.
 dr = np.logspace(log10(dr_min), log10(dr_max), num_blocks)
 dz = np.array([layer_thickness])
 orig = np.array([well_radius, 0., 0.])
-
-# create geometry:
-dy = 1.
-geo = mulgrid().rectangular(dr, [dy], dz, origin = orig)
-geo.write('gradial.dat')
 
 # create TOUGH2 input data:
 dat = t2data()
