@@ -35,7 +35,8 @@ dat.start = True
 
 # add generator:
 flow_rate = -0.1
-gen = t2generator(name = 'wel 1', block = dat.grid.blocklist[0].name, gx = flow_rate, type = 'MASS')
+gen = t2generator(name = 'wel 1', block = dat.grid.blocklist[0].name,
+                  gx = flow_rate, type = 'MASS')
 dat.add_generator(gen)
 dat.write('radial.dat')
 
