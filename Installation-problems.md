@@ -10,21 +10,21 @@ You may also have other Pythons installed that are not so obvious, for example i
 
 # Python 3
 
-PyTOUGH doesn't support Python 3.x as yet. Python 3.x is not entirely backwards-compatible with Python 2.x (i.e your Python 2.x scripts may not run on Python 3.x). If you have Python 3.x installed, you will need to install Python 2.x (and other Python libraries for Python 2.x) before you can run PyTOUGH. In principle you can leave Python 3.x on your machine, but unless you really need it for something else, it may be safer to uninstall it.
+PyTOUGH **doesn't support Python 3.x** as yet. Python 3.x is not entirely backwards-compatible with Python 2.x (i.e your Python 2.x scripts may not run on Python 3.x). If you have Python 3.x installed, you will need to install Python 2.x (and other Python libraries for Python 2.x) before you can run PyTOUGH. In principle you can leave Python 3.x on your machine, but unless you really need it for something else, it may be safer to uninstall it.
 
 # Python libraries installed
 
-Before PyTOUGH will run, you need to make sure the other Python libraries that it needs are also installed. You need the numpy library before PyTOUGH will run at all. Some parts of PyTOUGH also use other libraries such as scipy and matplotlib.
+Before PyTOUGH will run, you need to make sure the **other Python libraries** that it needs are also installed. You need the **numpy** library before PyTOUGH will run at all. Some parts of PyTOUGH also use other libraries such as scipy and matplotlib.
 
 You can check if numpy is installed by opening a Python shell and typing in `import numpy`. If this fails, then you have not got numpy installed properly.
 
 # Incompatible libraries
 
-On Windows, because it lacks a software package management system, you need to make sure the Python libraries like numpy are compatible with the Python you have installed. The main things to check are:
+On Windows, because it lacks a software package management system, you need to make sure the Python libraries like numpy are **compatible** with the Python you have installed. The main things to check are:
 
 * **32-bit or 64-bit**: if you have 32-bit Python, all the Python libraries need to be 32-bit as well (similarly for 64-bit). In general there is no reason to install the 32-bit versions unless you actually have a 32-bit machine (which is unusual these days- most are now 64-bit).
 * **Versions**: check that the Python libraries have the right version number for the version of Python that you are running.
 
 # Running the PyTOUGH setup script
 
-Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to open a command prompt in that directory and run the setup.py script from there, like this: `python setup.py install`. You can't just double-click on the setup.py script- if you do, it will not have the 'install' argument and PyTOUGH won't be installed.
+Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to **open a command prompt** in that directory and run the setup.py script from there, like this: `python setup.py install`. You can't just double-click on the setup.py script- if you do, it will not have the 'install' argument and PyTOUGH won't be installed.
