@@ -4,6 +4,10 @@ Welcome to the PyTOUGH wiki!
 
 The **PyTOUGH User Guide** in PDF format is included in the **doc/** directory of your PyTOUGH install.
 
+## Installation problems
+
+If you are having problems installing PyTOUGH, some things to check are given [here](https://github.com/acroucher/PyTOUGH/wiki/Installation-problems).
+
 ## PyTOUGH example scripts
 
 Example PyTOUGH scripts can be found [here](https://github.com/acroucher/PyTOUGH/wiki/PyTOUGH-examples).
