@@ -12,7 +12,7 @@ You may also have other Pythons installed that are not so obvious, for example i
 
 PyTOUGH **doesn't support Python 3.x** as yet. Python 3.x is not entirely backwards-compatible with Python 2.x (i.e your Python 2.x scripts may not run on Python 3.x). If you have Python 3.x installed, you will need to install Python 2.x (and other Python libraries for Python 2.x) before you can run PyTOUGH. In principle you can leave Python 3.x on your machine, but unless you really need it for something else, it may be safer to uninstall it.
 
-# Python libraries installed
+# Python libraries not installed
 
 Before PyTOUGH will run, you need to make sure the **other Python libraries** that it needs are also installed. You need the **numpy** library before PyTOUGH will run at all. Some parts of PyTOUGH also use other libraries such as scipy and matplotlib.
 
@@ -29,7 +29,7 @@ If you are downloading Windows installers for these libraries, look for '32' or 
 
 In most cases a good option for Windows users is to install all required Python libraries from [this site](http://www.lfd.uci.edu/~gohlke/pythonlibs/), to help make sure everything is compatible.
 
-# Running the PyTOUGH setup script
+# PyTOUGH setup script not run correctly
 
 Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to **open a command prompt** in that directory and run the setup.py script from there, like this: `python setup.py install`.
 
