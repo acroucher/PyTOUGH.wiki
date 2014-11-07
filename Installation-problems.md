@@ -31,4 +31,6 @@ In most cases a good option for Windows users is to install all required Python 
 
 # Running the PyTOUGH setup script
 
-Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to **open a command prompt** in that directory and run the setup.py script from there, like this: `python setup.py install`. You can't just double-click on the setup.py script in a file manager- if you do, it will not have the 'install' argument and PyTOUGH won't be installed.
+Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to **open a command prompt** in that directory and run the setup.py script from there, like this: `python setup.py install`.
+
+You can't just double-click on the setup.py script in a file manager- if you do, it will not have the 'install' argument and PyTOUGH won't be installed.
