@@ -25,6 +25,10 @@ On Windows, because it lacks a software package management system, you need to m
 * **32-bit or 64-bit**: if you have 32-bit Python, all the Python libraries need to be 32-bit as well (similarly for 64-bit). In general there is no reason to install the 32-bit versions unless you actually have a 32-bit machine (which is unusual these days- most are now 64-bit).
 * **Versions**: check that the Python libraries have the right version number for the version of Python that you are running.
 
+If you are downloading Windows installers for these libraries, look for '32' or '64' (indicating 32-bit or 64-bit), and for the appropriate Python version, in the installer's file name.
+
+In most cases a good option for Windows users is to install all required Python libraries from [this site](http://www.lfd.uci.edu/~gohlke/pythonlibs/), to help make sure everything is compatible.
+
 # Running the PyTOUGH setup script
 
 Once you have downloaded the PyTOUGH zip file and unzipped it into a new directory, you need to **open a command prompt** in that directory and run the setup.py script from there, like this: `python setup.py install`. You can't just double-click on the setup.py script in a file manager- if you do, it will not have the 'install' argument and PyTOUGH won't be installed.
