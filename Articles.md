@@ -7,7 +7,7 @@
 ### Journal articles
 * Kaya, E., O'Sullivan, M.J. and Yeh, A. (2014). _Three dimensional model of the deep geothermal resources in the Taupo-Reporoa Basin, New Zealand_. Journal of Volcanology and Geothermal Research, 284 (46-60), [http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015](http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015)
 * Kaya, E., O'Sullivan, M.J. and Hochstein, M.P. (2014). _A three dimensional numerical model of the Waiotapu, Waikite and Reporoa geothermal areas, New Zealand._ Journal of Volcanology and Geothermal Research, 283 (127-142), [http://dx.doi.org/10.1016/j.jvolgeores.2014.07.008](http://dx.doi.org/10.1016/j.jvolgeores.2014.07.008)
-* Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2013). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
+* Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An Updated Numerical Model of Rotorua Geothermal Field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
