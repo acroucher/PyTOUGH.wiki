@@ -4,6 +4,7 @@
 * Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
 
 ## Applications
+* Kaya, E., O'Sullivan, M.J. and Hochstein, M.P. (2014). _A three dimensional numerical model of the Waiotapu, Waikite and Reporoa geothermal areas, New Zealand._ Journal of Volcanology and Geothermal Research, 283 (127-142), [http://dx.doi.org/10.1016/j.jvolgeores.2014.07.008](http://dx.doi.org/10.1016/j.jvolgeores.2014.07.008)
 * Kaya, E., O'Sullivan, M.J. and Yeh, A. (2014). _Three dimensional model of the deep geothermal resources in the Taupo-Reporoa Basin, New Zealand_. Journal of Volcanology and Geothermal Research, 284 (46-60), [http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015](http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015)
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An Updated Numerical Model of Rotorua Geothermal Field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
 * Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to local grid refinement in TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
