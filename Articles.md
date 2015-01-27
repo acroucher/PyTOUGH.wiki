@@ -10,6 +10,7 @@
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+* Kaya, E. and Purwanto, P. (2014). _NCG-NaCl Reservoir Modelling In Waiotapu-Waikite-Reporoa Geothermal Areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An Updated Numerical Model of Rotorua Geothermal Field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
 * Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to local grid refinement in TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
 * Yeh, A., Croucher, A.E. and O'Sullivan, M.J. (2013). _TIM – yet another graphical tool for TOUGH2_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19732) of the New Zealand Geothermal Workshop 2013.
