@@ -11,6 +11,7 @@
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+* Pearson-Grant, S.C.P (2015). _A Numerical Code to Incorporate Gravity Data Into Geothermal Reservoir Models_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
 * Kaya, E., Hochstein, M.P, Yeh, A. and O'Sullivan, M.J. (2015). _Aspects of Natural Heat Transfer of a Geothermal System in Moderate Terrain: the Greater Waiotapu Geothermal System, New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=23631), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Kaya, E. and Purwanto, P. (2014). _NCG-NaCl Reservoir Modelling In Waiotapu-Waikite-Reporoa Geothermal Areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An Updated Numerical Model of Rotorua Geothermal Field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
