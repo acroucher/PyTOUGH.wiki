@@ -12,19 +12,28 @@
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+#### 2015
 * Frazer, M., Whitaker, F. and Hollis, C. (2015). _Development of syn-depositional models of carbonate diagenesis: an application of PyTOUGH to complex geological processes_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
 * Pearson-Grant, S.C.P (2015). _A numerical code to incorporate gravity data into geothermal reservoir models_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
 * Austria, J., O'Sullivan, M.J. and Doherty, J. (2015). _Dual porosity models of a discharge test_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22003.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Kaya, E., Hochstein, M.P, Yeh, A. and O'Sullivan, M.J. (2015). _Aspects of natural heat transfer of a geothermal system in moderate terrain: the Greater Waiotapu geothermal system, New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=23631), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
+
+#### 2014
 * Kaya, E. and Purwanto, P. (2014). _NCG-NaCl reservoir modelling In Waiotapu-Waikite-Reporoa geothermal areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An updated numerical model of Rotorua geothermal field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
+
+#### 2013
 * Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to local grid refinement in TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
 * Yeh, A., Croucher, A.E. and O'Sullivan, M.J. (2013). _TIM – yet another graphical tool for TOUGH2_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19732) of the New Zealand Geothermal Workshop 2013.
 * O'Sullivan, J., Dempsey, D., Croucher, A.E., Yeh, A. and O'Sullivan, M.J. (2013).  _Controlling complex geothermal simulations using PyTOUGH_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19102) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013. 
 * Feather, B.M. and Malate, R.C.M. (2013).  _Numerical modelling of the Mita geothermal field, Cerro Blanco, Guatematala_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19029) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013.
+
+#### 2012
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2012). _Adding geology to the equation: towards integrating structural geological data into inverse modelling with iTOUGH2_.  [Proceedings](http://esd.lbl.gov/files/research/projects/tough/events/symposia/toughsymposium12/Wellmann_Florian-Geologic_Framework_Model.pdf) of the TOUGH Symposium 2012, Berkeley, California, September 17-19, 2012.
 * Clearwater, E.K., O'Sullivan, M.J., Brockbank, K. and Mannington, W.I. (2012).  _Modelling the Ohaaki geothermal system_.  [Proceedings](http://esd.lbl.gov/files/research/projects/tough/events/symposia/toughsymposium12/Clearwater_Emily-Ohaaki.pdf) of the TOUGH Symposium 2012, Berkeley, California, September 17-19, 2012.
 * Wellmann, J.F. and Regenauer-Lieb, K. (2012).  _Effect of geological data quality on uncertainties in geological models and subsurface flow fields_.  [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Wellmann.pdf) of the Thirty-Seventh Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, January 30 - February 1, 2012.
+
+#### 2011
 * O'Sullivan, J., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
 
 ### Other publications
