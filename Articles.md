@@ -14,21 +14,26 @@
 
 ### Conference papers
 #### 2015
+* McLean, K. and Zarrouk, S.J. (2015a). _Standardised reservoir model design for simulating pressure transients in geothermal wells_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/112_McLean.pdf) of the New Zealand Geothermal Workshop 2015.
+* McLean, K. and Zarrouk, S.J. (2015b). _Impact of cold water injection on geothermal pressure transient analysis: a reservoir modelling assessment_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/113_McLean.pdf) of the New Zealand Geothermal Workshop 2015.
+* McLean, K. and Zarrouk, S.J. (2015c). _Linear impermeable boundary in geothermal pressure transient analysis: a reservoir modelling assessment_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/114_Mclean.pdf) of the New Zealand Geothermal Workshop 2015.
+* Sumantoro, Z., Yeh, A., O'Sullivan, J.P. and O'Sullivan, M.J. (2015). _Reservoir modelling of Lahendong geothermal field, Sulawesi - Indonesia_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/121_OSullivan.pdf) of the New Zealand Geothermal Workshop 2015.
+* Quinao, J.J. and Zarrouk, S.J. (2015). _Probabilistic resource assessment using the Ngatamariki numerical model through experimental design and response surface methods (ED and RSM)_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/47_Quinao.pdf) of the New Zealand Geothermal Workshop 2015.
 * Frazer, M., Whitaker, F. and Hollis, C. (2015). _Development of syn-depositional models of carbonate diagenesis: an application of PyTOUGH to complex geological processes_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
 * Pearson-Grant, S.C.P (2015). _A numerical code to incorporate gravity data into geothermal reservoir models_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
-* Pogacnik, J., O'Sullivan, M.J. and O'Sullivan, J. (2015). _Linking TOUGH2 and ABAQUS to model permeability enhancement using a damage mechanics approach_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/31019.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
+* Pogacnik, J., O'Sullivan, M.J. and O'Sullivan, J.P. (2015). _Linking TOUGH2 and ABAQUS to model permeability enhancement using a damage mechanics approach_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/31019.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Austria, J., O'Sullivan, M.J. and Doherty, J. (2015). _Dual porosity models of a discharge test_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22003.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Kaya, E., Hochstein, M.P, Yeh, A. and O'Sullivan, M.J. (2015). _Aspects of natural heat transfer of a geothermal system in moderate terrain: the Greater Waiotapu geothermal system, New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=23631), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
-* O'Sullivan, M.J., Clearwater, E., Yeh, A., O'Sullivan, J., Shinde, A., Zarrouk, S., Newson, J. and Mannington, W. (2015). _Computer modelling retrospective on Wairakei and Ohaaki_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22030.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
+* O'Sullivan, M.J., Clearwater, E., Yeh, A., O'Sullivan, J.P., Shinde, A., Zarrouk, S.J., Newson, J. and Mannington, W. (2015). _Computer modelling retrospective on Wairakei and Ohaaki_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22030.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 
 #### 2014
 * Kaya, E. and Purwanto, P. (2014). _NCG-NaCl reservoir modelling In Waiotapu-Waikite-Reporoa geothermal areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
-* Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J. (2014). _An updated numerical model of Rotorua geothermal field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
+* Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J.P. (2014). _An updated numerical model of Rotorua geothermal field_. [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Ratouis.pdf) of the Thirty-Ninth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 24-26, 2014.
 
 #### 2013
 * Croucher, A.E. and O'Sullivan, M.J. (2013). _Approaches to local grid refinement in TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19643) of the New Zealand Geothermal Workshop 2013.
 * Yeh, A., Croucher, A.E. and O'Sullivan, M.J. (2013). _TIM – yet another graphical tool for TOUGH2_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19732) of the New Zealand Geothermal Workshop 2013.
-* O'Sullivan, J., Dempsey, D., Croucher, A.E., Yeh, A. and O'Sullivan, M.J. (2013).  _Controlling complex geothermal simulations using PyTOUGH_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19102) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013. 
+* O'Sullivan, J.P., Dempsey, D., Croucher, A.E., Yeh, A. and O'Sullivan, M.J. (2013).  _Controlling complex geothermal simulations using PyTOUGH_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19102) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013. 
 * Feather, B.M. and Malate, R.C.M. (2013).  _Numerical modelling of the Mita geothermal field, Cerro Blanco, Guatematala_.  [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19029) of the Thirty-Eighth Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 11-13, 2013.
 
 #### 2012
@@ -37,7 +42,7 @@
 * Wellmann, J.F. and Regenauer-Lieb, K. (2012).  _Effect of geological data quality on uncertainties in geological models and subsurface flow fields_.  [Proceedings](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Wellmann.pdf) of the Thirty-Seventh Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, January 30 - February 1, 2012.
 
 #### 2011
-* O'Sullivan, J., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
+* O'Sullivan, J.P., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
 
 ### Other publications
 * Doddema, L. (2012).  _The influence of reservoir heterogeneities on geothermal doublet performance._  University of Groningen, [report EES 2012-149 T](http://ivem.eldoc.ub.rug.nl/FILES/ivempubs/dvrapp/EES-2012/EES-2012-149T/EES-2012-149T_LeonDoddema.pdf).
