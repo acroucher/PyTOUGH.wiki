@@ -1,10 +1,12 @@
 ##  PyTOUGH
-
-* Croucher, A.E. (2015).  _Recent developments in the PyTOUGH scripting library for TOUGH2 simulations_.  [Proceedings](http://www.geothermal-energy.org/cpdb/record_detail.php?id=26334) of the New Zealand Geothermal Workshop 2015.
+### Journal articles
 * Wellmann, J.F., Croucher, A.E. and Regenauer-Lieb, K. (2012).  _Python scripting libraries for subsurface fluid and heat flow simulations with TOUGH2 and SHEMAT_.  Computers & Geosciences, 43 (197-206), [http://dx.doi.org/10.1016/j.cageo.2011.10.011](http://dx.doi.org/10.1016/j.cageo.2011.10.011)
+
+### Conference papers
+* Croucher, A.E. (2015).  _Recent developments in the PyTOUGH scripting library for TOUGH2 simulations_.  [Proceedings](http://www.geothermal-energy.org/cpdb/record_detail.php?id=26334) of the New Zealand Geothermal Workshop 2015.
 * Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
 
-## Applications
+## PyTOUGH applications
 ### Journal articles
 * Dessirier, B., Frampton, A. and Jarsjö, J. (2015). _A global sensitivity analysis of two-phase flow between fractured crystalline rock and bentonite with application to spent nuclear fuel disposal_. Journal of Contaminant Hydrology, 182 (25-35), [http://dx.doi.org/10.1016/j.jconhyd.2015.07.006](http://dx.doi.org/10.1016/j.jconhyd.2015.07.006).
 * Ayling, B.F., Hogarth, R.A and Rose, P.E. (2015). _Tracer testing at the Habanero EGS site, central Australia_. Geothermics, [http://dx.doi.org/10.1016/j.geothermics.2015.03.008](http://dx.doi.org/10.1016/j.geothermics.2015.03.008). 
