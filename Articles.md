@@ -13,11 +13,12 @@
 
 ### Conference papers
 #### 2015
-* Pogacnik, J., O'Sullivan, M.J. and O'Sullivan, J. (2015). _Linking TOUGH2 and ABAQUS to model permeability enhancement using a damage mechanics approach_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/31019.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Frazer, M., Whitaker, F. and Hollis, C. (2015). _Development of syn-depositional models of carbonate diagenesis: an application of PyTOUGH to complex geological processes_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
 * Pearson-Grant, S.C.P (2015). _A numerical code to incorporate gravity data into geothermal reservoir models_. [Proceedings](http://esd1.lbl.gov/research/projects/tough/events/symposia/toughsymposium15/program.html), TOUGH Symposium, Berkeley, California, USA, 28-30 September 2015.
+* Pogacnik, J., O'Sullivan, M.J. and O'Sullivan, J. (2015). _Linking TOUGH2 and ABAQUS to model permeability enhancement using a damage mechanics approach_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/31019.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Austria, J., O'Sullivan, M.J. and Doherty, J. (2015). _Dual porosity models of a discharge test_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22003.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Kaya, E., Hochstein, M.P, Yeh, A. and O'Sullivan, M.J. (2015). _Aspects of natural heat transfer of a geothermal system in moderate terrain: the Greater Waiotapu geothermal system, New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=23631), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
+* O'Sullivan, M.J., Clearwater, E., Yeh, A., O'Sullivan, J., Shinde, A., Zarrouk, S., Newson, J. and Mannington, W. (2015). _Computer modelling retrospective on Wairakei and Ohaaki_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22030.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 
 #### 2014
 * Kaya, E. and Purwanto, P. (2014). _NCG-NaCl reservoir modelling In Waiotapu-Waikite-Reporoa geothermal areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
