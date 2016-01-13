@@ -8,6 +8,7 @@
 
 ## PyTOUGH applications
 ### Journal articles
+* Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J.P. (2016). _A numerical model of Rotorua geothermal field_. Geothermics 60 (105 - 125), [http://dx.doi.org/10.1016/j.geothermics.2015.12.004](http://dx.doi.org/10.1016/j.geothermics.2015.12.004).
 * Dessirier, B., Frampton, A. and Jarsjö, J. (2015). _A global sensitivity analysis of two-phase flow between fractured crystalline rock and bentonite with application to spent nuclear fuel disposal_. Journal of Contaminant Hydrology, 182 (25-35), [http://dx.doi.org/10.1016/j.jconhyd.2015.07.006](http://dx.doi.org/10.1016/j.jconhyd.2015.07.006).
 * Ayling, B.F., Hogarth, R.A and Rose, P.E. (2015). _Tracer testing at the Habanero EGS site, central Australia_. Geothermics, [http://dx.doi.org/10.1016/j.geothermics.2015.03.008](http://dx.doi.org/10.1016/j.geothermics.2015.03.008). 
 * Kaya, E., O'Sullivan, M.J. and Yeh, A. (2014). _Three dimensional model of the deep geothermal resources in the Taupo-Reporoa Basin, New Zealand_. Journal of Volcanology and Geothermal Research, 284 (46-60), [http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015](http://dx.doi.org/10.1016/j.jvolgeores.2014.07.015).
