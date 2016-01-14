@@ -11,7 +11,7 @@
 #### 2016
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J.P. (2016). _A numerical model of Rotorua geothermal field_. Geothermics 60 (105 - 125), [http://dx.doi.org/10.1016/j.geothermics.2015.12.004](http://dx.doi.org/10.1016/j.geothermics.2015.12.004).
 * O'Sullivan, J.P., Arthur, S. and O'Sullivan, M.J. (2016). _A new reservoir model to support environmental monitoring of the Orakeikorako geothermal system_. Geothermics 59 (90 - 106), [http://dx.doi.org/10.1016/j.geothermics.2015.10.004](http://dx.doi.org/10.1016/j.geothermics.2015.10.004).
-* Samouh, H., Soive, A., Rozière, E. and Loukili , A. (2016). _Experimental and numerical study of size effect on long-term drying behavior of concrete: influence of drying depth_. Materials and Structures, January 2016, [http://link.springer.com/article/10.1617/s11527-015-0771-7](http://link.springer.com/article/10.1617/s11527-015-0771-7).
+* Samouh, H., Soive, A., Rozière, E. and Loukili , A. (2016). _Experimental and numerical study of size effect on long-term drying behavior of concrete: influence of drying depth_. Materials and Structures, January 2016, [http://dx.doi.org/10.1617/s11527-015-0771-7](http://dx.doi.org/10.1617/s11527-015-0771-7).
 
 #### 2015
 * Dessirier, B., Frampton, A. and Jarsjö, J. (2015). _A global sensitivity analysis of two-phase flow between fractured crystalline rock and bentonite with application to spent nuclear fuel disposal_. Journal of Contaminant Hydrology, 182 (25-35), [http://dx.doi.org/10.1016/j.jconhyd.2015.07.006](http://dx.doi.org/10.1016/j.jconhyd.2015.07.006).
