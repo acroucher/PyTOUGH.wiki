@@ -36,6 +36,7 @@
 * Kaya, E., Hochstein, M.P, Yeh, A. and O'Sullivan, M.J. (2015). _Aspects of natural heat transfer of a geothermal system in moderate terrain: the Greater Waiotapu geothermal system, New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=23631), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * O'Sullivan, M.J., Clearwater, E., Yeh, A., O'Sullivan, J.P., Shinde, A., Zarrouk, S.J., Newson, J. and Mannington, W. (2015). _Computer modelling retrospective on Wairakei and Ohaaki_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22030.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 * Koros, W., O'Sullivan, J.P., Pogacnik, J., O'Sullivan, M.J. and Ryan, G. (2015). _Comparison of coupled one-dimensional subsidence models_. [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/22031.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
+* Rman, N., Lapanje, A., Prestor, J., O'Sullivan, M.J. and Brenčič, M. (2015). _Effects of regional production of thermal water on low-temperature geothermal aquifers in north-east Slovenia._ [Proceedings](https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/06018.pdf), World Geothermal Congress, Melbourne, Australia, 19-25 April 2015.
 
 #### 2014
 * Kaya, E. and Purwanto, P. (2014). _NCG-NaCl reservoir modelling In Waiotapu-Waikite-Reporoa geothermal areas_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2014/54.Kaya.pdf) of the New Zealand Geothermal Workshop 2014.
