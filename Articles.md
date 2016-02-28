@@ -25,6 +25,9 @@
 ### Conference papers
 #### 2016
 * McLean, K., Zarrouk, S.J. and Wilson, D. (2016). _Application of numerical methods for geothermal pressure transient analysis: A deflagration case study from New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Mclean.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
+* Bjarkason, E.K., O'Sullivan, M.J., O'Sullivan, J.P and Yeh, A. (2016). _Accelerating calibration of natural state geothermal models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Bjarkason.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
+* O'Sullivan, J.P and O'Sullivan, M.J. (2016). _The effect of bottom boundary conditions on predictions of steam production from geothermal reservoir models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Osullivan.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
+* Saldaña, A.G.M., Kaya, E., Zarrouk, S.J., Callos, V. and Mountain, B.W. (2016). _Numerical simulation of mixed brine-CO2/H2S-rock interaction during the reinjection of non-condensable gases_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Saldana.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
 
 #### 2015
 * McLean, K. and Zarrouk, S.J. (2015a). _Standardised reservoir model design for simulating pressure transients in geothermal wells_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/112_McLean.pdf) of the New Zealand Geothermal Workshop 2015.
