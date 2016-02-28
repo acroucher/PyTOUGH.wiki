@@ -23,6 +23,9 @@
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+#### 2016
+* McLean, K., Zarrouk, S.J. and Wilson, D. (2016). _Application of numerical methods for geothermal pressure transient analysis: A deflagration case study from New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Mclean.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
+
 #### 2015
 * McLean, K. and Zarrouk, S.J. (2015a). _Standardised reservoir model design for simulating pressure transients in geothermal wells_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/112_McLean.pdf) of the New Zealand Geothermal Workshop 2015.
 * McLean, K. and Zarrouk, S.J. (2015b). _Impact of cold water injection on geothermal pressure transient analysis: a reservoir modelling assessment_. [Proceedings](http://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/113_McLean.pdf) of the New Zealand Geothermal Workshop 2015.
