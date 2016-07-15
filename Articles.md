@@ -9,6 +9,7 @@
 ## PyTOUGH applications
 ### Journal articles
 #### 2016
+* Daniilidis, A., Doddema, L. and Herber, R. (2016). _Risk assessment of the Groningen geothermal potential: from seismic to reservoir uncertainty using a discrete parameter analysis_. Geothermics 64 (271 - 288), [http://dx.doi.org/10.1016/j.geothermics.2016.06.014](http://dx.doi.org/10.1016/j.geothermics.2016.06.014).
 * Rman, N., Lapanje, A., Prestor, J. and O'Sullivan, M.J. (2016). _Mitigating depletion of a porous geothermal aquifer in the Pannonian sedimentary basin_. Environ. Earth Sci. 75(723), [http://dx.doi.org/10.1007/s12665-016-5634-1](http://dx.doi.org/10.1007/s12665-016-5634-1).
 * Ratouis, T.M.P., O'Sullivan, M.J. and O'Sullivan, J.P. (2016). _A numerical model of Rotorua geothermal field_. Geothermics 60 (105 - 125), [http://dx.doi.org/10.1016/j.geothermics.2015.12.004](http://dx.doi.org/10.1016/j.geothermics.2015.12.004).
 * O'Sullivan, J.P., Arthur, S. and O'Sullivan, M.J. (2016). _A new reservoir model to support environmental monitoring of the Orakeikorako geothermal system_. Geothermics 59 (90 - 106), [http://dx.doi.org/10.1016/j.geothermics.2015.10.004](http://dx.doi.org/10.1016/j.geothermics.2015.10.004).
