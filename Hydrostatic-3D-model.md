@@ -1,8 +1,10 @@
 ```python
 """Constructing a TOUGH2 input data file for a simple 3D rectangular
-model with two rocktypes and atmospheric boundary condition on top"""
+model with two rocktypes and atmospheric boundary condition on top,
+and an initial conditions file."""
 
 from t2data import *
+from t2incons import *
 
 # Create geometry- grid sizes are constant 1000 x 800 m horizontal,
 # and 15 vertical layers increasing logarithmically in thickness from
@@ -20,7 +22,7 @@ dat.grid = t2grid().fromgeo(geo)
 dat.parameter.update(
     {'max_timesteps': 999,
      'tstop': 1.e14,
-     'const_timestep': 100.,
+     'const_timestep': 1.e7,
      'print_interval': 20,
      'gravity': 9.81,
      'default_incons': [101.3e3, 20.]})
@@ -29,6 +31,10 @@ dat.start = True
 # Set MOPs:
 dat.parameter['option'][1] = 1
 dat.parameter['option'][16] = 5
+
+# Set relative permeability (Corey) and capillarity functions:
+dat.relative_permeability = {'type': 3, 'parameters': [0.3, 0.1, 0., 0., 0.]}
+dat.capillarity = {'type': 1, 'parameters': [0., 0., 1., 0., 0.]}
 
 # Add a second rocktype, with anisotropic permeability:
 r2 = rocktype('rock2', permeability = [0.6e-15]*2 + [0.3e-15])
@@ -44,4 +50,21 @@ for blk in dat.grid.blocklist[1:]:
 # visualization:
 dat.write('INFILE')
 dat.grid.write_vtk(geo, 'INFILE.vtu')
+
+# Set up and write initial conditions file with approximate
+# hydrostatic pressure profile:
+inc = dat.grid.incons()
+rho = 998.
+g = 9.8
+P0 = dat.parameter['default_incons'][0]
+T0 = dat.parameter['default_incons'][1]
+for blk in dat.grid.blocklist:
+    # get depth if block centre is defined-
+    # otherwise use zero (atmosphere block)
+    h = -blk.centre[2] if blk.centre is not None else 0.
+    P = P0 + rho * g * h
+    T = T0
+    inc[blk.name].variable = [P, T]
+inc.write('INCON')
+
 ```
