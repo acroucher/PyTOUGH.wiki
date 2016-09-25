@@ -9,6 +9,8 @@
 ## PyTOUGH applications
 ### Journal articles
 #### 2016
+* Hemmings, B., Whitaker, F., Gottsmann, J. and Hawes, M.C. (2016). _Non-eruptive ice melt driven by internal heat at
+glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [http://dx.doi.org/10.1016/j.jvolgeores.2016.09.004](http://dx.doi.org/10.1016/j.jvolgeores.2016.09.004).
 * Dessirier, B., Frampton, A., Fransson, A. and Jarsjö, J. (2016). _Modeling early in situ wetting of a compacted bentonite buffer installed in low permeable crystalline bedrock_. Water Resources Research, [http://onlinelibrary.wiley.com/doi/10.1002/2016WR018678/full](http://onlinelibrary.wiley.com/doi/10.1002/2016WR018678/full).
 * Daniilidis, A., Doddema, L. and Herber, R. (2016). _Risk assessment of the Groningen geothermal potential: from seismic to reservoir uncertainty using a discrete parameter analysis_. Geothermics 64 (271 - 288), [http://dx.doi.org/10.1016/j.geothermics.2016.06.014](http://dx.doi.org/10.1016/j.geothermics.2016.06.014).
 * Rman, N., Lapanje, A., Prestor, J. and O'Sullivan, M.J. (2016). _Mitigating depletion of a porous geothermal aquifer in the Pannonian sedimentary basin_. Environ. Earth Sci. 75(723), [http://dx.doi.org/10.1007/s12665-016-5634-1](http://dx.doi.org/10.1007/s12665-016-5634-1).
