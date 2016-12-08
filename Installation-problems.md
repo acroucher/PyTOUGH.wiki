@@ -10,7 +10,9 @@ You may also have other Pythons installed that are not so obvious, for example i
 
 # Python 3
 
-PyTOUGH **doesn't support Python 3.x** as yet. Python 3.x is not entirely backwards-compatible with Python 2.x (i.e your Python 2.x scripts may not run on Python 3.x). If you have Python 3.x installed, you will need to install Python 2.x (and other Python libraries for Python 2.x) before you can run PyTOUGH. In principle you can leave Python 3.x on your machine, but unless you really need it for something else, it may be safer to uninstall it.
+Python 3.x is not entirely backwards-compatible with Python 2.x (i.e your Python 2.x scripts may not run on Python 3.x). Python 3 support in PyTOUGH is coming in version 1.5.
+
+In the meantime, you will need to stick with Python 2.x. If you currently have Python 3.x installed, you will need to install Python 2.x (and other Python libraries for Python 2.x) before you can run PyTOUGH. In principle you can leave Python 3.x on your machine, but unless you really need it for something else, it may be safer to uninstall it.
 
 # Python libraries not installed
 
