@@ -30,6 +30,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 
 ### Conference papers
 #### 2016
+* Omagbon, J., O'Sullivan, M.J., O'Sullivan, J.P. and Walker, C. (2016). _Experiences in developing a dual porosity model of the Leyte geothermal production field_. [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/085_Omagbon_Final.pdf) of the New Zealand Geothermal Workshop 2016.
 * McLean, K., Zarrouk, S.J. and Wilson, D. (2016). _Application of numerical methods for geothermal pressure transient analysis: A deflagration case study from New Zealand_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Mclean.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
 * Bjarkason, E.K., O'Sullivan, M.J., O'Sullivan, J.P and Yeh, A. (2016). _Accelerating calibration of natural state geothermal models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Bjarkason.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
 * O'Sullivan, J.P and O'Sullivan, M.J. (2016). _The effect of bottom boundary conditions on predictions of steam production from geothermal reservoir models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2016/Osullivan.pdf) of the 41st Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 22-24, 2016.
