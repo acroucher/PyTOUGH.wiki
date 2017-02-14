@@ -30,6 +30,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 
 ### Conference papers
 #### 2016
+* Wardana, A., O'Sullivan, J.P. and O'Sullivan, M.J. (2016). _Natural state and future production modelling of Arjuno-Welirang geothermal field, Indonesia_.[Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/129_Wardana_Final.pdf) of the New Zealand Geothermal Workshop 2016.
 * Koros, W. O'Sullivan, J.P., Pogacnik, J. and O'Sullivan, M.J. (2016). _Modelling of subsidence at the Wairakei geothermal field, New Zealand_. [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/020_Koros_Final.pdf) of the New Zealand Geothermal Workshop 2016.
 * Omagbon, J., O'Sullivan, M.J., O'Sullivan, J.P. and Walker, C. (2016). _Experiences in developing a dual porosity model of the Leyte geothermal production field_. [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/085_Omagbon_Final.pdf) of the New Zealand Geothermal Workshop 2016.
 * Bakar, H.A. and Zarrouk, S.J. (2016). _Transient pressure well test analysis of fractured geothermal wells_. [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/035_AbuBakar_Final.pdf) of the New Zealand Geothermal Workshop 2016. 
