@@ -31,6 +31,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 ### Conference papers
 #### 2017
 * Helgason, D., Valfells, A. and Juliusson, E. (2017). _Algorithm for optimal well placement in geothermal systems based on TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2017/Helgason.pdf) of the 42nd Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 13-15, 2017.
+* Kaya, E. and Zarrouk, S. (2017). _Simulation of reinjection of non-condensable gas-water mixture into geothermal reservoirs_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2017/Kaya.pdf) of the 42nd Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 13-15, 2017.
 
 #### 2016
 * Wardana, A., O'Sullivan, J.P. and O'Sullivan, M.J. (2016). _Natural state and future production modelling of Arjuno-Welirang geothermal field, Indonesia_.[Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/129_Wardana_Final.pdf) of the New Zealand Geothermal Workshop 2016.
