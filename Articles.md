@@ -29,6 +29,9 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+#### 2017
+* Helgason, D., Valfells, A. and Juliusson, E. (2017). _Algorithm for optimal well placement in geothermal systems based on TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2017/Helgason.pdf) of the 42nd Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 13-15, 2017.
+
 #### 2016
 * Wardana, A., O'Sullivan, J.P. and O'Sullivan, M.J. (2016). _Natural state and future production modelling of Arjuno-Welirang geothermal field, Indonesia_.[Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/129_Wardana_Final.pdf) of the New Zealand Geothermal Workshop 2016.
 * Koros, W. O'Sullivan, J.P., Pogacnik, J. and O'Sullivan, M.J. (2016). _Modelling of subsidence at the Wairakei geothermal field, New Zealand_. [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2016/020_Koros_Final.pdf) of the New Zealand Geothermal Workshop 2016.
