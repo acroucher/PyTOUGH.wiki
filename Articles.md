@@ -10,6 +10,7 @@
 ### Journal articles
 #### 2017
 * Quinao, J.J. and Zarrouk, S.J. (2017). _Geothermal resource assessment using experimental design and response surface methods: the Ngatamariki geothermal field, New Zealand._ Renewable Energy, [https://doi.org/10.1016/j.renene.2017.09.084](https://doi.org/10.1016/j.renene.2017.09.084).
+* Kaya, E. and Zarrouk, S.J. (2017). _Reinjection of greenhouse gases into geothermal reservoirs._ Int. J. Greenhouse Gas Control 67 (111 - 129), [http://dx.doi.org/10.1016/j.ijggc.2017.10.015](http://dx.doi.org/10.1016/j.ijggc.2017.10.015).
 #### 2016
 * McLean, K. and Zarrouk, S.J. (2016). _Pressure transient analysis of geothermal wells: a framework for numerical modelling._ Renewable Energy, [http://dx.doi.org/10.1016/j.renene.2016.09.031](http://dx.doi.org/10.1016/j.renene.2016.09.031).
 * Hemmings, B., Whitaker, F., Gottsmann, J. and Hawes, M.C. (2016). _Non-eruptive ice melt driven by internal heat at
