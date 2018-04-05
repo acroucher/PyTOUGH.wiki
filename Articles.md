@@ -36,6 +36,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 
 ### Conference papers
 #### 2017
+* Rivera, J.M. and Dempsey, D. (2017). _Forward and inverse modelling of geothermal microseismicity using TOUGH2 coupled with an earthquake simulator._ [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/012_Rivera-Final.pdf) of the New Zealand Geothermal Workshop 2017.
 * Helgason, D., Valfells, A. and Juliusson, E. (2017). _Algorithm for optimal well placement in geothermal systems based on TOUGH2 models_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2017/Helgason.pdf) of the 42nd Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 13-15, 2017.
 * Kaya, E. and Zarrouk, S. (2017). _Simulation of reinjection of non-condensable gas-water mixture into geothermal reservoirs_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2017/Kaya.pdf) of the 42nd Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California, February 13-15, 2017.
 
