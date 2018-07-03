@@ -91,6 +91,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 * O'Sullivan, J.P., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
 
 ### Other publications
+* Newman, R.S. (2018). _Numerical modeling of cold water injection into supercritical geothermal reservoirs._ [M.Sc. thesis](https://skemman.is/bitstream/1946/31417/1/MSC-NEWMAN-2018_signed-JN.pdf), Reykjavik University.
 * Doddema, L. (2012).  _The influence of reservoir heterogeneities on geothermal doublet performance._  University of Groningen, [report EES 2012-149 T](http://ivem.eldoc.ub.rug.nl/FILES/ivempubs/dvrapp/EES-2012/EES-2012-149T/EES-2012-149T_LeonDoddema.pdf).
 
 ## Software that uses PyTOUGH
