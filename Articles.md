@@ -10,6 +10,7 @@
 ### Journal articles
 #### 2018
 * Kaya, E., Callos, V. and Mannington, W. (2018). _CO2-water mixture reinjection into two-phase liquid dominated geothermal reservoirs._ Renewable Energy, [https://doi.org/10.1016/j.renene.2018.03.067](https://doi.org/10.1016/j.renene.2018.03.067).
+* Bjarkason, E.K., O'Sullivan, J.P, Yeh, A. and O'Sullivan, M.J. (2018). _Inverse modeling of the natural state of geothermal reservoirs using adjoint and direct methods._ Geothermics, [https://doi.org/10.1016/j.geothermics.2018.10.001](https://doi.org/10.1016/j.geothermics.2018.10.001).
 #### 2017
 * Pearson-Grant, S.C., Franz, P. and Clearwater, J. (2017). _Gravity measurements as a calibration tool for geothermal reservoir modelling._ Geothermics 73 (146-157), [https://doi.org/10.1016/j.geothermics.2017.06.006](https://doi.org/10.1016/j.geothermics.2017.06.006).
 * Quinao, J.J. and Zarrouk, S.J. (2017). _Geothermal resource assessment using experimental design and response surface methods: the Ngatamariki geothermal field, New Zealand._ Renewable Energy, [https://doi.org/10.1016/j.renene.2017.09.084](https://doi.org/10.1016/j.renene.2017.09.084).
