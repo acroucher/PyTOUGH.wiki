@@ -36,6 +36,9 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 * Wellmann, J.F., Finsterle, S. and Croucher, A.E. (2014). _Integrating structural geological data into the inverse modelling framework of iTOUGH2_. Computers & Geosciences, 65 (95-109), [http://dx.doi.org/10.1016/j.cageo.2013.10.014](http://dx.doi.org/10.1016/j.cageo.2013.10.014).
 
 ### Conference papers
+#### 2019
+* Ratouis, T.M.P, Snæbjörnsdóttir, S.O., Gunnarsson, G., Gunnarsson, I., Kristjánsson, B.R. and Aradóttir, E.S.P. (2019). _Modelling the complex structural features controlling fluid flow at the CarbFix2 reinjection site, Hellisheiði Geothermal Power Plant, SW Iceland_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Ratouis.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
+* Adiga, R., O'Sullivan, J. and Philpott, A. (2019). _Reduced models for optimizing well placement and scheduling_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Adiga.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
 #### 2017
 * Dabbour, M, Yu, W., Archer, R. and Young, B. (2017). _Coupled geothermal process and reservoir management._ [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/044_Dabbour-Final.pdf) of the New Zealand Geothermal Workshop 2017.
 * Adiga, R., O'Sullivan, J. and Philpott, A. (2017). _Integer programming optimization of production well placement._ [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/086_Adiga-Final.pdf) of the New Zealand Geothermal Workshop 2017.
