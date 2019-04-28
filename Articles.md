@@ -39,6 +39,10 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 #### 2019
 * Ratouis, T.M.P, Snæbjörnsdóttir, S.O., Gunnarsson, G., Gunnarsson, I., Kristjánsson, B.R. and Aradóttir, E.S.P. (2019). _Modelling the complex structural features controlling fluid flow at the CarbFix2 reinjection site, Hellisheiði Geothermal Power Plant, SW Iceland_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Ratouis.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
 * Adiga, R., O'Sullivan, J. and Philpott, A. (2019). _Reduced models for optimizing well placement and scheduling_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Adiga.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
+
+#### 2018
+* Popineau, J., O'Sullivan, J., O'Sullivan, M., Archer, R. and Williams, B. (2018). _An integrated Leapfrog/TOUGH2 workflow for a geothermal production modelling_. [Proceedings](http://theargeo.org/fullpapers/C7/An%20integrated%20Leapfrog%20TOUGH2%20workflow%20for%20a%20geothermal%20production%20modelling-converted.pdf), 7th African Rift Geothermal Conference, Kigali, Rwanda.
+
 #### 2017
 * Dabbour, M, Yu, W., Archer, R. and Young, B. (2017). _Coupled geothermal process and reservoir management._ [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/044_Dabbour-Final.pdf) of the New Zealand Geothermal Workshop 2017.
 * Adiga, R., O'Sullivan, J. and Philpott, A. (2017). _Integer programming optimization of production well placement._ [Proceedings](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/086_Adiga-Final.pdf) of the New Zealand Geothermal Workshop 2017.
