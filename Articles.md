@@ -99,7 +99,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 * O'Sullivan, J.P., Croucher, A.E., O'Sullivan, M.J., Stevens, L. and Esberto, M. (2011).  _Modelling the evolution of a mine pit in a geothermal field at Lihir Island, Papua New Guinea_. [Proceedings](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7831) of the New Zealand Geothermal Workshop 2011.
 
 ### Books
-* Zarrouk, S.J. and McLean, K. (2019). _Geothermal well test analysis: fundamentals, applications and advanced techniques_. Academic Press, London.
+* Zarrouk, S.J. and McLean, K. (2019). _Geothermal well test analysis: fundamentals, applications and advanced techniques_. Academic Press, [Elsevier](https://www.elsevier.com/books/geothermal-well-test-analysis/zarrouk/978-0-12-814946-1), London, 366 pp.
 
 ### Other publications
 * Newman, R.S. (2018). _Numerical modeling of cold water injection into supercritical geothermal reservoirs._ [M.Sc. thesis](https://skemman.is/bitstream/1946/31417/1/MSC-NEWMAN-2018_signed-JN.pdf), Reykjavik University.
