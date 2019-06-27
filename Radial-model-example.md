@@ -1,4 +1,4 @@
-In this example, we create and run a 2-D radial TOUGH2 model, representing a simple feedzone from a well. The mesh block sizes increase logarithmically with distance from the well. A generator extracts mass from the well at a constant rate.
+In this example, we create and run a 1-D radial TOUGH2 model, representing a simple feedzone from a well. The mesh block sizes increase logarithmically with distance from the well. A generator extracts mass from the well at a constant rate.
 
 After running the model, the PyTOUGH script loads the model results and produces a semi-log plot of pressure vs. radial distance.
 
