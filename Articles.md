@@ -7,7 +7,7 @@
 * Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
 
 ## PyTOUGH applications
-### Journal articles
+### Journal articles 
 #### 2018
 * Kaya, E., Callos, V. and Mannington, W. (2018). _CO2-water mixture reinjection into two-phase liquid dominated geothermal reservoirs._ Renewable Energy, [https://doi.org/10.1016/j.renene.2018.03.067](https://doi.org/10.1016/j.renene.2018.03.067).
 * Bjarkason, E.K., O'Sullivan, J.P, Yeh, A. and O'Sullivan, M.J. (2018). _Inverse modeling of the natural state of geothermal reservoirs using adjoint and direct methods._ Geothermics, [https://doi.org/10.1016/j.geothermics.2018.10.001](https://doi.org/10.1016/j.geothermics.2018.10.001).
@@ -37,6 +37,7 @@ glaciated stratovolcanoes._ Journal of Volcanology and Geothermal Research, [htt
 
 ### Conference papers
 #### 2019
+* Dirix, K., Harcouët-Menou, V., Van Bael, J. and Laenen, B. (2019). _Technical assessment of large scale groundwater cooling systems for low temperature geothermal power plants_. [Proceedings](http://europeangeothermalcongress.eu/wp-content/uploads/2019/07/368.pdf), European Geothermal Congress 2019, Den Haag, Netherlands.
 * Ratouis, T.M.P, Snæbjörnsdóttir, S.O., Gunnarsson, G., Gunnarsson, I., Kristjánsson, B.R. and Aradóttir, E.S.P. (2019). _Modelling the complex structural features controlling fluid flow at the CarbFix2 reinjection site, Hellisheiði Geothermal Power Plant, SW Iceland_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Ratouis.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
 * Adiga, R., O'Sullivan, J. and Philpott, A. (2019). _Reduced models for optimizing well placement and scheduling_. [Proceedings](https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2019/Adiga.pdf), 44th Workshop on Geothermal Reservoir Engineering, Stanford University, Stanford, California.
 
