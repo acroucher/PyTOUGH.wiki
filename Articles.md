@@ -7,7 +7,9 @@
 * Croucher, A.E. (2011).  _PyTOUGH: a Python scripting library for automating TOUGH2 simulations_.  [Proceedings](http://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7825) of the New Zealand Geothermal Workshop 2011.
 
 ## PyTOUGH applications
-### Journal articles 
+### Journal articles
+#### 2020
+* Maclaren, O., Nicholson, R., Bjarkasaon, E., O'Sullivan, J. and O'Sullivan, M. (2020). _Incorporating posterior-informed approximation errors into a hierarchical framework to facilitate out-of-the-box MCMC sampling for geothermal inverse problems and uncertainty quantification_. Water Resources Research 56 (1), [https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018WR024240](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018WR024240).
 #### 2018
 * Kaya, E., Callos, V. and Mannington, W. (2018). _CO2-water mixture reinjection into two-phase liquid dominated geothermal reservoirs._ Renewable Energy, [https://doi.org/10.1016/j.renene.2018.03.067](https://doi.org/10.1016/j.renene.2018.03.067).
 * Bjarkason, E.K., O'Sullivan, J.P, Yeh, A. and O'Sullivan, M.J. (2018). _Inverse modeling of the natural state of geothermal reservoirs using adjoint and direct methods._ Geothermics, [https://doi.org/10.1016/j.geothermics.2018.10.001](https://doi.org/10.1016/j.geothermics.2018.10.001).
