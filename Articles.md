@@ -8,7 +8,7 @@
 
 ## PyTOUGH applications
 ### Journal articles
-#### 2020
+#### 2023
 * O'Sullivan, J., Popineau, J., Gravatt, M., Renaud, T., Riffault, J., Croucher, A., Yeh, A. and O'Sullivan, M. (2023). _An integrated, mesh-independent geothermal modelling framework_. Environmental Modelling and Software 163 (2023) 105666, [https://doi.org/10.1016/j.envsoft.2023.105666](https://doi.org/10.1016/j.envsoft.2023.105666)
 #### 2020
 * Maclaren, O., Nicholson, R., Bjarkasaon, E., O'Sullivan, J. and O'Sullivan, M. (2020). _Incorporating posterior-informed approximation errors into a hierarchical framework to facilitate out-of-the-box MCMC sampling for geothermal inverse problems and uncertainty quantification_. Water Resources Research 56 (1), [https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018WR024240](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018WR024240).
