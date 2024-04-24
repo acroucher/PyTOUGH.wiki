@@ -11,4 +11,4 @@ This tutorial is designed to help you get started using PyTOUGH.  It explains wh
 * Thermodynamic functions
 * Examples
 
-You can find more detail on PyTOUGH, including a full description of all commands, in the PyTOUGH **user guide**.  This can be downloaded from the [Downloads](https://github.com/acroucher/PyTOUGH/downloads) page.
+You can find more detail on PyTOUGH, including a full description of all commands, in the PyTOUGH [user guide](https://pytough.readthedocs.io/).
