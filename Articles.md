@@ -8,6 +8,8 @@
 
 ## PyTOUGH applications
 ### Journal articles
+#### 2024
+* Miecznik, M., Tyszer, M., Sowiżdżał, A., Andresen, T., Frengstad, B., Stenvik, L., Pierzchała, K. and Gładysz, P. (2024). _Numerical modeling of a potential CO2-supplied enhanced geothermal system (CO2-EGS) in the Åsgard field, Norway_. Geology, Geophysics and Environment 50(2), 175 - 190, [https://journals.agh.edu.pl/geol/article/view/5863](https://journals.agh.edu.pl/geol/article/view/5863)
 #### 2023
 * O'Sullivan, J., Popineau, J., Gravatt, M., Renaud, T., Riffault, J., Croucher, A., Yeh, A. and O'Sullivan, M. (2023). _An integrated, mesh-independent geothermal modelling framework_. Environmental Modelling and Software 163 (2023) 105666, [https://doi.org/10.1016/j.envsoft.2023.105666](https://doi.org/10.1016/j.envsoft.2023.105666)
 #### 2020
